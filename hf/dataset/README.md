@@ -40,6 +40,7 @@ Public dataset of benchmark result records used by `adgr3/leaderboard-pl`.
 
 ## Sources
 
+- `SlayerLab/Slayer1B`
 - `adgr3/tokenizatorex`
 - `local:bielik-if-pl`
 - `slayerlabs/benchmarks-fabryka-ai`

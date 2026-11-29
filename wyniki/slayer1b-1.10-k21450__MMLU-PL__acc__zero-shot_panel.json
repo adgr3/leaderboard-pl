@@ -1,0 +1,56 @@
+{
+  "benchmark": "MMLU-PL",
+  "benchmark_version": "1.10 panel",
+  "ci95": null,
+  "comparable_to_reference": {
+    "comparable": true,
+    "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
+  },
+  "data_revision": "SlayerLab/Slayer1B scores-110-panel.csv @ 0472177faddb064d62f3eb0f0616a86a407cc93e",
+  "date": "2026-11-29",
+  "deviations": [],
+  "family": "Slayer",
+  "harness": {
+    "commit": null,
+    "name": "SlayerLab evaluation panel"
+  },
+  "judge": null,
+  "measured_by": "bench-team",
+  "metric": "acc",
+  "model": "slayer1b-1.10-k21450",
+  "model_revision": "0d58660fa0e0e3498ad1f615f7a60f632cdd3698",
+  "n": 14042,
+  "n_empty": null,
+  "n_overflow": null,
+  "null_reason": null,
+  "scale": "percent",
+  "score": 25.2528,
+  "settings": {
+    "category": "Slayer 1.10",
+    "harness": "SlayerLab panel",
+    "language": "mixed",
+    "protocol": "Slayer1B 1.10 evaluation panel",
+    "repo": "SlayerLab/Slayer1B-1.10",
+    "review_flag": "ok",
+    "review_notes": [
+      "Model card is outdated; source of truth is the panel and releases.json.",
+      "License contradiction: model card Apache-2.0 vs code/README.md CC BY-NC."
+    ],
+    "step": 21450,
+    "tokens": 147310247936,
+    "unit": "percent",
+    "variant": "zero-shot (panel)"
+  },
+  "source": {
+    "commit": "0472177faddb064d62f3eb0f0616a86a407cc93e",
+    "path": "scores-110-panel.csv",
+    "pr": null,
+    "pr_status": null,
+    "repo": "SlayerLab/Slayer1B",
+    "sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
+    "url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv"
+  },
+  "status": "measured",
+  "stderr": 0.0,
+  "subset": "test split"
+}

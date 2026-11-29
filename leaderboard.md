@@ -3,8 +3,8 @@
 > **PL:** Publiczny, generowany leaderboard wyników benchmarków modeli.  
 > **EN:** Public, generated leaderboard of model benchmark results.
 
-Modele: **53** · Benchmarki: **35** · Rekordy: **365** (measured: 354, null: 11) · Wyniki liczbowe: **354**  
-Najnowszy rekord: **2026-11-26** · Dane SHA-256: `d5eb9a611dd13323cf7e7d92463eafc2739173a0d3008f2c179c5dac6f2950e1`
+Modele: **55** · Benchmarki: **44** · Rekordy: **391** (measured: 380, null: 11) · Wyniki liczbowe: **380**  
+Najnowszy rekord: **2026-11-29** · Dane SHA-256: `feb4d96184afe13e5ccaad9a3ddd20641c679ee509eae686787dd38e3715ed2e`
 
 Linki: [Hugging Face Space](https://huggingface.co/spaces/adegier/leaderboard-pl) · [Hugging Face Dataset](https://huggingface.co/datasets/adegier/leaderboard-pl-results) · [Metodologia](METODOLOGIA.md) · [Pełne rekordy](docs/wszystkie_rekordy.md)
 
@@ -52,6 +52,8 @@ Tabela obejmuje wszystkie modele z porównywalnymi wynikami na 15 benchmarkach l
 | **slayer1b-1.02** | 21.8 | 24.7% ± 1.3% | 48.4% ± 1.0% | 76.7% ± 2.3% | 56.2% ± 0.8% | 34.0% ± 0.5% | 31.9% ± 0.6% | 21.7% ± 0.8% | 31.7% ± 0.7% | 98.6858 ± 0.1991 | 60.6% ± 1.1% | 53.8% ± 2.2% | 36.9% ± 1.1% | 1.9169 ± 0.0168 | 51.1% ± 1.2% | 57.1% ± 2.2% |
 | **slayer1b-1.01** | 18.1 | 24.1% ± 1.3% | 47.3% ± 1.0% | 76.2% ± 2.3% | 55.4% ± 0.8% | 30.8% ± 0.5% | 27.8% ± 0.6% | 21.6% ± 0.8% | 31.3% ± 0.7% | 98.5024 ± 0.2124 | 58.8% ± 1.1% | 54.4% ± 2.2% | 35.8% ± 1.1% | 1.9591 ± 0.0178 | 52.0% ± 1.3% | 55.3% ± 2.1% |
 | **slayer1b-1.00** | 9.0 | 21.8% ± 1.2% | 42.4% ± 1.0% | 73.8% ± 2.6% | 53.0% ± 0.8% | 28.5% ± 0.5% | 20.7% ± 0.6% | 21.0% ± 0.7% | 31.8% ± 0.7% | 97.9829 ± 0.2458 | 57.6% ± 1.2% | 49.8% ± 2.2% | 35.8% ± 1.1% | 2.0706 ± 0.0194 | 50.5% ± 1.3% | 53.8% ± 2.0% |
+| slayer1b-1.10-k21450 | — | 36.3% | — | — | — | 54.3% | — | — | — | — | 71.0% | — | — | — | — | — |
+| slayer1b-1.10-k2859 | — | 38.5% | — | — | — | 56.1% | — | — | — | — | 71.9% | — | — | — | — | — |
 | bielik-11b-v3-instruct | — | 58.1% ± 1.4% | 81.9% ± 0.8% | 83.2% ± 1.8% | — | 79.4% ± 0.4% | 71.4% ± 0.6% | 48.5% ± 0.9% | 53.6% ± 0.8% | 99.5721 ± 0.1141 | 78.9% ± 1.0% | 73.0% ± 2.0% | 51.1% ± 1.1% | 1.5659 ± 0.011 | 73.0% ± 1.2% | 82.4% ± 2.4% |
 
 ![Heatmapa rankingu](docs/wykresy/ranking_heatmapa.svg)
@@ -322,7 +324,9 @@ Język: en · Metryka: `acc_norm` (↑ wyżej lepiej) · n=1172
 | bielik-11b-v3-instruct | acc_norm | 58.1% ± 1.4% | 1172 |  | bfloat16, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/bielik-11b-v3-instruct/results.json) | — |
 | lfm3-1.7b-base | acc_norm | 42.9% ± 1.4% | 1172 |  | float32, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/lfm3-1.7b-base/results.json) | — |
 | qwen3.5-0.8b-base | acc_norm | 40.4% ± 1.4% | 1172 |  | float32, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/qwen3.5-0.8b-base/results.json) | — |
+| slayer1b-1.10-k2859 | acc_norm | 38.5% | 1172 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
 | eurollm-1.7b | acc_norm | 37.5% ± 1.4% | 1172 |  | float32, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/eurollm-1.7b/results.json) | — |
+| slayer1b-1.10-k21450 | acc_norm | 36.3% | 1172 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
 | bielik-1.5b-v3 | acc_norm | 36.1% ± 1.4% | 1172 |  | float32, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/bielik-1.5b-v3/results.json) | — |
 | slayer1b-1.09-k70000 | acc_norm | 35.4% ± 1.4% | 1172 |  | float32, one BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/slayer1b-1.09-k70000/results.json) | — |
 | slayer1b-1.09-k40000 | acc_norm | 35.0% ± 1.4% | 1172 |  | float32, one BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/slayer1b-1.09-k40000/results.json) | — |
@@ -371,6 +375,28 @@ Język: en · Metryka: `acc` (↑ wyżej lepiej) · n=2376
 
 ![ARC-Easy acc](docs/wykresy/arc-easy__acc.svg)
 
+### BeleBele-PL
+BeleBele po polsku; wielokrotnego wyboru czytanie ze zrozumieniem na przetasowanych odpowiedziach (answer letter permuted).
+_BeleBele in Polish; multiple-choice reading comprehension with permuted answer letters._  
+Język: pl · Metryka: `acc` (↑ wyżej lepiej) · n=900  
+Źródło: [https://huggingface.co/SlayerLab/Slayer1B-1.10](https://huggingface.co/SlayerLab/Slayer1B-1.10)
+
+| Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
+|---|---|---|---|---|---|---|---|
+| slayer1b-1.10-k2859 | acc | 28.3% | 900 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+| slayer1b-1.10-k21450 | acc | 24.8% | 900 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+
+### BoolQ
+BoolQ; klasyfikacja tak/nie na pytaniach z naturalnego języka.
+_BoolQ; yes/no question answering from natural language._  
+Język: en · Metryka: `acc` (↑ wyżej lepiej) · n=3270  
+Źródło: [https://huggingface.co/SlayerLab/Slayer1B-1.10](https://huggingface.co/SlayerLab/Slayer1B-1.10)
+
+| Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
+|---|---|---|---|---|---|---|---|
+| slayer1b-1.10-k2859 | acc | 66.2% | 3270 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+| slayer1b-1.10-k21450 | acc | 64.7% | 3270 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+
 ### EWoK
 Elements of World Knowledge: ocena wiedzy o świecie przez wybór zdania pasującego do kontekstu.
 _Elements of World Knowledge: evaluates world knowledge by choosing context-matching sentence._  
@@ -418,6 +444,17 @@ Język: en · Metryka: `exact_match (flexible-extract)` (↑ wyżej lepiej) · n
 |---|---|---|---|---|---|---|---|
 | lfm3-1.7b | exact_match (flexible-extract), composed full-198 at a 32768 budget (two compositions, see composition and sensitivity_all67_at32768) | 64.65 ± 3.4 | 198 | † | — | [lfm3-1.7b-32k.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/gpqa-diamond/results/lfm3-1.7b-32k.json) | see README.md, Deviations |
 
+### GSM8K
+GSM8K; szkolne zadania matematyczne (5-shot, strict answer match).
+_GSM8K; grade-school math word problems (5-shot, strict answer match)._  
+Język: en · Metryka: `strict` (↑ wyżej lepiej) · n=1319  
+Źródło: [https://huggingface.co/SlayerLab/Slayer1B-1.10](https://huggingface.co/SlayerLab/Slayer1B-1.10)
+
+| Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
+|---|---|---|---|---|---|---|---|
+| slayer1b-1.10-k21450 | strict | 2.7% | 1319 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+| slayer1b-1.10-k2859 | strict | 1.6% | 1319 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+
 ### HellaSwag
 Dokończenie opisu sytuacji zdroworozsądkowej; 4 możliwe zakończenia, metryka acc_norm.
 _Commonsense sentence completion; 4 endings, acc_norm metric._  
@@ -430,8 +467,10 @@ Język: en · Metryka: `acc_norm` (↑ wyżej lepiej) · n=10042
 | bielik-1.5b-v3 | acc_norm | 63.7% ± 0.5% | 10042 |  | float32, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/bielik-1.5b-v3/results.json) | — |
 | eurollm-1.7b | acc_norm | 59.3% ± 0.5% | 10042 |  | float32, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/eurollm-1.7b/results.json) | — |
 | lfm3-1.7b-base | acc_norm | 58.9% ± 0.5% | 10042 |  | float32, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/lfm3-1.7b-base/results.json) | — |
+| slayer1b-1.10-k2859 | acc_norm | 56.1% | 10042 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
 | slayer1b-1.09-k70000 | acc_norm | 55.3% ± 0.5% | 10042 |  | float32, one BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/slayer1b-1.09-k70000/results.json) | — |
 | qwen3.5-0.8b-base | acc_norm | 54.8% ± 0.5% | 10042 |  | float32, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/qwen3.5-0.8b-base/results.json) | — |
+| slayer1b-1.10-k21450 | acc_norm | 54.3% | 10042 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
 | lfm3-1.7b | acc_norm | 53.7% ± 0.5% | 10042 | † | float32, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/lfm3-1.7b/results.json) | model instruct liczony na surowym tekście, bez chat template; reguła kontekstu: acc_pmi poniżej bazy losowej na 2 testach PMI (ARC-Challenge, PIQA); próg 2 ustalony po obejrzeniu tego przebiegu |
 | slayer1b-1.09-k40000 | acc_norm | 52.8% ± 0.5% | 10042 |  | float32, one BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/slayer1b-1.09-k40000/results.json) | — |
 | pythia-1b-v0 | acc_norm | 46.8% ± 0.5% | 10042 |  | float32, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/pythia-1b-v0/results.json) | — |
@@ -530,6 +569,22 @@ Język: en · Metryka: `acc` (↑ wyżej lepiej) · n=4183
 
 ![MedMCQA acc](docs/wykresy/medmcqa__acc.svg)
 
+### MMLU-PL
+MMLU po polsku; wielokrotnego wyboru wiedza i rozumowanie (litera odpowiedzi oraz dokończenie).
+_MMLU in Polish; multiple-choice knowledge and reasoning (answer letter and cloze completion)._  
+Język: pl · Metryka: `acc` (↑ wyżej lepiej) · n=14042  
+Źródło: [https://huggingface.co/SlayerLab/Slayer1B-1.10](https://huggingface.co/SlayerLab/Slayer1B-1.10)
+
+| Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
+|---|---|---|---|---|---|---|---|
+| slayer1b-1.10-k2859 | acc | 25.9% | 14042 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+| slayer1b-1.10-k21450 | acc | 25.3% | 14042 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+
+| Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
+|---|---|---|---|---|---|---|---|
+| slayer1b-1.10-k2859 | cloze | 27.6% | 14042 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+| slayer1b-1.10-k21450 | cloze | 27.6% | 14042 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+
 ### PIQA
 Physical Interaction QA: zdroworozsądkowe rozumowanie o fizycznych interakcjach, 2 opcje; acc_norm.
 _Physical Interaction QA: commonsense physical reasoning, 2 options; acc_norm._  
@@ -541,9 +596,11 @@ Język: en · Metryka: `acc_norm` (↑ wyżej lepiej) · n=1838
 | bielik-11b-v3-instruct | acc_norm | 78.9% ± 1.0% | 1838 |  | bfloat16, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/bielik-11b-v3-instruct/results.json) | — |
 | eurollm-1.7b | acc_norm | 73.4% ± 1.0% | 1838 |  | float32, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/eurollm-1.7b/results.json) | — |
 | slayer1b-1.09-k70000 | acc_norm | 72.7% ± 1.0% | 1838 |  | float32, one BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/slayer1b-1.09-k70000/results.json) | — |
+| slayer1b-1.10-k2859 | acc_norm | 71.9% | 1838 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
 | bielik-1.5b-v3 | acc_norm | 71.9% ± 1.0% | 1838 |  | float32, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/bielik-1.5b-v3/results.json) | — |
 | qwen3.5-0.8b-base | acc_norm | 71.3% ± 1.1% | 1838 |  | float32, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/qwen3.5-0.8b-base/results.json) | — |
 | slayer1b-1.09-k40000 | acc_norm | 71.2% ± 1.1% | 1838 |  | float32, one BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/slayer1b-1.09-k40000/results.json) | — |
+| slayer1b-1.10-k21450 | acc_norm | 71.0% | 1838 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
 | pythia-1b-v0 | acc_norm | 70.9% ± 1.1% | 1838 |  | float32, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/pythia-1b-v0/results.json) | — |
 | lfm3-1.7b-base | acc_norm | 68.6% ± 1.1% | 1838 |  | float32, no BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/lfm3-1.7b-base/results.json) | — |
 | slayer1b-1.07-hf | acc_norm | 67.0% ± 1.1% | 1838 |  | float32, one BOS | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/slayer1b-1.07-hf/results.json) | — |
@@ -684,6 +741,42 @@ Język: en · Metryka: `acc` (↑ wyżej lepiej) · n=273
 
 Sekcja obejmuje benchmarki z rodziny „Kod”. Porównuj tylko w obrębie tego samego benchmarku, metryki i ustawień.
 
+### CRUXEval-O
+CRUXEval-O; model podaje wynik krótkiej funkcji (odsetek udzielonych odpowiedzi i poprawność wśród nich).
+_CRUXEval-O; model states the output of a short function (answered rate and correctness among answered)._  
+Język: en · Metryka: `answered_pct` (↑ wyżej lepiej) · n=389  
+Źródło: [https://huggingface.co/SlayerLab/Slayer1B-1.10](https://huggingface.co/SlayerLab/Slayer1B-1.10)
+
+| Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
+|---|---|---|---|---|---|---|---|
+| slayer1b-1.10-k21450 | answered_pct | 100.0% | 389 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+
+| Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
+|---|---|---|---|---|---|---|---|
+| slayer1b-1.10-k21450 | correct_among_answered_pct | 15.5% | 389 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+
+### HumanEval
+HumanEval; generowanie kodu Python z testów (pass@1).
+_HumanEval; Python code generation evaluated by tests (pass@1)._  
+Język: en · Metryka: `pass@1` (↑ wyżej lepiej) · n=164  
+Źródło: [https://huggingface.co/SlayerLab/Slayer1B-1.10](https://huggingface.co/SlayerLab/Slayer1B-1.10)
+
+| Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
+|---|---|---|---|---|---|---|---|
+| slayer1b-1.10-k21450 | pass@1 | 11.0% | 164 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+| slayer1b-1.10-k2859 | pass@1 | 3.0% | 164 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+
+### HumanEval+
+HumanEval+ (EvalPlus); rozszerzone testy dla HumanEval (pass@1).
+_HumanEval+ (EvalPlus); extended tests for HumanEval (pass@1)._  
+Język: en · Metryka: `pass@1` (↑ wyżej lepiej) · n=164  
+Źródło: [https://huggingface.co/SlayerLab/Slayer1B-1.10](https://huggingface.co/SlayerLab/Slayer1B-1.10)
+
+| Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
+|---|---|---|---|---|---|---|---|
+| slayer1b-1.10-k21450 | pass@1 | 8.5% | 164 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+| slayer1b-1.10-k2859 | pass@1 | 3.0% | 164 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+
 ### LiveCodeBench Pro 25Q2
 Odsetek zaakceptowanych rozwiązań (pass@1) w LiveCodeBench Pro 25Q2 (kwartał 2025_4_6).
 _Pass@1 (accepted/all problems, percent) on LiveCodeBench Pro 25Q2 (quarter 2025_4_6)._  
@@ -712,6 +805,28 @@ Język: en · Metryka: `pass@1` (↑ wyżej lepiej) · n=1055
 | bielik-11b-v3.1 | pass@1 | 16.68 ± 1.15 | 1055 | † | — | [bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-v6/results/bielik-11b-v3.1.json) | see README.md, Deviations |
 
 ![LiveCodeBench v6 (generowanie kodu) pass@1](docs/wykresy/LiveCodeBench_v6__code_generation__release_v6___pass_1.svg)
+
+### MBPP
+MBPP; generowanie kodu Python z opisu (pass@1).
+_MBPP; Python code generation from descriptions (pass@1)._  
+Język: en · Metryka: `pass@1` (↑ wyżej lepiej) · n=257  
+Źródło: [https://huggingface.co/SlayerLab/Slayer1B-1.10](https://huggingface.co/SlayerLab/Slayer1B-1.10)
+
+| Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
+|---|---|---|---|---|---|---|---|
+| slayer1b-1.10-k21450 | pass@1 | 18.3% | 257 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+| slayer1b-1.10-k2859 | pass@1 | 3.9% | 257 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+
+### MBPP+
+MBPP+ (EvalPlus); rozszerzone testy dla MBPP (pass@1).
+_MBPP+ (EvalPlus); extended tests for MBPP (pass@1)._  
+Język: en · Metryka: `pass@1` (↑ wyżej lepiej) · n=378  
+Źródło: [https://huggingface.co/SlayerLab/Slayer1B-1.10](https://huggingface.co/SlayerLab/Slayer1B-1.10)
+
+| Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
+|---|---|---|---|---|---|---|---|
+| slayer1b-1.10-k21450 | pass@1 | 17.0% | 378 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
+| slayer1b-1.10-k2859 | pass@1 | 2.7% | 378 |  | zero-shot (panel) | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) | — |
 
 ### SciCode
 Odsetek zaliczonych podproblemów SciCode z tłem naukowym (poprawne kroki / 288 × 100).
@@ -1076,6 +1191,32 @@ Język: en · Metryka: `byte_perplexity` (↓ niżej lepiej) · n=62
 | slayer1b-1.09-k70000 | WikiText-2 | byte_perplexity | 1.7141 ± 0.0147 | 62 |  | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/slayer1b-1.09-k70000/results.json) |
 | slayer1b-1.09-k70000 | WinoGrande | acc | 57.4% ± 1.3% | 1267 |  | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/slayer1b-1.09-k70000/results.json) |
 | slayer1b-1.09-k70000 | WSC273 | acc | 63.7% ± 2.3% | 273 |  | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/slayer1b-1.09-k70000/results.json) |
+| slayer1b-1.10-k21450 | BeleBele-PL | acc | 24.8% | 900 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k21450 | BoolQ | acc | 64.7% | 3270 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k21450 | CRUXEval-O | answered_pct | 100.0% | 389 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k21450 | CRUXEval-O | correct_among_answered_pct | 15.5% | 389 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k21450 | GSM8K | strict | 2.7% | 1319 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k21450 | HumanEval | pass@1 | 11.0% | 164 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k21450 | HumanEval+ | pass@1 | 8.5% | 164 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k21450 | MBPP | pass@1 | 18.3% | 257 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k21450 | MBPP+ | pass@1 | 17.0% | 378 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k21450 | MMLU-PL | acc | 25.3% | 14042 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k21450 | MMLU-PL | cloze | 27.6% | 14042 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k21450 | ARC-Challenge | acc_norm | 36.3% | 1172 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k21450 | HellaSwag | acc_norm | 54.3% | 10042 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k21450 | PIQA | acc_norm | 71.0% | 1838 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k2859 | BeleBele-PL | acc | 28.3% | 900 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k2859 | BoolQ | acc | 66.2% | 3270 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k2859 | GSM8K | strict | 1.6% | 1319 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k2859 | HumanEval | pass@1 | 3.0% | 164 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k2859 | HumanEval+ | pass@1 | 3.0% | 164 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k2859 | MBPP | pass@1 | 3.9% | 257 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k2859 | MBPP+ | pass@1 | 2.7% | 378 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k2859 | MMLU-PL | acc | 25.9% | 14042 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k2859 | MMLU-PL | cloze | 27.6% | 14042 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k2859 | ARC-Challenge | acc_norm | 38.5% | 1172 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k2859 | HellaSwag | acc_norm | 56.1% | 10042 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
+| slayer1b-1.10-k2859 | PIQA | acc_norm | 71.9% | 1838 |  | [scores-110-panel.csv](https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv) |
 | slayer1b-60000 | AA-Omniscience (publiczny) | omniscience_index | -59.33 ± 2.14 | 600 | † | [slayer1b-60000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/aa-omniscience/results/slayer1b-60000.json) |
 | slayer1b-60000 | AutomationBench (publiczny) | pass_rate | null (Slayer 1B is a base model without a chat template or tool-calling format; the serving endpoint rejects requests with tools (HTTP 400), so no syntactically valid call is possible.) | 0 | †∅ | [slayer1b-60000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/automationbench/results/slayer1b-60000.json) |
 | slayer1b-60000 | BFCL V4 | overall_acc | null (Slayer 1B is a base model without a chat template or tool-calling format; the serving endpoint rejects requests with tools (HTTP 400), so no syntactically valid call is possible.) | 0 | †∅ | [slayer1b-60000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/bfcl-v4/results/slayer1b-60000.json) |
@@ -1234,10 +1375,10 @@ Kompresja tokenizera na korpusie held-out: średnia liczba bajtów UTF-8 na toke
 
 ## Stopka
 
-- Najnowszy rekord: 2026-11-26
-- SHA-256 danych (`wyniki/*.json`): `d5eb9a611dd13323cf7e7d92463eafc2739173a0d3008f2c179c5dac6f2950e1`
-- Rekordy per measured_by: {'adgr3': 42, 'bench-team': 323} (adgr3: 42)
-- Modele w rankingu g??wnym (komplet 15/15): 16 / 17
+- Najnowszy rekord: 2026-11-29
+- SHA-256 danych (`wyniki/*.json`): `feb4d96184afe13e5ccaad9a3ddd20641c679ee509eae686787dd38e3715ed2e`
+- Rekordy per measured_by: {'adgr3': 42, 'bench-team': 349} (adgr3: 42)
+- Modele w rankingu g??wnym (komplet 15/15): 16 / 19
 - Licencja: kod MIT. Nasze pomiary (`measured_by=adgr3`): CC-BY-4.0. Wyniki zespołu Bench (`measured_by=bench-team`): własność ich autorów w `slayerlabs/benchmarks-fabryka-ai` (repo bez pliku licencji), przytoczone z linkami do źródła; nie są objęte licencją tego zbioru. Wartości z kart modeli: według kart. Wyniki zespołu Bench pochodzą z otwartego repo slayerlabs/benchmarks-fabryka-ai; zachęcamy do zajrzenia do źródeł.
 - Pełna lista: [docs/wszystkie_rekordy.md](docs/wszystkie_rekordy.md)
 
