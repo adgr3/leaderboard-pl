@@ -49,6 +49,7 @@
   },
   "source": {
     "commit": "89f4667ecedf0cfdd8741162435484d552b72afb",
+    "display_label": "slayer1b-1.09-k70000 (not run; PR #358)",
     "path": "research/api-benchmarks/hle/results/bielik-11b-v3.1.json",
     "pr": {
       "number": 358,

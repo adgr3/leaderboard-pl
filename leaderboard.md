@@ -4,7 +4,7 @@
 > **EN:** Public, generated leaderboard of model benchmark results.
 
 Modele: **53** · Benchmarki: **35** · Rekordy: **365** (measured: 354, null: 11) · Wyniki liczbowe: **354**  
-Najnowszy rekord: **2026-11-26** · Dane SHA-256: `419c758a8a72e7f1438169fe5d5aa1f1c691562b842fbf6b69e1c7f068f435b3`
+Najnowszy rekord: **2026-11-26** · Dane SHA-256: `ae3a5e48c371234bb08a57affda9c528173ecdc76afa0f3c910f4db2e1d52e77`
 
 Linki: [Hugging Face Space](https://huggingface.co/spaces/adegier/leaderboard-pl) · [Hugging Face Dataset](https://huggingface.co/datasets/adegier/leaderboard-pl-results) · [Metodologia](METODOLOGIA.md) · [Pełne rekordy](docs/wszystkie_rekordy.md)
 
@@ -158,8 +158,8 @@ Język: pl · Metryka: `fertility (tokens/word)` (↓) · n=1918225
 | Qwen3 | fertility (tokens/word) | 2.5981 | 1918225 | ★ | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
 | Llama-PLLuM-8B-2512 | fertility (tokens/word) | 2.6584 | 1918225 | ★ | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
 | GPT-4 (cl100k) | fertility (tokens/word) | 2.693 | 1918225 | ★ | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
-| Bielik-11B-v2.3 | fertility (tokens/word) | 3.0615 | 1918225 | ★ | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
-| PLLuM-8x7B-2412 | fertility (tokens/word) | 3.0615 | 1918225 | ★ | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
+| Bielik-11B-v2.3 | fertility (tokens/word) | 3.0615 | 1918225 | ★† | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
+| PLLuM-8x7B-2412 | fertility (tokens/word) | 3.0615 | 1918225 | ★† | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
 | Slayer139 | fertility (tokens/word) | 3.5882 | 1918225 | ★ | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
 | Slayer149 | fertility (tokens/word) | 3.7926 | 1918225 | ★ | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
 
@@ -457,7 +457,7 @@ Język: en · Metryka: `accuracy` (↑ wyżej lepiej) · n=2158
 | Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
 |---|---|---|---|---|---|---|---|
 | bielik-11b-v3.1 | accuracy | 5.4% ± 0.5% | 2158 | ★† | text-only | [bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358) | 1 sample per item (methodology: 10); 5 unjudged answers counted incorrect; see source README Deviations |
-| slayer1b-1.09-k70000 | accuracy | not run (— maintainer decision (Slayer not run in PR #358) | — | ★∅ | text-only | [bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358) | — |
+| slayer1b-1.09-k70000 | accuracy | not run (— maintainer decision (Slayer not run in PR #358) | — | ★∅ | text-only | [slayer1b-1.09-k70000 (not run; PR #358)](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358) | — |
 
 ### LogiQA
 Rozumowanie logiczne (pytania wielokrotnego wyboru).
@@ -1056,7 +1056,7 @@ Język: en · Metryka: `byte_perplexity` (↓ niżej lepiej) · n=62
 | slayer1b-1.09-k40000 | WinoGrande | acc | 57.7% ± 1.3% | 1267 |  | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/slayer1b-1.09-k40000/results.json) |
 | slayer1b-1.09-k40000 | WSC273 | acc | 63.7% ± 2.4% | 273 |  | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/slayer1b-1.09-k40000/results.json) |
 | slayer1b-1.09-k70000 | AA-LCR | accuracy over the 100 AA-LCR questions, judged by an LLM equality checker (percent) | not run (the 4096-token context window does not hold any AA-LCR prompt: the shortest of 100 prompts has 85211 tokens, the longest 135882; the benchmark is not cut down (no truncation, chunking or retrieval) | — | †∅ | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/aa-lcr/results/slayer1b-1.09-k70000.json) |
-| slayer1b-1.09-k70000 | Humanity's Last Exam (bez narzędzi) | accuracy | not run (— maintainer decision (Slayer not run in PR #358) | — | ★∅ | [bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358) |
+| slayer1b-1.09-k70000 | Humanity's Last Exam (bez narzędzi) | accuracy | not run (— maintainer decision (Slayer not run in PR #358) | — | ★∅ | [slayer1b-1.09-k70000 (not run; PR #358)](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358) |
 | slayer1b-1.09-k70000 | LiveCodeBench Pro 25Q2 | pass@1 (accepted / all problems, percent) | 0.0% | 167 | ★† | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-pro-25q2/results/slayer1b-1.09-k70000.json) |
 | slayer1b-1.09-k70000 | RULER | mean of the 13 RULER task scores at 131072 tokens (percent) | null (the 4096-token context window does not hold a 131072-token RULER sample) | — | †∅ | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ruler-128k/results/slayer1b-1.09-k70000.json) |
 | slayer1b-1.09-k70000 | SciCode | subproblem pass rate, with background (correct steps / 288 x 100, test_generated_code.py) | null (with_background: 216/288 subproblems (75.0%) had prompt_tokens > 4096 - SLAYER_MIN_ANSWER_TOKENS (256), so they were recorded as context_overflow/unsupported per PROTOCOL.md Amendment 3; headline score is null. Overflow is caused by inserting prior steps' long degenerate extracted outputs into subsequent with-background prompts. See other_metrics.with_background.unsupported and Amendment 3 'Result after the run'.) | 288 | ★†∅ | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/scicode/results/slayer1b-1.09-k70000.json) |
@@ -1127,8 +1127,8 @@ Kompresja tokenizera na korpusie held-out: średnia liczba bajtów UTF-8 na toke
 | Qwen3 | fertility (tokens/word) | 2.5981 | 1918225 | ★ | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
 | Llama-PLLuM-8B-2512 | fertility (tokens/word) | 2.6584 | 1918225 | ★ | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
 | GPT-4 (cl100k) | fertility (tokens/word) | 2.693 | 1918225 | ★ | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
-| Bielik-11B-v2.3 | fertility (tokens/word) | 3.0615 | 1918225 | ★ | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
-| PLLuM-8x7B-2412 | fertility (tokens/word) | 3.0615 | 1918225 | ★ | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
+| Bielik-11B-v2.3 | fertility (tokens/word) | 3.0615 | 1918225 | ★† | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
+| PLLuM-8x7B-2412 | fertility (tokens/word) | 3.0615 | 1918225 | ★† | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
 | Slayer139 | fertility (tokens/word) | 3.5882 | 1918225 | ★ | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
 | Slayer149 | fertility (tokens/word) | 3.7926 | 1918225 | ★ | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) |
 
@@ -1136,6 +1136,8 @@ Kompresja tokenizera na korpusie held-out: średnia liczba bajtów UTF-8 na toke
 
 ## Odstępstwa i znane problemy / Deviations
 
+- [adgr3] Bielik-11B-v2.3 / Token fertility (tokens per word, 7 Polish domains) / fertility (tokens/word): Same tokenizer family/value as PLLuM-8x7B-2412 (Mistral/Mixtral tokenizer); identical fertility observed in source. ([benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json))
+- [adgr3] PLLuM-8x7B-2412 / Token fertility (tokens per word, 7 Polish domains) / fertility (tokens/word): Same tokenizer family/value as Bielik-11B-v2.3 (Mistral/Mixtral tokenizer); identical fertility observed in source. ([benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json))
 - [adgr3] bielik-11b-v3.1 / Humanity's Last Exam (no tools) / accuracy: 1 sample per item (methodology: 10); 5 unjudged answers counted incorrect; see source README Deviations ([bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358))
 - [adgr3] bielik-11b-v3.1 / IFBench (Bielik IF-PL local) / instruction_level_loose: local Bielik IF-PL protocol; not part of Bench Team harness; not comparable: different harness from Bench IFEval (ifbench.json (lokalnie))
 - [adgr3] bielik-11b-v3.1 / IFBench (Bielik IF-PL local) / instruction_level_strict: local Bielik IF-PL protocol; not part of Bench Team harness; not comparable: different harness from Bench IFEval (ifbench.json (lokalnie))
@@ -1147,7 +1149,7 @@ Kompresja tokenizera na korpusie held-out: średnia liczba bajtów UTF-8 na toke
 - [adgr3] bielik-11b-v3.1 / IFEval (Bielik IF-PL local) / prompt_level_strict: local Bielik IF-PL protocol; not part of Bench Team harness; not comparable: different harness from Bench IFEval (ifeval.json (lokalnie))
 - [adgr3] slayer1b-1.06 / LogiQA / accuracy: Preliminary panel result (n=200); full run also available in same source file.; not comparable: preliminary result; protocol/panel differs from full run; see source PR #139 ([logiqa.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/benchmarks/logiqa/results/logiqa.json))
 - [adgr3] slayer1b-1.06 / LogiQA / accuracy: Preliminary result from PR #139; measured by adgr3 per source commit/PR.; not comparable: preliminary result; protocol/panel differs from full run; see source PR #139 ([logiqa.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/benchmarks/logiqa/results/logiqa.json))
-- [adgr3] slayer1b-1.09-k70000 / Humanity's Last Exam (no tools) / accuracy: null: not run — maintainer decision (Slayer not run in PR #358); not comparable: not run ([bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358))
+- [adgr3] slayer1b-1.09-k70000 / Humanity's Last Exam (no tools) / accuracy: null: not run — maintainer decision (Slayer not run in PR #358); not comparable: not run ([slayer1b-1.09-k70000 (not run; PR #358)](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358))
 - [adgr3] slayer1b-1.09-k70000 / LiveCodeBench Pro 25Q2 (quater_2025_4_6) / pass@1 (accepted / all problems, percent): see README.md, Deviations ([slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-pro-25q2/results/slayer1b-1.09-k70000.json))
 - [adgr3] slayer1b-1.09-k70000 / SciCode / subproblem pass rate, with background (correct steps / 288 x 100, test_generated_code.py): with_background: 216/288 subproblems (75.0%) had prompt_tokens > 4096 - SLAYER_MIN_ANSWER_TOKENS (256), so they were recorded as context_overflow/unsupported per PROTOCOL.md Amendment 3; headline score is null. Overflow is caused by inserting prior steps' long degenerate extracted outputs into subsequent with-background prompts. See other_metrics.with_background.unsupported and Amendment 3 'Result after the run'.; null: with_background: 216/288 subproblems (75.0%) had prompt_tokens > 4096 - SLAYER_MIN_ANSWER_TOKENS (256), so they were recorded as context_overflow/unsupported per PROTOCOL.md Amendment 3; headline score is null. Overflow is caused by inserting prior steps' long degenerate extracted outputs into subsequent with-background prompts. See other_metrics.with_background.unsupported and Amendment 3 'Result after the run'. ([slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/scicode/results/slayer1b-1.09-k70000.json))
 - [bench-team] bielik-11b-v3.1 / AA-LCR / accuracy over the 100 AA-LCR questions, judged by an LLM equality checker (percent): not run: the 32768-token context window does not hold any AA-LCR prompt: the shortest of 100 prompts has 100913 tokens, the longest 141519; the benchmark is not cut down (no truncation, chunking or retrieval); null: not run: the 32768-token context window does not hold any AA-LCR prompt: the shortest of 100 prompts has 100913 tokens, the longest 141519; the benchmark is not cut down (no truncation, chunking or retrieval) ([bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/aa-lcr/results/bielik-11b-v3.1.json))
@@ -1233,7 +1235,7 @@ Kompresja tokenizera na korpusie held-out: średnia liczba bajtów UTF-8 na toke
 ## Stopka
 
 - Najnowszy rekord: 2026-11-26
-- SHA-256 danych (`wyniki/*.json`): `419c758a8a72e7f1438169fe5d5aa1f1c691562b842fbf6b69e1c7f068f435b3`
+- SHA-256 danych (`wyniki/*.json`): `ae3a5e48c371234bb08a57affda9c528173ecdc76afa0f3c910f4db2e1d52e77`
 - Rekordy per measured_by: {'adgr3': 42, 'bench-team': 323} (adgr3: 42)
 - Modele w rankingu g??wnym (komplet 15/15): 16 / 17
 - Licencja: kod MIT. Nasze pomiary (`measured_by=adgr3`): CC-BY-4.0. Wyniki zespołu Bench (`measured_by=bench-team`): własność ich autorów w `slayerlabs/benchmarks-fabryka-ai` (repo bez pliku licencji), przytoczone z linkami do źródła; nie są objęte licencją tego zbioru. Wartości z kart modeli: według kart. Wyniki zespołu Bench pochodzą z otwartego repo slayerlabs/benchmarks-fabryka-ai; zachęcamy do zajrzenia do źródeł.

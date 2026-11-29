@@ -3,7 +3,7 @@
 Pełna lista rekordów z `wyniki/*.json`.
 
 Najnowszy rekord: 2026-11-26  
-SHA-256: `419c758a8a72e7f1438169fe5d5aa1f1c691562b842fbf6b69e1c7f068f435b3`  
+SHA-256: `ae3a5e48c371234bb08a57affda9c528173ecdc76afa0f3c910f4db2e1d52e77`  
 
 | measured_by | model | benchmark | metric | score | n | status | source | deviations |
 |---|---|---|---|---|---|---|---|---|
@@ -14,7 +14,7 @@ SHA-256: `419c758a8a72e7f1438169fe5d5aa1f1c691562b842fbf6b69e1c7f068f435b3`
 | adgr3 | superbpe-32k-t28k | Held-out corpus (bytes per token) | bytes per token | 5.1127 | 10017776 | measured | [metrics.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/metrics.json) | — |
 | adgr3 | tokenizatorex-32k | Held-out corpus (bytes per token) | bytes per token | 5.1449 | 10017776 | measured | [metrics.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/metrics.json) | — |
 | adgr3 | tokenizatorex-base-32k | Held-out corpus (bytes per token) | bytes per token | 4.5917 | 10017776 | measured | [metrics.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/metrics.json) | — |
-| adgr3 | slayer1b-1.09-k70000 | Humanity's Last Exam (no tools) | accuracy | not run (— maintainer decision (Slayer not run in PR #358) | — | null | [bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358) | — |
+| adgr3 | slayer1b-1.09-k70000 | Humanity's Last Exam (no tools) | accuracy | not run (— maintainer decision (Slayer not run in PR #358) | — | null | [slayer1b-1.09-k70000 (not run; PR #358)](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358) | — |
 | adgr3 | bielik-11b-v3.1 | Humanity's Last Exam (no tools) | accuracy | 5.4% ± 0.5% | 2158 | measured | [bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358) | 1 sample per item (methodology: 10); 5 unjudged answers counted incorrect; see source README Deviations |
 | adgr3 | bielik-11b-v3.1 | IFBench (Bielik IF-PL local) | instruction_level_loose | 25.9% | 300 | measured | ifbench.json (lokalnie) | local Bielik IF-PL protocol; not part of Bench Team harness |
 | adgr3 | bielik-11b-v3.1 | IFBench (Bielik IF-PL local) | instruction_level_strict | 19.5% | 300 | measured | ifbench.json (lokalnie) | local Bielik IF-PL protocol; not part of Bench Team harness |
@@ -31,7 +31,7 @@ SHA-256: `419c758a8a72e7f1438169fe5d5aa1f1c691562b842fbf6b69e1c7f068f435b3`
 | adgr3 | Slayer139 | Token fertility (tokens per word, 7 Polish domains) | fertility (tokens/word) | 3.5882 | 1918225 | measured | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) | — |
 | adgr3 | Slayer149 | Token fertility (tokens per word, 7 Polish domains) | fertility (tokens/word) | 3.7926 | 1918225 | measured | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) | — |
 | adgr3 | Slayer1B (GoLLeM-v6) | Token fertility (tokens per word, 7 Polish domains) | fertility (tokens/word) | 1.8936 | 1918225 | measured | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) | — |
-| adgr3 | Bielik-11B-v2.3 | Token fertility (tokens per word, 7 Polish domains) | fertility (tokens/word) | 3.0615 | 1918225 | measured | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) | — |
+| adgr3 | Bielik-11B-v2.3 | Token fertility (tokens per word, 7 Polish domains) | fertility (tokens/word) | 3.0615 | 1918225 | measured | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) | Same tokenizer family/value as PLLuM-8x7B-2412 (Mistral/Mixtral tokenizer); identical fertility observed in source. |
 | adgr3 | Qwen3 | Token fertility (tokens per word, 7 Polish domains) | fertility (tokens/word) | 2.5981 | 1918225 | measured | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) | — |
 | adgr3 | Qwen3.5 | Token fertility (tokens per word, 7 Polish domains) | fertility (tokens/word) | 2.3169 | 1918225 | measured | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) | — |
 | adgr3 | APT3-1B | Token fertility (tokens per word, 7 Polish domains) | fertility (tokens/word) | 1.7224 | 1918225 | measured | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) | — |
@@ -42,7 +42,7 @@ SHA-256: `419c758a8a72e7f1438169fe5d5aa1f1c691562b842fbf6b69e1c7f068f435b3`
 | adgr3 | Llama-PLLuM-8B-2512 | Token fertility (tokens per word, 7 Polish domains) | fertility (tokens/word) | 2.6584 | 1918225 | measured | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) | — |
 | adgr3 | PLLuM-12B-2512 | Token fertility (tokens per word, 7 Polish domains) | fertility (tokens/word) | 2.4395 | 1918225 | measured | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) | — |
 | adgr3 | PLLuM-4B-2512 | Token fertility (tokens per word, 7 Polish domains) | fertility (tokens/word) | 2.317 | 1918225 | measured | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) | — |
-| adgr3 | PLLuM-8x7B-2412 | Token fertility (tokens per word, 7 Polish domains) | fertility (tokens/word) | 3.0615 | 1918225 | measured | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) | — |
+| adgr3 | PLLuM-8x7B-2412 | Token fertility (tokens per word, 7 Polish domains) | fertility (tokens/word) | 3.0615 | 1918225 | measured | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) | Same tokenizer family/value as Bielik-11B-v2.3 (Mistral/Mixtral tokenizer); identical fertility observed in source. |
 | adgr3 | polish-gpt2 | Token fertility (tokens per word, 7 Polish domains) | fertility (tokens/word) | 1.7412 | 1918225 | measured | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) | — |
 | adgr3 | Pollock-2.0 | Token fertility (tokens per word, 7 Polish domains) | fertility (tokens/word) | 1.7309 | 1918225 | measured | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) | — |
 | adgr3 | TOKENIZATOREX | Token fertility (tokens per word, 7 Polish domains) | fertility (tokens/word) | 1.6557 | 1918225 | measured | [benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json) | — |

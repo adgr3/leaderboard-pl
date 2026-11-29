@@ -232,7 +232,7 @@ def src_link(r):
     s = r.get("source", {})
     url = s.get("url")
     path = s.get("path", "")
-    label = path.split("/")[-1] if path else "źródło"
+    label = s.get("display_label") or (path.split("/")[-1] if path else "źródło")
     if url and isinstance(url, str) and url.startswith("http"):
         return f"[{label}]({url})"
     if url and isinstance(url, str) and url.startswith("local://"):

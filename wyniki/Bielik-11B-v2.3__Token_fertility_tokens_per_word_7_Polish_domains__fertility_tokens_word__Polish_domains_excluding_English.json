@@ -8,7 +8,9 @@
   },
   "data_revision": "corpus word counts in results/benchmark.json meta",
   "date": "2026-11-26",
-  "deviations": [],
+  "deviations": [
+    "Same tokenizer family/value as PLLuM-8x7B-2412 (Mistral/Mixtral tokenizer); identical fertility observed in source."
+  ],
   "family": "Tokenizer",
   "harness": "TOKENIZATOREX benchmark script",
   "judge": null,
