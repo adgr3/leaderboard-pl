@@ -6,6 +6,16 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "Zawadzki [redacted-email]",
+      "sha": "e7025b5bfa3e9b960a768c8e8302034ef1a23093"
+    },
+    {
+      "author": "Zawadzki [redacted-email]",
+      "sha": "3e21dcc44b02c9894a0c0a4e13a372a249fca7d7"
+    }
+  ],
   "data_revision": "ifeval-api",
   "date": "2026-11-26",
   "deviations": [],
@@ -23,6 +33,13 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "e7025b5bfa3e9b960a768c8e8302034ef1a23093 Grzegorz Zawadzki [redacted-email]",
+      "3e21dcc44b02c9894a0c0a4e13a372a249fca7d7 Grzegorz Zawadzki [redacted-email]"
+    ],
+    "bench_first_commit": "3e21dcc44b02c9894a0c0a4e13a372a249fca7d7"
+  },
   "score": 55.27,
   "settings": {
     "category": "Instruction following",
@@ -38,9 +55,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/ifeval/results/bielik-11b-v3.1.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 313,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/313"
+    },
+    "pr_status": "merged (#313)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "0a037c54a9dc28cd79a5691df0e1d0ac97246c7771beda14f515ad2e323f0c23",
+    "sha256": "fb2940dd18a6b68a651907cf55141744c4718b08d93dbdd59b3a438e58b9a05b",
+    "sha256_old": "0a037c54a9dc28cd79a5691df0e1d0ac97246c7771beda14f515ad2e323f0c23",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/bielik-11b-v3.1.json"
   },
   "status": "measured",

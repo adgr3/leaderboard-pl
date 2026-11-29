@@ -13,6 +13,20 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "[redacted-email]",
+      "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+    },
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "1d0c39ddd9536cde7441a02f9cfdf567403768c4"
+    },
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
+    }
+  ],
   "data_revision": "fe82b632887857585cc5482741d19b500868698d",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +44,14 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Aleksander [redacted-email]",
+      "1d0c39ddd9536cde7441a02f9cfdf567403768c4 Anna Sieczka [redacted-email]",
+      "d00c3c7e26c2500221e711c6107f9ba483058f1c Anna Sieczka [redacted-email]"
+    ],
+    "bench_first_commit": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
+  },
   "score": 1.6735960624342332,
   "settings": {
     "category": "Language modeling and linguistics",
@@ -47,9 +69,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/wikitext-2/bielik-1.5b-v3/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 179,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/179"
+    },
+    "pr_status": "merged (#179)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "a9863eb482fac54b898b474152bad88e22eeb982278cb96e7161be9246a9fe72",
+    "sha256": "76d74983a78edbe8c468f79b584df730b6e06387769713b79956a7565c6727d7",
+    "sha256_old": "a9863eb482fac54b898b474152bad88e22eeb982278cb96e7161be9246a9fe72",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/bielik-1.5b-v3/results.json"
   },
   "status": "measured",

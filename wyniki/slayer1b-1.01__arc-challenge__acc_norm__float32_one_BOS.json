@@ -13,6 +13,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "[redacted-email]",
+      "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+    }
+  ],
   "data_revision": "fe82b632887857585cc5482741d19b500868698d",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +36,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Aleksander [redacted-email]"
+    ],
+    "bench_first_commit": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+  },
   "score": 0.24146757679180889,
   "settings": {
     "category": "Reasoning and science",
@@ -45,9 +57,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/arc-challenge/slayer1b-1.01/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 179,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/179"
+    },
+    "pr_status": "merged (#179)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "2a33a1960e6dfb5cb1f24675c6a723747fc48761fbc54c0eeb76ed198e630b1a",
+    "sha256": "9aef2ebc21d211aa1f21a2d679b97d41c33399dccaf7c1ac217346ce2ec7678c",
+    "sha256_old": "2a33a1960e6dfb5cb1f24675c6a723747fc48761fbc54c0eeb76ed198e630b1a",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/slayer1b-1.01/results.json"
   },
   "status": "measured",

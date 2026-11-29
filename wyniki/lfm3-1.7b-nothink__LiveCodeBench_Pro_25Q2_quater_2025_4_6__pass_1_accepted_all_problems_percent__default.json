@@ -6,6 +6,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "804098dfdc30d1dc2dec69c373efaa2ecbff7fd5"
+    }
+  ],
   "data_revision": "https://huggingface.co/datasets/QAQAQAQAQ/LiveCodeBench-Pro @ adebffce047dddb7768a86bace6aea4f7425e3bc, split quater_2025_4_6; tests https://huggingface.co/datasets/QAQAQAQAQ/LiveCodeBench-Pro-Testcase @ 5257736c0a4e30ba0949d41c56a257c323d9c600",
   "date": "2026-11-22",
   "deviations": [
@@ -29,6 +35,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "804098dfdc30d1dc2dec69c373efaa2ecbff7fd5 Anna Sieczka [redacted-email]"
+    ],
+    "bench_first_commit": "804098dfdc30d1dc2dec69c373efaa2ecbff7fd5"
+  },
   "score": 28.74,
   "settings": {
     "chat_template_kwargs": {
@@ -84,9 +96,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/livecodebench-pro-25q2/results/lfm3-1.7b-nothink.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 338,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/338"
+    },
+    "pr_status": "merged (#338)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "3a7d3480adfcd3716c300df0e35057553cc99a43a725066ff441f46587102f0b",
+    "sha256": "d7283ed28f562617726a2ee1673d143a60a7b1b97387c774ff8c92e87629b7a5",
+    "sha256_old": "3a7d3480adfcd3716c300df0e35057553cc99a43a725066ff441f46587102f0b",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-pro-25q2/results/lfm3-1.7b-nothink.json"
   },
   "status": "measured",

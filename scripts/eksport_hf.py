@@ -27,7 +27,12 @@ def load_records():
     return recs
 
 
+SCALE_VALUES = {"fraction", "percent", "raw"}
+
 def is_percent(r):
+    scale = r.get("scale")
+    if scale in SCALE_VALUES:
+        return scale in ("fraction", "percent")
     m = (r.get("metric") or "").lower()
     b = (r.get("benchmark") or "").lower()
     if "byte_perplexity" in m or "perplexity" in m or "bytes per token" in m or "fertility" in m:
@@ -49,6 +54,11 @@ def score_display(r):
     s = r.get("score")
     if s is None:
         return None
+    scale = r.get("scale")
+    if scale == "fraction":
+        return float(s) * 100
+    if scale in ("percent", "raw"):
+        return float(s)
     if is_percent(r) and 0 <= s <= 1.5:
         return s * 100
     return float(s)
@@ -70,6 +80,7 @@ def flatten(records, opisy):
             "metric": r.get("metric"),
             "direction": o.get("direction"),
             "score": r.get("score"),
+            "scale": r.get("scale"),
             "score_display": score_display(r),
             "stderr": r.get("stderr"),
             "n": r.get("n"),
@@ -85,6 +96,7 @@ def flatten(records, opisy):
             "source_commit": src.get("commit"),
             "source_sha256": src.get("sha256"),
             "source_url": src.get("url"),
+            "source_pr": src.get("pr"),
             "file": r.get("_file"),
         })
     return rows

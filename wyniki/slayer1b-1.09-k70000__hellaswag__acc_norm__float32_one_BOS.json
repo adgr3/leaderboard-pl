@@ -13,6 +13,20 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "Ogrodzki [redacted-email]",
+      "sha": "f6c80ab730d174203c4029ff5527361e6689cfe3"
+    },
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4"
+    },
+    {
+      "author": "[redacted-email]",
+      "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+    }
+  ],
   "data_revision": "6b8fb528fccf7dd0e0fdd3b06465b4af95507ec8",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +44,14 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "f6c80ab730d174203c4029ff5527361e6689cfe3 Aleksander Ogrodzki [redacted-email]",
+      "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4 Anna Sieczka [redacted-email]",
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Aleksander [redacted-email]"
+    ],
+    "bench_first_commit": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+  },
   "score": 0.5530770762796255,
   "settings": {
     "category": "Commonsense",
@@ -47,9 +69,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/hellaswag/slayer1b-1.09-k70000/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 334,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/334"
+    },
+    "pr_status": "merged (#334)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "ba87cf68d41976acb80c08519a90af63e0aeba60a729e5ee8e25285063a998ac",
+    "sha256": "f61f7f0f36cb15f9be54ff771a427f0526f19cd334331ba1a775c78b46a0a254",
+    "sha256_old": "ba87cf68d41976acb80c08519a90af63e0aeba60a729e5ee8e25285063a998ac",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/slayer1b-1.09-k70000/results.json"
   },
   "status": "measured",

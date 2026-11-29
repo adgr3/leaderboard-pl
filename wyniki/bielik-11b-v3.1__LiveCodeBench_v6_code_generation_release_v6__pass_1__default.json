@@ -6,6 +6,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "ec5022f6fb1e5ef0434a1594dcb2dbe1ee9d4a9e"
+    }
+  ],
   "data_revision": "https://huggingface.co/datasets/livecodebench/code_generation_lite @ 0fe84c3912ea0c4d4a78037083943e8f0c4dd505, release_v6",
   "date": "2026-11-22",
   "deviations": [
@@ -22,6 +28,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "ec5022f6fb1e5ef0434a1594dcb2dbe1ee9d4a9e Anna Sieczka [redacted-email]"
+    ],
+    "bench_first_commit": "ec5022f6fb1e5ef0434a1594dcb2dbe1ee9d4a9e"
+  },
   "score": 16.68,
   "settings": {
     "context": 32768,
@@ -44,9 +56,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/livecodebench-v6/results/bielik-11b-v3.1.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 336,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/336"
+    },
+    "pr_status": "merged (#336)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "e426a60de67bc65c971e27a26da2b131acd2fe7af1064248f1d08043271119dc",
+    "sha256": "a09096e16dd39643004e4a163abbdedc53ac2f5f1e4e2eb6313bbc6b00a1ea33",
+    "sha256_old": "e426a60de67bc65c971e27a26da2b131acd2fe7af1064248f1d08043271119dc",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-v6/results/bielik-11b-v3.1.json"
   },
   "status": "measured",

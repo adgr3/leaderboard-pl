@@ -6,6 +6,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "3c40cd00ef4953a0cb5e9be2ba7906bfd7879396"
+    }
+  ],
   "data_revision": "RULER synthetic tasks generated with the model's tokenizer, seed 20261122, 50 samples per task and length; source files sha256: PaulGrahamEssays.json 8d31e1b660e0f2180bcca6d238e18f77921df9d158611582b860da1762b6d3dd, english_words.json affcd6d45fdf3cc843d585c99c97ad615094e760e6c4756b654bab6c73bc2eca, hotpotqa.json e3da074df24e8369009918aa5cdbdd254dadcde4c63f7569d36afd6f2268caa8, squad.json 80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
   "date": "2026-11-22",
   "deviations": [
@@ -22,6 +28,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "3c40cd00ef4953a0cb5e9be2ba7906bfd7879396 Anna Sieczka [redacted-email]"
+    ],
+    "bench_first_commit": "3c40cd00ef4953a0cb5e9be2ba7906bfd7879396"
+  },
   "score": 71.69,
   "settings": {
     "chat_template_kwargs": null,
@@ -63,9 +75,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/ruler-128k/results/lfm3-1.7b.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 337,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/337"
+    },
+    "pr_status": "merged (#337)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "1f3b8ee3b3e82b849079c9c048e3d724010ae8a8a0b934810bbd15b9c2a72600",
+    "sha256": "316fb5963465cc7a0de0ec521f72dd1c83fb162980b54ccb70882e3c991bdca3",
+    "sha256_old": "1f3b8ee3b3e82b849079c9c048e3d724010ae8a8a0b934810bbd15b9c2a72600",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ruler-128k/results/lfm3-1.7b.json"
   },
   "status": "measured",

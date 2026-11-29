@@ -6,6 +6,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "Zawadzki [redacted-email]",
+      "sha": "3e21dcc44b02c9894a0c0a4e13a372a249fca7d7"
+    }
+  ],
   "data_revision": "ifeval-api",
   "date": "2026-11-26",
   "deviations": [],
@@ -23,6 +29,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "3e21dcc44b02c9894a0c0a4e13a372a249fca7d7 Grzegorz Zawadzki [redacted-email]"
+    ],
+    "bench_first_commit": "3e21dcc44b02c9894a0c0a4e13a372a249fca7d7"
+  },
   "score": 16.82,
   "settings": {
     "category": "Instruction following",
@@ -38,9 +50,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/ifeval/results/slayer1b-1.08-modal.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 313,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/313"
+    },
+    "pr_status": "merged (#313)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "51a3507a6d173bc3e0f9c74f94243aac01169bb14fadaa7fe045957b959b95dd",
+    "sha256": "0ecdd26b603ee9a4b28af3d5f480b57aa852108d776012fa675c82a13c07d959",
+    "sha256_old": "51a3507a6d173bc3e0f9c74f94243aac01169bb14fadaa7fe045957b959b95dd",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/slayer1b-1.08-modal.json"
   },
   "status": "measured",

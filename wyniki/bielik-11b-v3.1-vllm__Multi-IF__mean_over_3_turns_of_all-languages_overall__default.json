@@ -6,6 +6,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "Słota [redacted-email]",
+      "sha": "4fe4d2293fb3b70393c867e0c78d54b8bff75abf"
+    }
+  ],
   "data_revision": "https://huggingface.co/datasets/facebook/Multi-IF @ 0ab97ce0b45c7f57772e8ba2ac1616f4b00bd3aa (multiIF_20241018.csv)",
   "date": "2026-11-19",
   "deviations": [
@@ -22,6 +28,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "4fe4d2293fb3b70393c867e0c78d54b8bff75abf Arkadiusz Słota [redacted-email]"
+    ],
+    "bench_first_commit": "4fe4d2293fb3b70393c867e0c78d54b8bff75abf"
+  },
   "score": 48.66,
   "settings": {
     "max_tokens_per_turn": 8192,
@@ -34,9 +46,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/multi-if/results/bielik-11b-v3.1-vllm.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 329,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/329"
+    },
+    "pr_status": "merged (#329)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "8e0f46149a957b1f391ab1c0b3ea3acc83fc28dfee81d48501abc2409589d35c",
+    "sha256": "0b16e50003fc72828f6e5f30851c7111fa709e957c5e924b9333a32e6c93522a",
+    "sha256_old": "8e0f46149a957b1f391ab1c0b3ea3acc83fc28dfee81d48501abc2409589d35c",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/multi-if/results/bielik-11b-v3.1-vllm.json"
   },
   "status": "measured",

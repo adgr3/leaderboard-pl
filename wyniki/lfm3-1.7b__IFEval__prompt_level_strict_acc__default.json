@@ -6,6 +6,16 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "Zawadzki [redacted-email]",
+      "sha": "17ea1ccdb43cabd63b2a1dfc6803680b5e329a22"
+    },
+    {
+      "author": "Zawadzki [redacted-email]",
+      "sha": "3e21dcc44b02c9894a0c0a4e13a372a249fca7d7"
+    }
+  ],
   "data_revision": "https://huggingface.co/datasets/google/IFEval @ 966cd89545d6b6acfd7638bc708b98261ca58e84",
   "date": "2026-11-19",
   "deviations": [
@@ -22,23 +32,37 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "17ea1ccdb43cabd63b2a1dfc6803680b5e329a22 Grzegorz Zawadzki [redacted-email]",
+      "3e21dcc44b02c9894a0c0a4e13a372a249fca7d7 Grzegorz Zawadzki [redacted-email]"
+    ],
+    "bench_first_commit": "3e21dcc44b02c9894a0c0a4e13a372a249fca7d7"
+  },
+  "scale": "percent",
   "score": 94.64,
   "settings": {
     "max_tokens_per_turn": 32768,
     "max_turns": 1,
     "temperature": 0.6,
     "top_p": 0.95,
-    "trials": 1
+    "trials": 1,
+    "variant": "own vLLM, card settings, reasoning on"
   },
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/ifeval/results/lfm3-1.7b.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 313,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/313"
+    },
+    "pr_status": "merged (#313)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "244a2a7e0dd48c4b5d36a9be824ba991745d9ee3fe541a0a90c237b3d1e3648b",
+    "sha256": "d32ed5750d854c859ce7a7faba2b8616c51963a0aee52e3e056b201d86f7be88",
+    "sha256_old": "244a2a7e0dd48c4b5d36a9be824ba991745d9ee3fe541a0a90c237b3d1e3648b",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/lfm3-1.7b.json"
   },
   "status": "measured",
   "stderr": 0.97,
-  "subset": null
+  "subset": "full test set"
 }

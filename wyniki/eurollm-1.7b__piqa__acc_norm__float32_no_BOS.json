@@ -13,6 +13,24 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "[redacted-email]",
+      "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+    },
+    {
+      "author": "[redacted-email]",
+      "sha": "e4f6dab8cdd340f6d7a8648fe3e7e7fc68c370ea"
+    },
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "1d0c39ddd9536cde7441a02f9cfdf567403768c4"
+    },
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
+    }
+  ],
   "data_revision": "fe82b632887857585cc5482741d19b500868698d",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +48,15 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Aleksander [redacted-email]",
+      "e4f6dab8cdd340f6d7a8648fe3e7e7fc68c370ea Aleksander [redacted-email]",
+      "1d0c39ddd9536cde7441a02f9cfdf567403768c4 Anna Sieczka [redacted-email]",
+      "d00c3c7e26c2500221e711c6107f9ba483058f1c Anna Sieczka [redacted-email]"
+    ],
+    "bench_first_commit": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
+  },
   "score": 0.73449401523395,
   "settings": {
     "category": "Commonsense",
@@ -45,9 +72,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/piqa/eurollm-1.7b/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 179,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/179"
+    },
+    "pr_status": "merged (#179)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "334c67cd8588e218426ae2176dffe1a4021b81d5a0043f2e0af9080b471f81a0",
+    "sha256": "1968d23f8bd0f105d198562faae50aa3038cae3c913038dad2fd4db845b66c8e",
+    "sha256_old": "334c67cd8588e218426ae2176dffe1a4021b81d5a0043f2e0af9080b471f81a0",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/eurollm-1.7b/results.json"
   },
   "status": "measured",

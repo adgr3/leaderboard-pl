@@ -1,0 +1,53 @@
+{
+  "benchmark": "LogiQA",
+  "benchmark_version": "lucasmccabe/logiqa (test split)",
+  "ci95": {
+    "high": 0.325,
+    "low": 0.2
+  },
+  "comparable_to_reference": {
+    "comparable": false,
+    "reason": "preliminary result; protocol/panel differs from full run; see source PR #139"
+  },
+  "data_revision": null,
+  "date": "2026-11-06",
+  "deviations": [
+    "Preliminary panel result (n=200); full run also available in same source file."
+  ],
+  "family": "Slayer",
+  "harness": {
+    "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
+    "name": "benchmarks-fabryka-ai logiqa harness"
+  },
+  "judge": null,
+  "measured_by": "adgr3",
+  "metric": "accuracy",
+  "model": "slayer1b-1.06",
+  "model_revision": "Slayer1B-1.06-SFT-GGUF (as in source)",
+  "n": 200,
+  "n_empty": null,
+  "n_overflow": null,
+  "null_reason": null,
+  "scale": "fraction",
+  "score": 0.26,
+  "settings": {
+    "preliminary": true,
+    "protocol": "Space/proto",
+    "variant": "slayer_panel200"
+  },
+  "source": {
+    "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
+    "path": "research/benchmarks/logiqa/results/logiqa.json",
+    "pr": {
+      "number": 139,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/139"
+    },
+    "pr_status": "merged (#139)",
+    "repo": "slayerlabs/benchmarks-fabryka-ai",
+    "sha256": "80f2ce9fe68beae22e255d2a5d47337c622ce93642d0f7f508b838a27eb35bbb",
+    "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/benchmarks/logiqa/results/logiqa.json"
+  },
+  "status": "measured",
+  "stderr": 0.031093957143700307,
+  "subset": "200-question panel"
+}

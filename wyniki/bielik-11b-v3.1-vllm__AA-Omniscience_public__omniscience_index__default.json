@@ -6,6 +6,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "Słota [redacted-email]",
+      "sha": "43fce2a55917ba17c6fccea1407d986b1e1f3097"
+    }
+  ],
   "data_revision": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public @ e4883edbb9f5ccf2b2a8fdc6fb65e01a58e99849",
   "date": "2026-11-19",
   "deviations": [
@@ -28,6 +34,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "43fce2a55917ba17c6fccea1407d986b1e1f3097 Arkadiusz Słota [redacted-email]"
+    ],
+    "bench_first_commit": "43fce2a55917ba17c6fccea1407d986b1e1f3097"
+  },
   "score": -77.33,
   "settings": {
     "judge": {
@@ -47,9 +59,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/aa-omniscience/results/bielik-11b-v3.1-vllm.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 327,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/327"
+    },
+    "pr_status": "merged (#327)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "93a42c9cfdf5d0706be802f9ecb35648fbf9ce23042959324a0f4ec52a7d4f62",
+    "sha256": "d0c0fa0c290bdbd016c394597404965db6fe50aee683947bdb0e8e383a2e2624",
+    "sha256_old": "93a42c9cfdf5d0706be802f9ecb35648fbf9ce23042959324a0f4ec52a7d4f62",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/aa-omniscience/results/bielik-11b-v3.1-vllm.json"
   },
   "status": "measured",

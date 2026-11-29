@@ -13,6 +13,24 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4"
+    },
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "b9733ff599cacba9fbf9e2f61fc526c93aaaddc0"
+    },
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "1d0c39ddd9536cde7441a02f9cfdf567403768c4"
+    },
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
+    }
+  ],
   "data_revision": "full-run-2026-11",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +48,15 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4 Anna Sieczka [redacted-email]",
+      "b9733ff599cacba9fbf9e2f61fc526c93aaaddc0 Anna Sieczka [redacted-email]",
+      "1d0c39ddd9536cde7441a02f9cfdf567403768c4 Anna Sieczka [redacted-email]",
+      "d00c3c7e26c2500221e711c6107f9ba483058f1c Anna Sieczka [redacted-email]"
+    ],
+    "bench_first_commit": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
+  },
   "score": 0.8148059701492537,
   "settings": {
     "category": "Language modeling and linguistics",
@@ -47,9 +74,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/blimp/slayer1b-1.09-k40000/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 200,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/200"
+    },
+    "pr_status": "merged (#200)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "b43119cd1f3e4bb172b570d08971148137816215efeffbd0e2e797639d60ceb6",
+    "sha256": "e69c4da2c4a092ac2e9e54b03b627e738fa913210eea547a1192ca5996daaa07",
+    "sha256_old": "b43119cd1f3e4bb172b570d08971148137816215efeffbd0e2e797639d60ceb6",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/slayer1b-1.09-k40000/results.json"
   },
   "status": "measured",

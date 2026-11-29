@@ -13,6 +13,28 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "Ogrodzki [redacted-email]",
+      "sha": "f6c80ab730d174203c4029ff5527361e6689cfe3"
+    },
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4"
+    },
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "57e72190edbd2989ffc56296e49afafd2155400a"
+    },
+    {
+      "author": "[redacted-email]",
+      "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+    },
+    {
+      "author": "[redacted-email]",
+      "sha": "e4f6dab8cdd340f6d7a8648fe3e7e7fc68c370ea"
+    }
+  ],
   "data_revision": "6b8fb528fccf7dd0e0fdd3b06465b4af95507ec8",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +52,16 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "f6c80ab730d174203c4029ff5527361e6689cfe3 Aleksander Ogrodzki [redacted-email]",
+      "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4 Anna Sieczka [redacted-email]",
+      "57e72190edbd2989ffc56296e49afafd2155400a Anna Sieczka [redacted-email]",
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Aleksander [redacted-email]",
+      "e4f6dab8cdd340f6d7a8648fe3e7e7fc68c370ea Aleksander [redacted-email]"
+    ],
+    "bench_first_commit": "e4f6dab8cdd340f6d7a8648fe3e7e7fc68c370ea"
+  },
   "score": 0.4579856394333398,
   "settings": {
     "category": "Language modeling and linguistics",
@@ -47,9 +79,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/lambada/slayer1b-1.09-k70000/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 334,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/334"
+    },
+    "pr_status": "merged (#334)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "b38d08499f32a9362d01242a57183bdcb77598260af9dd7d0caa1d8cb1a3c179",
+    "sha256": "cc3ced373b68b7ae0c17f318073ca160f92ac558267c3b742515a1ab46fea3d8",
+    "sha256_old": "b38d08499f32a9362d01242a57183bdcb77598260af9dd7d0caa1d8cb1a3c179",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/slayer1b-1.09-k70000/results.json"
   },
   "status": "measured",

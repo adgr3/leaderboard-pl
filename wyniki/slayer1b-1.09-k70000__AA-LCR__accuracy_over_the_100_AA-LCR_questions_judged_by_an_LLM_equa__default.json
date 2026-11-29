@@ -6,6 +6,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "[redacted-email]",
+      "sha": "5402d839174ef5de7512d2197e10c8dc23c8f0dd"
+    }
+  ],
   "data_revision": "ArtificialAnalysis/AA-LCR @ 9a77ef56b717057ade24ceab4d273712a0b4f19e: AA-LCR_Dataset.csv and extracted_text/AA-LCR_extracted-text.zip",
   "date": "2026-11-23",
   "deviations": [
@@ -22,6 +28,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": "not run: the 4096-token context window does not hold any AA-LCR prompt: the shortest of 100 prompts has 85211 tokens, the longest 135882; the benchmark is not cut down (no truncation, chunking or retrieval)",
+  "provenance_extra": {
+    "bench_commits": [
+      "5402d839174ef5de7512d2197e10c8dc23c8f0dd Dario [redacted-email]"
+    ],
+    "bench_first_commit": "5402d839174ef5de7512d2197e10c8dc23c8f0dd"
+  },
   "score": null,
   "settings": {
     "context_window": 4096,
@@ -35,9 +47,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/aa-lcr/results/slayer1b-1.09-k70000.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 340,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/340"
+    },
+    "pr_status": "merged (#340)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "e73cf7660c1195de8d9ed475db70496186c7f3cee2632a586eb8f423088f4912",
+    "sha256": "05f9feccaca384eb00fc4d9cb4972172f125b6a4659fcb84c4abad7edf0214c5",
+    "sha256_old": "e73cf7660c1195de8d9ed475db70496186c7f3cee2632a586eb8f423088f4912",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/aa-lcr/results/slayer1b-1.09-k70000.json"
   },
   "status": "null",

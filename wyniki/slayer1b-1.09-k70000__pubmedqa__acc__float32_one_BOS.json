@@ -13,6 +13,16 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "Ogrodzki [redacted-email]",
+      "sha": "f6c80ab730d174203c4029ff5527361e6689cfe3"
+    },
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4"
+    }
+  ],
   "data_revision": "6b8fb528fccf7dd0e0fdd3b06465b4af95507ec8",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +40,13 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "f6c80ab730d174203c4029ff5527361e6689cfe3 Aleksander Ogrodzki [redacted-email]",
+      "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4 Anna Sieczka [redacted-email]"
+    ],
+    "bench_first_commit": "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4"
+  },
   "score": 0.552,
   "settings": {
     "category": "Knowledge (medical)",
@@ -47,9 +64,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/pubmedqa/slayer1b-1.09-k70000/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 334,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/334"
+    },
+    "pr_status": "merged (#334)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "06d1908604f0fdc9727aae68cd7d4d93de70f1d8381ddc05d7c15ce336b86a9a",
+    "sha256": "24d5a027d57bbe2ed8a5293664a64ff1f19a974b0bdd5d7bde7907a0ea487661",
+    "sha256_old": "06d1908604f0fdc9727aae68cd7d4d93de70f1d8381ddc05d7c15ce336b86a9a",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/slayer1b-1.09-k70000/results.json"
   },
   "status": "measured",

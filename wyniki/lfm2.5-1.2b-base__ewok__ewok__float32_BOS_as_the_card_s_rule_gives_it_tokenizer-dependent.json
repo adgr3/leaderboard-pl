@@ -6,6 +6,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "[redacted-email]",
+      "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+    }
+  ],
   "data_revision": "full-run-2026-11",
   "date": "2026-11-26",
   "deviations": [
@@ -26,6 +32,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Aleksander [redacted-email]"
+    ],
+    "bench_first_commit": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+  },
   "score": 0.6129401005944216,
   "settings": {
     "category": "Commonsense",
@@ -44,9 +56,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/ewok/lfm2.5-1.2b-base/results_rozszerzone.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 179,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/179"
+    },
+    "pr_status": "merged (#179)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "4efe0c55fec2110536ba70ecfc6bdebe596dad3f29ad91488487a43ee4d2bac7",
+    "sha256": "94f493b05caf2dab781651beccd487e589f41cc5ab00efe9efa6c555e134b26f",
+    "sha256_old": "4efe0c55fec2110536ba70ecfc6bdebe596dad3f29ad91488487a43ee4d2bac7",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/lfm2.5-1.2b-base/results_rozszerzone.json"
   },
   "status": "measured",

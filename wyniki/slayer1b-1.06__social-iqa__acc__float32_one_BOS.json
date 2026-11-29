@@ -13,6 +13,24 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "[redacted-email]",
+      "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+    },
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "b9733ff599cacba9fbf9e2f61fc526c93aaaddc0"
+    },
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "1d0c39ddd9536cde7441a02f9cfdf567403768c4"
+    },
+    {
+      "author": "Sieczka [redacted-email]",
+      "sha": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
+    }
+  ],
   "data_revision": "fe82b632887857585cc5482741d19b500868698d",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +48,15 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Aleksander [redacted-email]",
+      "b9733ff599cacba9fbf9e2f61fc526c93aaaddc0 Anna Sieczka [redacted-email]",
+      "1d0c39ddd9536cde7441a02f9cfdf567403768c4 Anna Sieczka [redacted-email]",
+      "d00c3c7e26c2500221e711c6107f9ba483058f1c Anna Sieczka [redacted-email]"
+    ],
+    "bench_first_commit": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
+  },
   "score": 0.38945752302968273,
   "settings": {
     "category": "Commonsense",
@@ -45,9 +72,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/social-iqa/slayer1b-1.06/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 179,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/179"
+    },
+    "pr_status": "merged (#179)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "44ea9643c8ca4895723b9ca3efe93847e07e6ebaf46442227cc4bbb2729d6da7",
+    "sha256": "61e38f4bcbf87e5cfbd3ca50005ed94abd0c3381c0a753fad5e4f6736edbfb54",
+    "sha256_old": "44ea9643c8ca4895723b9ca3efe93847e07e6ebaf46442227cc4bbb2729d6da7",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/slayer1b-1.06/results.json"
   },
   "status": "measured",

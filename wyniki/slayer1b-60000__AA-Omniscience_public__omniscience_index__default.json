@@ -6,6 +6,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "author": "Słota [redacted-email]",
+      "sha": "43fce2a55917ba17c6fccea1407d986b1e1f3097"
+    }
+  ],
   "data_revision": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public @ e4883edbb9f5ccf2b2a8fdc6fb65e01a58e99849",
   "date": "2026-11-19",
   "deviations": [
@@ -28,6 +34,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "43fce2a55917ba17c6fccea1407d986b1e1f3097 Arkadiusz Słota [redacted-email]"
+    ],
+    "bench_first_commit": "43fce2a55917ba17c6fccea1407d986b1e1f3097"
+  },
   "score": -59.33,
   "settings": {
     "chat_template": false,
@@ -46,9 +58,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/aa-omniscience/results/slayer1b-60000.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 327,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/327"
+    },
+    "pr_status": "merged (#327)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "b80a1bd84f25bec0346922a6f089e359b96dd81a6f23643bc17a23c31ed64c10",
+    "sha256": "696acd91246ad4c4bab3254c041d6eb2afbedd3276612fb658d971e6559ad4b5",
+    "sha256_old": "b80a1bd84f25bec0346922a6f089e359b96dd81a6f23643bc17a23c31ed64c10",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/aa-omniscience/results/slayer1b-60000.json"
   },
   "status": "measured",
