@@ -1221,6 +1221,7 @@ Kompresja tokenizera na korpusie held-out: średnia liczba bajtów UTF-8 na toke
 - Najnowszy rekord: 2026-11-26
 - SHA-256 danych (`wyniki/*.json`): `5009d2058ea6d4d0a922a272a78cff0e8d467ee42a213b842e5796f47fb039a6`
 - Rekordy per measured_by: {'adgr3': 37, 'bench-team': 327} (adgr3: 37)
-- Modele w rankingu głównym (komplet 15/15): 16 / 17
-- Pełna lista: [docs/wszystkie_rekordy.md](docs/wszystkie_rekordy.md)
+- Modele w rankingu g??wnym (komplet 15/15): 16 / 17
+- Licencja: kod MIT; nasze pomiary (`measured_by=adgr3`) CC-BY-4.0; wyniki zespo?u Bench (`measured_by=bench-team`) przytoczone z linkami do ?r?d?a, bez pliku licencji w repo ?r?d?owym ? nieobj?te licencj? tego zbioru. Wyniki zespo?u Bench pochodz? z otwartego repo slayerlabs/benchmarks-fabryka-ai; zach?camy do zajrzenia do ?r?de?.
+- Pe?na lista: [docs/wszystkie_rekordy.md](docs/wszystkie_rekordy.md)
 
