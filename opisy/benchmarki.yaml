@@ -499,3 +499,130 @@ LogiQA:
   source_note: 'Preliminary result from slayerlabs/benchmarks-fabryka-ai PR #139; panel and full test reported.'
   notes_pl: 'Wynik wstępny (panel 200 i pełny test) z PR #139; nieporównywalny do pełnego protokołu.'
   notes_en: 'Preliminary result (200-question panel and full test) from PR #139; not comparable to full protocol.'
+
+BeleBele-PL:
+  display_pl: BeleBele-PL
+  display_en: BeleBele-PL
+  family: knowledge_reasoning
+  family_pl: Wiedza i rozumowanie
+  family_en: Knowledge and reasoning
+  measures_pl: BeleBele po polsku; wielokrotnego wyboru czytanie ze zrozumieniem na przetasowanych odpowiedziach (answer letter permuted).
+  measures_en: BeleBele in Polish; multiple-choice reading comprehension with permuted answer letters.
+  language: pl
+  metric: acc
+  direction: higher
+  n_items: 900
+  source_url: https://huggingface.co/SlayerLab/Slayer1B-1.10
+  source_note: Slayer1B 1.10 panel (SlayerLab/Slayer1B); n=900 from model card table.
+BoolQ:
+  display_pl: BoolQ
+  display_en: BoolQ
+  family: knowledge_reasoning
+  family_pl: Wiedza i rozumowanie
+  family_en: Knowledge and reasoning
+  measures_pl: BoolQ; klasyfikacja tak/nie na pytaniach z naturalnego języka.
+  measures_en: BoolQ; yes/no question answering from natural language.
+  language: en
+  metric: acc
+  direction: higher
+  n_items: 3270
+  source_url: https://huggingface.co/SlayerLab/Slayer1B-1.10
+  source_note: Slayer1B 1.10 panel (SlayerLab/Slayer1B); n=3270 from model card table.
+MMLU-PL:
+  display_pl: MMLU-PL
+  display_en: MMLU-PL
+  family: knowledge_reasoning
+  family_pl: Wiedza i rozumowanie
+  family_en: Knowledge and reasoning
+  measures_pl: MMLU po polsku; wielokrotnego wyboru wiedza i rozumowanie (litera odpowiedzi oraz dokończenie).
+  measures_en: MMLU in Polish; multiple-choice knowledge and reasoning (answer letter and cloze completion).
+  language: pl
+  metric: acc
+  direction: higher
+  n_items: 14042
+  source_url: https://huggingface.co/SlayerLab/Slayer1B-1.10
+  source_note: Slayer1B 1.10 panel (SlayerLab/Slayer1B); n=14042 from model card table.
+GSM8K:
+  display_pl: GSM8K
+  display_en: GSM8K
+  family: knowledge_reasoning
+  family_pl: Wiedza i rozumowanie
+  family_en: Knowledge and reasoning
+  measures_pl: GSM8K; szkolne zadania matematyczne (5-shot, strict answer match).
+  measures_en: GSM8K; grade-school math word problems (5-shot, strict answer match).
+  language: en
+  metric: strict
+  direction: higher
+  n_items: 1319
+  source_url: https://huggingface.co/SlayerLab/Slayer1B-1.10
+  source_note: Slayer1B 1.10 panel (SlayerLab/Slayer1B); n=1319 from model card table.
+HumanEval:
+  display_pl: HumanEval
+  display_en: HumanEval
+  family: code
+  family_pl: Kod
+  family_en: Code
+  measures_pl: HumanEval; generowanie kodu Python z testów (pass@1).
+  measures_en: HumanEval; Python code generation evaluated by tests (pass@1).
+  language: en
+  metric: pass@1
+  direction: higher
+  n_items: 164
+  source_url: https://huggingface.co/SlayerLab/Slayer1B-1.10
+  source_note: Slayer1B 1.10 panel (SlayerLab/Slayer1B); n=164 from model card table.
+MBPP:
+  display_pl: MBPP
+  display_en: MBPP
+  family: code
+  family_pl: Kod
+  family_en: Code
+  measures_pl: MBPP; generowanie kodu Python z opisu (pass@1).
+  measures_en: MBPP; Python code generation from descriptions (pass@1).
+  language: en
+  metric: pass@1
+  direction: higher
+  n_items: 257
+  source_url: https://huggingface.co/SlayerLab/Slayer1B-1.10
+  source_note: Slayer1B 1.10 panel (SlayerLab/Slayer1B); n=257 from model card table.
+HumanEval+:
+  display_pl: HumanEval+
+  display_en: HumanEval+
+  family: code
+  family_pl: Kod
+  family_en: Code
+  measures_pl: HumanEval+ (EvalPlus); rozszerzone testy dla HumanEval (pass@1).
+  measures_en: HumanEval+ (EvalPlus); extended tests for HumanEval (pass@1).
+  language: en
+  metric: pass@1
+  direction: higher
+  n_items: 164
+  source_url: https://huggingface.co/SlayerLab/Slayer1B-1.10
+  source_note: Slayer1B 1.10 panel (SlayerLab/Slayer1B); EvalPlus.
+MBPP+:
+  display_pl: MBPP+
+  display_en: MBPP+
+  family: code
+  family_pl: Kod
+  family_en: Code
+  measures_pl: MBPP+ (EvalPlus); rozszerzone testy dla MBPP (pass@1).
+  measures_en: MBPP+ (EvalPlus); extended tests for MBPP (pass@1).
+  language: en
+  metric: pass@1
+  direction: higher
+  n_items: 378
+  source_url: https://huggingface.co/SlayerLab/Slayer1B-1.10
+  source_note: Slayer1B 1.10 panel (SlayerLab/Slayer1B); EvalPlus.
+CRUXEval-O:
+  display_pl: CRUXEval-O
+  display_en: CRUXEval-O
+  family: code
+  family_pl: Kod
+  family_en: Code
+  measures_pl: CRUXEval-O; model podaje wynik krótkiej funkcji (odsetek udzielonych odpowiedzi i poprawność wśród nich).
+  measures_en: CRUXEval-O; model states the output of a short function (answered rate and correctness among answered).
+  language: en
+  metric: answered_pct
+  direction: higher
+  n_items: 389
+  source_url: https://huggingface.co/SlayerLab/Slayer1B-1.10
+  source_note: Slayer1B 1.10 panel (SlayerLab/Slayer1B); CRUXEval-O.
