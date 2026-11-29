@@ -8,7 +8,7 @@
   },
   "contributors": [
     {
-      "author": "Słota [redacted-email]",
+      "login": "Maggio333",
       "sha": "c46b8c28c76f8fe092772978c050bf70bf262367"
     }
   ],
@@ -30,7 +30,7 @@
   "null_reason": "Overall Acc needs the web_search categories (200 tasks, 40% x 1/2 of the weight), which were not run: they need a search API key. See other_metrics.",
   "provenance_extra": {
     "bench_commits": [
-      "c46b8c28c76f8fe092772978c050bf70bf262367 Arkadiusz Słota [redacted-email]"
+      "c46b8c28c76f8fe092772978c050bf70bf262367 Maggio333"
     ],
     "bench_first_commit": "c46b8c28c76f8fe092772978c050bf70bf262367"
   },

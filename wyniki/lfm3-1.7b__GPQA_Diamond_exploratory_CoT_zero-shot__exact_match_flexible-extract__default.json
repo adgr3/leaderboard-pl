@@ -8,7 +8,7 @@
   },
   "contributors": [
     {
-      "author": "[redacted-email]",
+      "login": "DarioRSL",
       "sha": "890ad0d544becc6e1822526226f2226c8150d031"
     }
   ],
@@ -30,7 +30,7 @@
   "null_reason": null,
   "provenance_extra": {
     "bench_commits": [
-      "890ad0d544becc6e1822526226f2226c8150d031 Dario [redacted-email]"
+      "890ad0d544becc6e1822526226f2226c8150d031 DarioRSL"
     ],
     "bench_first_commit": "890ad0d544becc6e1822526226f2226c8150d031"
   },

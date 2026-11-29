@@ -8,7 +8,7 @@
   },
   "contributors": [
     {
-      "author": "Sieczka [redacted-email]",
+      "login": "LoIlita",
       "sha": "3c40cd00ef4953a0cb5e9be2ba7906bfd7879396"
     }
   ],
@@ -30,7 +30,7 @@
   "null_reason": "the 4096-token context window does not hold a 131072-token RULER sample",
   "provenance_extra": {
     "bench_commits": [
-      "3c40cd00ef4953a0cb5e9be2ba7906bfd7879396 Anna Sieczka [redacted-email]"
+      "3c40cd00ef4953a0cb5e9be2ba7906bfd7879396 LoIlita"
     ],
     "bench_first_commit": "3c40cd00ef4953a0cb5e9be2ba7906bfd7879396"
   },

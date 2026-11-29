@@ -8,15 +8,15 @@
   },
   "contributors": [
     {
-      "author": "[redacted-email]",
+      "login": "adgr3",
       "sha": "89f4667ecedf0cfdd8741162435484d552b72afb"
     },
     {
-      "author": "Sieczka [redacted-email]",
+      "login": "LoIlita",
       "sha": "0cb27df7f21f89ab5027ac692020dbb7b1e04add"
     },
     {
-      "author": "[redacted-email]",
+      "login": "adgr3",
       "sha": "d639ec6c99cb371239bc79fc5db9598aed4457c5"
     }
   ],
@@ -40,9 +40,9 @@
   "null_reason": null,
   "provenance_extra": {
     "bench_commits": [
-      "89f4667ecedf0cfdd8741162435484d552b72afb adgr3 [redacted-email]",
-      "0cb27df7f21f89ab5027ac692020dbb7b1e04add Anna Sieczka [redacted-email]",
-      "d639ec6c99cb371239bc79fc5db9598aed4457c5 adgr3 [redacted-email]"
+      "89f4667ecedf0cfdd8741162435484d552b72afb adgr3",
+      "0cb27df7f21f89ab5027ac692020dbb7b1e04add LoIlita",
+      "d639ec6c99cb371239bc79fc5db9598aed4457c5 adgr3"
     ],
     "bench_first_commit": "d639ec6c99cb371239bc79fc5db9598aed4457c5"
   },

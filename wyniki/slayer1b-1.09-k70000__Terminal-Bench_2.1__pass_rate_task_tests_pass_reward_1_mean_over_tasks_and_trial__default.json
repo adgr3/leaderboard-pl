@@ -8,7 +8,7 @@
   },
   "contributors": [
     {
-      "author": "Ogrodzki [redacted-email]",
+      "login": "Elwenor",
       "sha": "2f4c0491a2c78b44f3ca4bbdb43e67a29204a9ec"
     }
   ],
@@ -30,7 +30,7 @@
   "null_reason": "not run: a base model without a chat template or a tool-call format, so OpenCode cannot drive it (see README)",
   "provenance_extra": {
     "bench_commits": [
-      "2f4c0491a2c78b44f3ca4bbdb43e67a29204a9ec Aleksander Ogrodzki [redacted-email]"
+      "2f4c0491a2c78b44f3ca4bbdb43e67a29204a9ec Elwenor"
     ],
     "bench_first_commit": "2f4c0491a2c78b44f3ca4bbdb43e67a29204a9ec"
   },

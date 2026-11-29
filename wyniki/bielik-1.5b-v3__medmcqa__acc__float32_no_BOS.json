@@ -15,7 +15,7 @@
   },
   "contributors": [
     {
-      "author": "[redacted-email]",
+      "login": "Elwenor",
       "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
     }
   ],
@@ -38,7 +38,7 @@
   "null_reason": null,
   "provenance_extra": {
     "bench_commits": [
-      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Aleksander [redacted-email]"
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Elwenor"
     ],
     "bench_first_commit": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
   },

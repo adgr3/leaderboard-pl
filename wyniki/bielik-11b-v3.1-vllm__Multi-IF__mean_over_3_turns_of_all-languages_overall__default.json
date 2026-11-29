@@ -8,7 +8,7 @@
   },
   "contributors": [
     {
-      "author": "Słota [redacted-email]",
+      "login": "Maggio333",
       "sha": "4fe4d2293fb3b70393c867e0c78d54b8bff75abf"
     }
   ],
@@ -30,7 +30,7 @@
   "null_reason": null,
   "provenance_extra": {
     "bench_commits": [
-      "4fe4d2293fb3b70393c867e0c78d54b8bff75abf Arkadiusz Słota [redacted-email]"
+      "4fe4d2293fb3b70393c867e0c78d54b8bff75abf Maggio333"
     ],
     "bench_first_commit": "4fe4d2293fb3b70393c867e0c78d54b8bff75abf"
   },

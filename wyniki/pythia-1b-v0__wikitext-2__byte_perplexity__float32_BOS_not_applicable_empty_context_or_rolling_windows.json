@@ -15,19 +15,19 @@
   },
   "contributors": [
     {
-      "author": "Sieczka [redacted-email]",
+      "login": "LoIlita",
       "sha": "57e72190edbd2989ffc56296e49afafd2155400a"
     },
     {
-      "author": "[redacted-email]",
+      "login": "Elwenor",
       "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
     },
     {
-      "author": "Sieczka [redacted-email]",
+      "login": "LoIlita",
       "sha": "1d0c39ddd9536cde7441a02f9cfdf567403768c4"
     },
     {
-      "author": "Sieczka [redacted-email]",
+      "login": "LoIlita",
       "sha": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
     }
   ],
@@ -50,10 +50,10 @@
   "null_reason": null,
   "provenance_extra": {
     "bench_commits": [
-      "57e72190edbd2989ffc56296e49afafd2155400a Anna Sieczka [redacted-email]",
-      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Aleksander [redacted-email]",
-      "1d0c39ddd9536cde7441a02f9cfdf567403768c4 Anna Sieczka [redacted-email]",
-      "d00c3c7e26c2500221e711c6107f9ba483058f1c Anna Sieczka [redacted-email]"
+      "57e72190edbd2989ffc56296e49afafd2155400a LoIlita",
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Elwenor",
+      "1d0c39ddd9536cde7441a02f9cfdf567403768c4 LoIlita",
+      "d00c3c7e26c2500221e711c6107f9ba483058f1c LoIlita"
     ],
     "bench_first_commit": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
   },

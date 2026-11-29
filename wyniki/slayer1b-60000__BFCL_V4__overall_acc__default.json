@@ -8,11 +8,11 @@
   },
   "contributors": [
     {
-      "author": "Słota [redacted-email]",
+      "login": "Maggio333",
       "sha": "c46b8c28c76f8fe092772978c050bf70bf262367"
     },
     {
-      "author": "Słota [redacted-email]",
+      "login": "Maggio333",
       "sha": "f2a93d584693715c4b53926d000f1bc361c5e406"
     }
   ],
@@ -34,8 +34,8 @@
   "null_reason": "Slayer 1B is a base model without a chat template or tool-calling format; the serving endpoint rejects requests with tools (HTTP 400), so no syntactically valid call is possible.",
   "provenance_extra": {
     "bench_commits": [
-      "c46b8c28c76f8fe092772978c050bf70bf262367 Arkadiusz Słota [redacted-email]",
-      "f2a93d584693715c4b53926d000f1bc361c5e406 Arkadiusz Słota [redacted-email]"
+      "c46b8c28c76f8fe092772978c050bf70bf262367 Maggio333",
+      "f2a93d584693715c4b53926d000f1bc361c5e406 Maggio333"
     ],
     "bench_first_commit": "f2a93d584693715c4b53926d000f1bc361c5e406"
   },

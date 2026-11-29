@@ -8,7 +8,7 @@
   },
   "contributors": [
     {
-      "author": "Sieczka [redacted-email]",
+      "login": "LoIlita",
       "sha": "11f0c5723383d45f14eac31bb22c42e1748f4236"
     }
   ],
@@ -30,7 +30,7 @@
   "null_reason": null,
   "provenance_extra": {
     "bench_commits": [
-      "11f0c5723383d45f14eac31bb22c42e1748f4236 Anna Sieczka [redacted-email]"
+      "11f0c5723383d45f14eac31bb22c42e1748f4236 LoIlita"
     ],
     "bench_first_commit": "11f0c5723383d45f14eac31bb22c42e1748f4236"
   },

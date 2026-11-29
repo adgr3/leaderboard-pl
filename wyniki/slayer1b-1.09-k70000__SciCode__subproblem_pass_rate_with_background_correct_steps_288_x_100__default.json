@@ -8,15 +8,15 @@
   },
   "contributors": [
     {
-      "author": "[redacted-email]",
+      "login": "adgr3",
       "sha": "718a503be9b7bbddc42bfbcb2e285f8a7909bfc8"
     },
     {
-      "author": "[redacted-email]",
+      "login": "adgr3",
       "sha": "5379932bff8b24e6a7c43b000d9ff2ac1df674c0"
     },
     {
-      "author": "Sieczka [redacted-email]",
+      "login": "LoIlita",
       "sha": "11f0c5723383d45f14eac31bb22c42e1748f4236"
     }
   ],
@@ -38,9 +38,9 @@
   "null_reason": "with_background: 216/288 subproblems (75.0%) had prompt_tokens > 4096 - SLAYER_MIN_ANSWER_TOKENS (256), so they were recorded as context_overflow/unsupported per PROTOCOL.md Amendment 3; headline score is null. Overflow is caused by inserting prior steps' long degenerate extracted outputs into subsequent with-background prompts. See other_metrics.with_background.unsupported and Amendment 3 'Result after the run'.",
   "provenance_extra": {
     "bench_commits": [
-      "718a503be9b7bbddc42bfbcb2e285f8a7909bfc8 adgr3 [redacted-email]",
-      "5379932bff8b24e6a7c43b000d9ff2ac1df674c0 adgr3 [redacted-email]",
-      "11f0c5723383d45f14eac31bb22c42e1748f4236 Anna Sieczka [redacted-email]"
+      "718a503be9b7bbddc42bfbcb2e285f8a7909bfc8 adgr3",
+      "5379932bff8b24e6a7c43b000d9ff2ac1df674c0 adgr3",
+      "11f0c5723383d45f14eac31bb22c42e1748f4236 LoIlita"
     ],
     "bench_first_commit": "11f0c5723383d45f14eac31bb22c42e1748f4236"
   },

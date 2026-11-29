@@ -8,7 +8,7 @@
   },
   "contributors": [
     {
-      "author": "Ogrodzki [redacted-email]",
+      "login": "Elwenor",
       "sha": "f6c80ab730d174203c4029ff5527361e6689cfe3"
     }
   ],
@@ -31,7 +31,7 @@
   "null_reason": null,
   "provenance_extra": {
     "bench_commits": [
-      "f6c80ab730d174203c4029ff5527361e6689cfe3 Aleksander Ogrodzki [redacted-email]"
+      "f6c80ab730d174203c4029ff5527361e6689cfe3 Elwenor"
     ],
     "bench_first_commit": "f6c80ab730d174203c4029ff5527361e6689cfe3"
   },

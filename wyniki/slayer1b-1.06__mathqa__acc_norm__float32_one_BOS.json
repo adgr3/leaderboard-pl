@@ -15,19 +15,19 @@
   },
   "contributors": [
     {
-      "author": "[redacted-email]",
+      "login": "Elwenor",
       "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
     },
     {
-      "author": "[redacted-email]",
+      "login": "KateMajzel",
       "sha": "9c4267ec1722e6d064f87016552c609c6083bbee"
     },
     {
-      "author": "[redacted-email]",
+      "login": "adgr3",
       "sha": "a796cba0050fa916918b4c0b15cc6c9e6a7214ed"
     },
     {
-      "author": "[redacted-email]",
+      "login": "adgr3",
       "sha": "e4dd54f7104c28fb5b19015a58b215892d975175"
     }
   ],
@@ -50,10 +50,10 @@
   "null_reason": null,
   "provenance_extra": {
     "bench_commits": [
-      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Aleksander [redacted-email]",
-      "9c4267ec1722e6d064f87016552c609c6083bbee KateMajzel [redacted-email]",
-      "a796cba0050fa916918b4c0b15cc6c9e6a7214ed adgr3 [redacted-email]",
-      "e4dd54f7104c28fb5b19015a58b215892d975175 adgr3 [redacted-email]"
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Elwenor",
+      "9c4267ec1722e6d064f87016552c609c6083bbee KateMajzel",
+      "a796cba0050fa916918b4c0b15cc6c9e6a7214ed adgr3",
+      "e4dd54f7104c28fb5b19015a58b215892d975175 adgr3"
     ],
     "bench_first_commit": "e4dd54f7104c28fb5b19015a58b215892d975175"
   },

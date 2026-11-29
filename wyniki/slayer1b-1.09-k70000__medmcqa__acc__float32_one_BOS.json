@@ -15,11 +15,11 @@
   },
   "contributors": [
     {
-      "author": "Ogrodzki [redacted-email]",
+      "login": "Elwenor",
       "sha": "f6c80ab730d174203c4029ff5527361e6689cfe3"
     },
     {
-      "author": "Sieczka [redacted-email]",
+      "login": "LoIlita",
       "sha": "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4"
     }
   ],
@@ -42,8 +42,8 @@
   "null_reason": null,
   "provenance_extra": {
     "bench_commits": [
-      "f6c80ab730d174203c4029ff5527361e6689cfe3 Aleksander Ogrodzki [redacted-email]",
-      "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4 Anna Sieczka [redacted-email]"
+      "f6c80ab730d174203c4029ff5527361e6689cfe3 Elwenor",
+      "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4 LoIlita"
     ],
     "bench_first_commit": "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4"
   },

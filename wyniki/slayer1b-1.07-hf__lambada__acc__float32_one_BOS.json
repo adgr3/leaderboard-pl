@@ -15,11 +15,11 @@
   },
   "contributors": [
     {
-      "author": "[redacted-email]",
+      "login": "Elwenor",
       "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
     },
     {
-      "author": "[redacted-email]",
+      "login": "Elwenor",
       "sha": "e4f6dab8cdd340f6d7a8648fe3e7e7fc68c370ea"
     }
   ],
@@ -42,8 +42,8 @@
   "null_reason": null,
   "provenance_extra": {
     "bench_commits": [
-      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Aleksander [redacted-email]",
-      "e4f6dab8cdd340f6d7a8648fe3e7e7fc68c370ea Aleksander [redacted-email]"
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Elwenor",
+      "e4f6dab8cdd340f6d7a8648fe3e7e7fc68c370ea Elwenor"
     ],
     "bench_first_commit": "e4f6dab8cdd340f6d7a8648fe3e7e7fc68c370ea"
   },

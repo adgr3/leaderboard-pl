@@ -8,7 +8,7 @@
   },
   "contributors": [
     {
-      "author": "Zawadzki [redacted-email]",
+      "login": "unknown",
       "sha": "3e21dcc44b02c9894a0c0a4e13a372a249fca7d7"
     }
   ],
@@ -31,7 +31,7 @@
   "null_reason": null,
   "provenance_extra": {
     "bench_commits": [
-      "3e21dcc44b02c9894a0c0a4e13a372a249fca7d7 Grzegorz Zawadzki [redacted-email]"
+      "3e21dcc44b02c9894a0c0a4e13a372a249fca7d7 unknown"
     ],
     "bench_first_commit": "3e21dcc44b02c9894a0c0a4e13a372a249fca7d7"
   },
