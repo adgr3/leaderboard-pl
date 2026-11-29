@@ -174,7 +174,7 @@ Public dataset of benchmark result records used by `adgr3/leaderboard-pl`.
 - Code: MIT.
 - Our measurements (`measured_by=adgr3`): CC-BY-4.0.
 - Bench team results (`measured_by=bench-team`): owned by their authors in `slayerlabs/benchmarks-fabryka-ai` (repo without a license file), cited with links to sources; not covered by this dataset's license.
-- Model-card values (`measured_by=model-card`): as stated on model cards.
+- Model-card values: as stated on model cards.
 
 Bench team results come from the open slayerlabs/benchmarks-fabryka-ai repository; please refer to the sources.
 """

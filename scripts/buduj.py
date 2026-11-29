@@ -909,7 +909,7 @@ def build():
     lines.append(f"- SHA-256 danych (`wyniki/*.json`): `{sha}`")
     lines.append(f"- Rekordy per measured_by: {dict(sorted(by_mb.items()))} (adgr3: {by_mb.get('adgr3',0)})")
     lines.append(f"- Modele w rankingu g??wnym (komplet 15/15): {sum(1 for m in models_main if m in mean_score)} / {len(models_main)}")
-    lines.append("- Licencja: kod MIT; nasze pomiary (`measured_by=adgr3`) CC-BY-4.0; wyniki zespo?u Bench (`measured_by=bench-team`) przytoczone z linkami do ?r?d?a, bez pliku licencji w repo ?r?d?owym ? nieobj?te licencj? tego zbioru. Wyniki zespo?u Bench pochodz? z otwartego repo slayerlabs/benchmarks-fabryka-ai; zach?camy do zajrzenia do ?r?de?.")
+    lines.append("- Licencja: kod MIT. Nasze pomiary (`measured_by=adgr3`): CC-BY-4.0. Wyniki zespołu Bench (`measured_by=bench-team`): własność ich autorów w `slayerlabs/benchmarks-fabryka-ai` (repo bez pliku licencji), przytoczone z linkami do źródła; nie są objęte licencją tego zbioru. Wartości z kart modeli: według kart. Wyniki zespołu Bench pochodzą z otwartego repo slayerlabs/benchmarks-fabryka-ai; zachęcamy do zajrzenia do źródeł.")
     lines.append("- Pe?na lista: [docs/wszystkie_rekordy.md](docs/wszystkie_rekordy.md)")
     lines.append("")
 

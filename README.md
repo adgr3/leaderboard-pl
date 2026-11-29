@@ -49,10 +49,10 @@ Porównuj tylko wyniki, które mają ten sam benchmark, tę samą metrykę i zgo
 
 - Kod: MIT (`LICENSE`).
 - Nasze pomiary (`measured_by=adgr3`): CC-BY-4.0.
-- Wyniki zespo?u Bench (`measured_by=bench-team`): w?asno?? ich autor?w w `slayerlabs/benchmarks-fabryka-ai` (repo bez pliku licencji), przytoczone z linkami do ?r?d?a; nie s? obj?te licencj? tego zbioru.
-- Warto?ci z kart modeli (`measured_by=model-card`): wed?ug kart modeli.
+- Wyniki zespołu Bench (`measured_by=bench-team`): własność ich autorów w `slayerlabs/benchmarks-fabryka-ai` (repo bez pliku licencji), przytoczone z linkami do źródła; nie są objęte licencją tego zbioru.
+- Wartości z kart modeli: według kart.
 
-Wyniki zespo?u Bench pochodz? z otwartego repo slayerlabs/benchmarks-fabryka-ai; zach?camy do zajrzenia do ?r?de?. Przed ponownym u?yciem danych sprawd? licencj? i warunki ?r?d?a pierwotnego.
+Wyniki zespołu Bench pochodzą z otwartego repo slayerlabs/benchmarks-fabryka-ai; zachęcamy do zajrzenia do źródeł. Przed ponownym użyciem danych sprawdź licencję i warunki źródła pierwotnego.
 
 ## English
 
@@ -98,6 +98,6 @@ Compare only results with the same benchmark, metric, and compatible settings. D
 - Code: MIT (`LICENSE`).
 - Our measurements (`measured_by=adgr3`): CC-BY-4.0.
 - Bench team results (`measured_by=bench-team`): owned by their authors in `slayerlabs/benchmarks-fabryka-ai` (repo without a license file), cited with links to sources; not covered by this dataset's license.
-- Model-card values (`measured_by=model-card`): as stated on model cards.
+- Model-card values: as stated on model cards.
 
 Bench team results come from the open slayerlabs/benchmarks-fabryka-ai repository; please refer to the sources. Check the original source license and terms before reusing data.
