@@ -6,6 +6,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "Elwenor",
+      "sha": "2f4c0491a2c78b44f3ca4bbdb43e67a29204a9ec"
+    }
+  ],
   "data_revision": "https://github.com/harbor-framework/terminal-bench-2-1 @ 12b7565679ce5006230b820666353673a133db93, 89 tasks",
   "date": "2026-11-23",
   "deviations": [
@@ -22,6 +28,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "2f4c0491a2c78b44f3ca4bbdb43e67a29204a9ec Elwenor"
+    ],
+    "bench_first_commit": "2f4c0491a2c78b44f3ca4bbdb43e67a29204a9ec"
+  },
   "score": 10.56,
   "settings": {
     "jobs": [
@@ -164,9 +176,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/terminal-bench-2-1/results/lfm3-1.7b.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 341,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/341"
+    },
+    "pr_status": "merged (#341)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "db91bbddee482e8deb7e30ba677f2dfd6588bb33cb1f723fdd8366c1b6f9591d",
+    "sha256": "7eb780542e63ca827f161ccbadc0cdb7cbe6dd831a6ddd0e788e9a736a148a90",
+    "sha256_old": "db91bbddee482e8deb7e30ba677f2dfd6588bb33cb1f723fdd8366c1b6f9591d",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/terminal-bench-2-1/results/lfm3-1.7b.json"
   },
   "status": "measured",

@@ -6,6 +6,20 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "LoIlita",
+      "sha": "8bae8514b925d7b6fc7e202b4dbfcb3db104ffea"
+    },
+    {
+      "login": "adgr3",
+      "sha": "b12dfba22fabac6261fe4422a64e9d28f2de902a"
+    },
+    {
+      "login": "LoIlita",
+      "sha": "804098dfdc30d1dc2dec69c373efaa2ecbff7fd5"
+    }
+  ],
   "data_revision": "https://huggingface.co/datasets/QAQAQAQAQ/LiveCodeBench-Pro @ adebffce047dddb7768a86bace6aea4f7425e3bc, split quater_2025_4_6; tests https://huggingface.co/datasets/QAQAQAQAQ/LiveCodeBench-Pro-Testcase @ 5257736c0a4e30ba0949d41c56a257c323d9c600",
   "date": "2026-11-24",
   "deviations": [
@@ -21,7 +35,7 @@
     "image_repo_digests": [],
     "workers": 8
   },
-  "measured_by": "bench-team",
+  "measured_by": "adgr3",
   "metric": "pass@1 (accepted / all problems, percent)",
   "model": "slayer1b-1.09-k70000",
   "model_revision": null,
@@ -29,6 +43,14 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "8bae8514b925d7b6fc7e202b4dbfcb3db104ffea LoIlita",
+      "b12dfba22fabac6261fe4422a64e9d28f2de902a adgr3",
+      "804098dfdc30d1dc2dec69c373efaa2ecbff7fd5 LoIlita"
+    ],
+    "bench_first_commit": "804098dfdc30d1dc2dec69c373efaa2ecbff7fd5"
+  },
   "score": 0.0,
   "settings": {
     "context": 4096,
@@ -70,9 +92,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/livecodebench-pro-25q2/results/slayer1b-1.09-k70000.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 354,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/354"
+    },
+    "pr_status": "merged (#354)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "27612fbdda99ca405688e6c85e415d1c24f4445cab7842502d1795e23c98ce06",
+    "sha256": "b5556e74208bfb7d98becf2e0e59d9055270849d5e86c8ce3d1aae1e7a9fb7d5",
+    "sha256_old": "27612fbdda99ca405688e6c85e415d1c24f4445cab7842502d1795e23c98ce06",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-pro-25q2/results/slayer1b-1.09-k70000.json"
   },
   "status": "measured",

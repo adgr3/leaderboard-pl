@@ -6,6 +6,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "unknown",
+      "sha": "3e21dcc44b02c9894a0c0a4e13a372a249fca7d7"
+    }
+  ],
   "data_revision": "ifeval-api",
   "date": "2026-11-26",
   "deviations": [],
@@ -23,6 +29,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "3e21dcc44b02c9894a0c0a4e13a372a249fca7d7 unknown"
+    ],
+    "bench_first_commit": "3e21dcc44b02c9894a0c0a4e13a372a249fca7d7"
+  },
   "score": 60.63,
   "settings": {
     "category": "Instruction following",
@@ -38,9 +50,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/ifeval/results/bielik-11b-v3.1-vllm.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 313,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/313"
+    },
+    "pr_status": "merged (#313)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "68c8c0338ffe7a0ed485aa42d8d3e3c2874ca736fdf83d79c2629a19ffcb1477",
+    "sha256": "abadead658e8da5ffbc713cbd9ddb27f8b4ce37526edabcd226b68a4d7d2dfc8",
+    "sha256_old": "68c8c0338ffe7a0ed485aa42d8d3e3c2874ca736fdf83d79c2629a19ffcb1477",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/bielik-11b-v3.1-vllm.json"
   },
   "status": "measured",

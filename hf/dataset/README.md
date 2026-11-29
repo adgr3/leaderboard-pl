@@ -1,5 +1,6 @@
 ---
-license: cc-by-4.0
+license: other
+license_name: mixed
 language:
   - pl
   - en
@@ -47,8 +48,12 @@ Public dataset of benchmark result records used by `adgr3/leaderboard-pl`.
 
 - Compare only rows with the same benchmark, metric, and comparable settings.
 - `null` / `not run` rows are explicit missing results, not measured scores.
-- This dataset is a compilation; underlying benchmark/data terms may differ by source.
 
 ## License
 
-Compilation: CC-BY-4.0. Source terms may differ; see repository README.
+- Code: MIT.
+- Our measurements (`measured_by=adgr3`): CC-BY-4.0.
+- Bench team results (`measured_by=bench-team`): owned by their authors in `slayerlabs/benchmarks-fabryka-ai` (repo without a license file), cited with links to sources; not covered by this dataset's license.
+- Model-card values: as stated on model cards.
+
+Bench team results come from the open slayerlabs/benchmarks-fabryka-ai repository; please refer to the sources.

@@ -13,6 +13,20 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "Elwenor",
+      "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+    },
+    {
+      "login": "LoIlita",
+      "sha": "1d0c39ddd9536cde7441a02f9cfdf567403768c4"
+    },
+    {
+      "login": "LoIlita",
+      "sha": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
+    }
+  ],
   "data_revision": "fe82b632887857585cc5482741d19b500868698d",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +44,14 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Elwenor",
+      "1d0c39ddd9536cde7441a02f9cfdf567403768c4 LoIlita",
+      "d00c3c7e26c2500221e711c6107f9ba483058f1c LoIlita"
+    ],
+    "bench_first_commit": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
+  },
   "score": 0.2422110552763819,
   "settings": {
     "category": "Reasoning and science",
@@ -45,9 +67,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/mathqa/eurollm-1.7b/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 179,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/179"
+    },
+    "pr_status": "merged (#179)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "518e840b9d1d9ac6d826acbcf6e3a1f3ff8a18217c42fd221ae3f42fcb7ec70d",
+    "sha256": "4b643f8c86af64ff1273fad31e2181222c0c98da539bc6167503af6e8fe3a76b",
+    "sha256_old": "518e840b9d1d9ac6d826acbcf6e3a1f3ff8a18217c42fd221ae3f42fcb7ec70d",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/eurollm-1.7b/results.json"
   },
   "status": "measured",

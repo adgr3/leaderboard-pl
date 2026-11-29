@@ -13,6 +13,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "LoIlita",
+      "sha": "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4"
+    }
+  ],
   "data_revision": "full-run-2026-11",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +36,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4 LoIlita"
+    ],
+    "bench_first_commit": "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4"
+  },
   "score": 0.40890481064483114,
   "settings": {
     "category": "Commonsense",
@@ -47,9 +59,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/social-iqa/slayer1b-1.09-k40000/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 200,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/200"
+    },
+    "pr_status": "merged (#200)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "97f5f1cd152c70031120f32e98058c05e804784269769680a06d13acbf4c2270",
+    "sha256": "bda881af0a822d6e26552a4fd0c058962f4729f259381f04aa14247d1a165349",
+    "sha256_old": "97f5f1cd152c70031120f32e98058c05e804784269769680a06d13acbf4c2270",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/slayer1b-1.09-k40000/results.json"
   },
   "status": "measured",

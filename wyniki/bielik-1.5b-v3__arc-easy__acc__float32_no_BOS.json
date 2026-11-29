@@ -13,6 +13,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "Elwenor",
+      "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+    }
+  ],
   "data_revision": "fe82b632887857585cc5482741d19b500868698d",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +36,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Elwenor"
+    ],
+    "bench_first_commit": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+  },
   "score": 0.5458754208754208,
   "settings": {
     "category": "Reasoning and science",
@@ -45,9 +57,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/arc-easy/bielik-1.5b-v3/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 179,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/179"
+    },
+    "pr_status": "merged (#179)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "e28bbc90823e23eaff614d50d2de139a999f2c046b862176b98d32c341cefeb1",
+    "sha256": "01e4034856d4347886de33598f9ef2c516275b4ba89d119cb4019c9683892395",
+    "sha256_old": "e28bbc90823e23eaff614d50d2de139a999f2c046b862176b98d32c341cefeb1",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/bielik-1.5b-v3/results.json"
   },
   "status": "measured",

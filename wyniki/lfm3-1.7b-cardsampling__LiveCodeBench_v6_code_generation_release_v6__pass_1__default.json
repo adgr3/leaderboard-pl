@@ -6,6 +6,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "LoIlita",
+      "sha": "ec5022f6fb1e5ef0434a1594dcb2dbe1ee9d4a9e"
+    }
+  ],
   "data_revision": "https://huggingface.co/datasets/livecodebench/code_generation_lite @ 0fe84c3912ea0c4d4a78037083943e8f0c4dd505, release_v6",
   "date": "2026-11-22",
   "deviations": [
@@ -22,6 +28,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "ec5022f6fb1e5ef0434a1594dcb2dbe1ee9d4a9e LoIlita"
+    ],
+    "bench_first_commit": "ec5022f6fb1e5ef0434a1594dcb2dbe1ee9d4a9e"
+  },
   "score": 73.08,
   "settings": {
     "context": 262144,
@@ -60,9 +72,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/livecodebench-v6/results/lfm3-1.7b-cardsampling.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 336,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/336"
+    },
+    "pr_status": "merged (#336)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "1f0ce6df8f6585d98354066eff26c91f8f58b8e40c01c9884e39ae4abf8b9b84",
+    "sha256": "2955b6354c1a2552afae7bfee39cb783b64b8ea155707922c80258a170eed4ef",
+    "sha256_old": "1f0ce6df8f6585d98354066eff26c91f8f58b8e40c01c9884e39ae4abf8b9b84",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-v6/results/lfm3-1.7b-cardsampling.json"
   },
   "status": "measured",

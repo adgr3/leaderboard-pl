@@ -224,6 +224,24 @@
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/tree/main/research/api-benchmarks/livecodebench-v6"
   },
   {
+    "benchmark": "LogiQA",
+    "direction": "higher",
+    "display_en": "LogiQA",
+    "display_pl": "LogiQA",
+    "family": "knowledge_reasoning",
+    "family_en": "Knowledge and reasoning",
+    "family_pl": "Wiedza i rozumowanie",
+    "language": "EN",
+    "measures_en": "Logical reasoning (multiple-choice questions).",
+    "measures_pl": "Rozumowanie logiczne (pytania wielokrotnego wyboru).",
+    "metric": "accuracy",
+    "n_items": 651,
+    "notes_en": "Preliminary result (200-question panel and full test) from PR #139; not comparable to full protocol.",
+    "notes_pl": "Wynik wstępny (panel 200 i pełny test) z PR #139; nieporównywalny do pełnego protokołu.",
+    "source_note": "Preliminary result from slayerlabs/benchmarks-fabryka-ai PR #139; panel and full test reported.",
+    "source_url": "https://github.com/lucasmccabe/logiqa"
+  },
+  {
     "benchmark": "Multi-IF",
     "direction": "higher",
     "display_en": "Multi-IF",

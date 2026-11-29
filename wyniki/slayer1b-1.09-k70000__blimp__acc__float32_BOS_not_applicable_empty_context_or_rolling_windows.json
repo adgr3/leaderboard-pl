@@ -13,6 +13,28 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "Elwenor",
+      "sha": "f6c80ab730d174203c4029ff5527361e6689cfe3"
+    },
+    {
+      "login": "LoIlita",
+      "sha": "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4"
+    },
+    {
+      "login": "LoIlita",
+      "sha": "b9733ff599cacba9fbf9e2f61fc526c93aaaddc0"
+    },
+    {
+      "login": "LoIlita",
+      "sha": "1d0c39ddd9536cde7441a02f9cfdf567403768c4"
+    },
+    {
+      "login": "LoIlita",
+      "sha": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
+    }
+  ],
   "data_revision": "6b8fb528fccf7dd0e0fdd3b06465b4af95507ec8",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +52,16 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "f6c80ab730d174203c4029ff5527361e6689cfe3 Elwenor",
+      "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4 LoIlita",
+      "b9733ff599cacba9fbf9e2f61fc526c93aaaddc0 LoIlita",
+      "1d0c39ddd9536cde7441a02f9cfdf567403768c4 LoIlita",
+      "d00c3c7e26c2500221e711c6107f9ba483058f1c LoIlita"
+    ],
+    "bench_first_commit": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
+  },
   "score": 0.8147611940298507,
   "settings": {
     "category": "Language modeling and linguistics",
@@ -47,9 +79,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/blimp/slayer1b-1.09-k70000/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 334,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/334"
+    },
+    "pr_status": "merged (#334)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "ef814555a7c7d3d8cd4a4dca7d23dc68a11f0fedc680884abe149f9636f43cf6",
+    "sha256": "40a766f2b38c828f1ebabe250026103795b245660c1ef16754001534cf5ab60c",
+    "sha256_old": "ef814555a7c7d3d8cd4a4dca7d23dc68a11f0fedc680884abe149f9636f43cf6",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/slayer1b-1.09-k70000/results.json"
   },
   "status": "measured",

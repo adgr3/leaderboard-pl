@@ -13,6 +13,16 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "Elwenor",
+      "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+    },
+    {
+      "login": "Elwenor",
+      "sha": "e4f6dab8cdd340f6d7a8648fe3e7e7fc68c370ea"
+    }
+  ],
   "data_revision": "fe82b632887857585cc5482741d19b500868698d",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +40,13 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Elwenor",
+      "e4f6dab8cdd340f6d7a8648fe3e7e7fc68c370ea Elwenor"
+    ],
+    "bench_first_commit": "e4f6dab8cdd340f6d7a8648fe3e7e7fc68c370ea"
+  },
   "score": 0.3531923151562197,
   "settings": {
     "category": "Language modeling and linguistics",
@@ -45,9 +62,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/lambada/slayer1b-1.04/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 179,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/179"
+    },
+    "pr_status": "merged (#179)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "4c9566bdb35d292ee26c49fed4c07b7f34ca528e483a16dd27a4843d7a75bcf6",
+    "sha256": "c25435dd7475a6d5505505d0e5c0101722ea7cd577d468448fd2bb46729a9e9d",
+    "sha256_old": "4c9566bdb35d292ee26c49fed4c07b7f34ca528e483a16dd27a4843d7a75bcf6",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/slayer1b-1.04/results.json"
   },
   "status": "measured",

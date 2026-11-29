@@ -13,6 +13,16 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "Elwenor",
+      "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+    },
+    {
+      "login": "Elwenor",
+      "sha": "e4f6dab8cdd340f6d7a8648fe3e7e7fc68c370ea"
+    }
+  ],
   "data_revision": "fe82b632887857585cc5482741d19b500868698d",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +40,13 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Elwenor",
+      "e4f6dab8cdd340f6d7a8648fe3e7e7fc68c370ea Elwenor"
+    ],
+    "bench_first_commit": "e4f6dab8cdd340f6d7a8648fe3e7e7fc68c370ea"
+  },
   "score": 0.566,
   "settings": {
     "category": "Knowledge (medical)",
@@ -45,9 +62,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/pubmedqa/pythia-1b-v0/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 179,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/179"
+    },
+    "pr_status": "merged (#179)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "1ad465af56da0470bbb54eb7fbaa8ce7f4358bd786f9ef718690533a2e7441e7",
+    "sha256": "a53c752c00ba2c1a9ba7e0fdcfe7b17c22f6b816940ee55f85345fb63b16ec97",
+    "sha256_old": "1ad465af56da0470bbb54eb7fbaa8ce7f4358bd786f9ef718690533a2e7441e7",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/pythia-1b-v0/results.json"
   },
   "status": "measured",

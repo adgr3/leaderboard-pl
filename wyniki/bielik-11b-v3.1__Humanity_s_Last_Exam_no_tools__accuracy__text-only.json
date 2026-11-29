@@ -6,6 +6,20 @@
     "comparable": true,
     "reason": "measured by this project (adgr3); judge agreement 100%"
   },
+  "contributors": [
+    {
+      "login": "adgr3",
+      "sha": "89f4667ecedf0cfdd8741162435484d552b72afb"
+    },
+    {
+      "login": "LoIlita",
+      "sha": "0cb27df7f21f89ab5027ac692020dbb7b1e04add"
+    },
+    {
+      "login": "adgr3",
+      "sha": "d639ec6c99cb371239bc79fc5db9598aed4457c5"
+    }
+  ],
   "data_revision": "cais/hle test @ 5a81a4c7271a2a2a312b9a690f0c2fde837e4c29, text-only subset (2158/2500)",
   "date": "2026-11-23",
   "deviations": [
@@ -24,6 +38,15 @@
   "n_empty": null,
   "n_overflow": 0,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "89f4667ecedf0cfdd8741162435484d552b72afb adgr3",
+      "0cb27df7f21f89ab5027ac692020dbb7b1e04add LoIlita",
+      "d639ec6c99cb371239bc79fc5db9598aed4457c5 adgr3"
+    ],
+    "bench_first_commit": "d639ec6c99cb371239bc79fc5db9598aed4457c5"
+  },
+  "scale": "percent",
   "score": 5.4217,
   "settings": {
     "decoding_source": "LFM3-1.7B model card, Evaluation details",
@@ -44,9 +67,13 @@
   "source": {
     "commit": "89f4667ecedf0cfdd8741162435484d552b72afb",
     "path": "research/api-benchmarks/hle/results/bielik-11b-v3.1.json",
-    "pr_status": "open (#358)",
+    "pr": {
+      "number": 358,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358"
+    },
+    "pr_status": "merged (#358)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "929bbce1e18ce9660a43ca5a6ddbafa08e4ca2e1316a482624de69a11a4345bc",
+    "sha256": "e805fa7c658bce836d28f831696ca844a89932c37e2f9b9cd15fb944dd8a8f98",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358"
   },
   "status": "measured",

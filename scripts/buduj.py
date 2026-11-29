@@ -27,11 +27,12 @@ PERCENT_METRICS = {
     "acc", "acc_norm", "accuracy", "pass_rate", "prompt_level_strict_acc",
     "prompt_level_loose_acc", "instruction_level_strict_acc", "instruction_level_loose_acc",
     "prompt_level_strict", "prompt_level_loose", "instruction_level_strict", "instruction_level_loose",
-    "overall_acc", "exact_match (flexible-extract)", "ewok",
+    "overall_acc", "exact_match (flexible-extract)", "ewok", "omniscience_index",
 }
 PERCENT_BENCH_HINTS = ("ifeval", "ifbench", "ifstruct", "multi-if", "bfcl", "automationbench", "aa-omniscience", "aa-lcr", "ruler", "hle", "terminal-bench", "humanity")
 LOWER_BETTER_METRICS = {"byte_perplexity", "fertility (tokens/word)", "bytes per token"}
 LOWER_BETTER_BENCH = {"wikitext-2"}
+SCALE_VALUES = {"fraction", "percent", "raw"}
 
 FAMILY_ORDER = ["polish_instructions","knowledge_reasoning","code","long_context","agents_tools","language_modeling","tokenizers"]
 FAMILY_TITLES = {
@@ -88,6 +89,9 @@ def load_records():
 
 
 def is_percent(r):
+    scale = r.get("scale")
+    if scale in SCALE_VALUES:
+        return scale == "fraction" or scale == "percent"
     m = (r.get("metric") or "").lower()
     b = (r.get("benchmark") or "").lower()
     if m in LOWER_BETTER_METRICS or "byte_perplexity" in m or "perplexity" in m or "bytes per token" in m or "fertility" in m:
@@ -119,6 +123,13 @@ def score_value(r):
     s = r.get("score")
     if s is None:
         return None
+    scale = r.get("scale")
+    if scale == "fraction":
+        return float(s) * 100
+    if scale == "percent":
+        return float(s)
+    if scale == "raw":
+        return float(s)
     pct = is_percent(r)
     if pct and 0 <= s <= 1.5:
         return s * 100
@@ -183,7 +194,7 @@ def fmt_score(r):
         low = reason.lower()
         if "not run" in low:
             idx = low.find("not run")
-            rest = reason[idx + len("not run"):].strip(" -—:()")
+            rest = reason[idx + len("not run"):].strip(" -\":()")
             if rest:
                 return f"not run ({rest})"
             return "not run"
@@ -198,6 +209,18 @@ def fmt_score(r):
     if "token" in b or "fertility" in metric or "bytes per token" in metric:
         return base
     if se is not None and se != 0:
+        scale = r.get("scale")
+        if scale == "fraction":
+            se_v = se * 100
+        elif scale in ("percent", "raw"):
+            se_v = se
+        else:
+            se_v = se * 100 if pct and 0 <= se <= 1.5 else se
+        return f"{base} ± {fmt_num(se_v, pct=pct)}" if pct else f"{base} ± {fmt_num(se_v)}"
+    if ci:
+        return base
+    return base
+    if se is not None and se != 0:
         se_v = se * 100 if pct and 0 <= se <= 1.5 else se
         return f"{base} ± {fmt_num(se_v, pct=pct)}" if pct else f"{base} ± {fmt_num(se_v)}"
     if ci:
@@ -209,7 +232,7 @@ def src_link(r):
     s = r.get("source", {})
     url = s.get("url")
     path = s.get("path", "")
-    label = path.split("/")[-1] if path else "źródło"
+    label = s.get("display_label") or (path.split("/")[-1] if path else "źródło")
     if url and isinstance(url, str) and url.startswith("http"):
         return f"[{label}]({url})"
     if url and isinstance(url, str) and url.startswith("local://"):
@@ -356,7 +379,7 @@ def write_svg(path, lines):
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")
 
-def build_bar_svg(path, title, subtitle, items, value_label, lower_better=False):
+def build_bar_svg(path, title, subtitle, items, value_label, lower_better=False, percent_scale=True):
     # items: [(label, value, se, note, color)]
     if not items:
         write_svg(path, svg_header(640,80,title,subtitle)+['<text x="20" y="70" font-size="12">Brak danych.</text>','</svg>'])
@@ -392,13 +415,13 @@ def build_bar_svg(path, title, subtitle, items, value_label, lower_better=False)
         bw = (val - vmin)/span*plot_w
         bw = max(0, min(plot_w, bw))
         lines.append(f'<rect x="{left}" y="{y+3}" width="{bw:.2f}" height="14" fill="{color}" opacity="0.85"/>')
-        if se is not None and se != 0:
-            se_v = se
-            err = se_v/span*plot_w
-            cx = left + bw
-            lines.append(f'<line x1="{cx-err:.2f}" y1="{y+10}" x2="{cx+err:.2f}" y2="{y+10}" stroke="#222"/>')
-            lines.append(f'<line x1="{cx-err:.2f}" y1="{y+6}" x2="{cx-err:.2f}" y2="{y+14}" stroke="#222"/>')
-            lines.append(f'<line x1="{cx+err:.2f}" y1="{y+6}" x2="{cx+err:.2f}" y2="{y+14}" stroke="#222"/>')
+    if se is not None and se != 0:
+        se_v = se * 100 if percent_scale and 0 <= se <= 1.5 else se
+        err = se_v/span*plot_w
+        cx = left + bw
+        lines.append(f'<line x1="{cx-err:.2f}" y1="{y+10}" x2="{cx+err:.2f}" y2="{y+10}" stroke="#222"/>')
+        lines.append(f'<line x1="{cx-err:.2f}" y1="{y+6}" x2="{cx-err:.2f}" y2="{y+14}" stroke="#222"/>')
+        lines.append(f'<line x1="{cx+err:.2f}" y1="{y+6}" x2="{cx+err:.2f}" y2="{y+14}" stroke="#222"/>')
         txt = fmt_svg_num(val, pct=("%" in value_label))
         if note:
             txt += f" {note}"
@@ -625,7 +648,7 @@ def build_ranking_charts(models, benchmarks, chosen, mean_score):
             items.append((short_model(m), mean_score[m], None, '★' if any(chosen.get((m,b),{}).get('measured_by')=='adgr3' for b in benchmarks) else '', '#4c78a8'))
         else:
             items.append((short_model(m), None, None, 'niekompletny', '#999999'))
-    build_bar_svg(AVG_SVG, "Ranking główny – średnia znormalizowana", "Średnia po 15 benchmarkach lm-eval; tylko modele z kompletem porównywalnych wyników.", items, "średnia (0–100, wyżej lepiej)")
+    build_bar_svg(AVG_SVG, "Ranking główny - średnia znormalizowana", "Średnia po 15 benchmarkach lm-eval; tylko modele z kompletem porównywalnych wyników.", items, "Średnia (0-100, wyżej lepiej)", percent_scale=False)
 
 
 def render_main_ranking(models, benchmarks, chosen, mean_score):
@@ -724,7 +747,7 @@ def render_family_section(records, fam):
                 safe = "".join(ch if ch.isalnum() or ch in "._-" else "_" for ch in f"{b}__{metric}")
                 p = WYKRESY / f"{safe[:120]}.svg"
                 unit = '%' if is_percent(chart_list[0]) else metric
-                build_bar_svg(p, f"{bench_display(b)} – {metric}", f"{'↑ wyżej lepiej' if dirn=='higher' else '↓ niżej lepiej'}; wąsy = SE gdy dostępne; ★=adgr3, †=odstępstwo", items, unit, lower_better=(dirn=='lower'))
+                build_bar_svg(p, f"{bench_display(b)} - {metric}", f"{'↑ wyżej lepiej' if dirn=='higher' else '↓ niżej lepiej'}; wąsy = SE gdy dostępne; ★=adgr3, †=odstępstwo", items, unit, lower_better=(dirn=='lower'), percent_scale=('%' in unit))
                 lines.append(f"![{bench_display(b)} {metric}](docs/wykresy/{p.name})")
                 lines.append("")
     return lines
@@ -783,9 +806,9 @@ def render_tokenizers(records):
                 color='#4c78a8' if r.get('measured_by')=='adgr3' else '#72b7b2'
                 items.append((short_model(r['model']), v, r.get('stderr'), flag(r), color))
             unit = '%' if is_percent(rs[0]) else rs[0].get('metric')
-            build_bar_svg(TOKEN_SVG if b=="Token fertility (tokens per word, 7 Polish domains)" else WYKRESY/f"{(''.join(ch if ch.isalnum() or ch in '._-' else '_' for ch in b))[:100]}.svg",
-                          f"{bench_display(b)}", f"{'↓ niżej lepiej' if dirn=='lower' else '↑ wyżej lepiej'}", items, unit, lower_better=(dirn=='lower'))
             chart_name = TOKEN_SVG.name if b=="Token fertility (tokens per word, 7 Polish domains)" else f"{(''.join(ch if ch.isalnum() or ch in '._-' else '_' for ch in b))[:100]}.svg"
+            pth = WYKRESY / chart_name
+            build_bar_svg(pth, f"{bench_display(b)}", "Niżej lepiej dla fertility/bytes-per-token; wyżej dla accuracy.", items, unit, lower_better=(dirn=='lower'), percent_scale=('%' in unit))
             lines.append(f"![{bench_display(b)}](docs/wykresy/{chart_name})")
             lines.append("")
     return lines
@@ -908,7 +931,8 @@ def build():
     lines.append(f"- Najnowszy rekord: {now}")
     lines.append(f"- SHA-256 danych (`wyniki/*.json`): `{sha}`")
     lines.append(f"- Rekordy per measured_by: {dict(sorted(by_mb.items()))} (adgr3: {by_mb.get('adgr3',0)})")
-    lines.append(f"- Modele w rankingu głównym (komplet 15/15): {sum(1 for m in models_main if m in mean_score)} / {len(models_main)}")
+    lines.append(f"- Modele w rankingu g??wnym (komplet 15/15): {sum(1 for m in models_main if m in mean_score)} / {len(models_main)}")
+    lines.append("- Licencja: kod MIT. Nasze pomiary (`measured_by=adgr3`): CC-BY-4.0. Wyniki zespołu Bench (`measured_by=bench-team`): własność ich autorów w `slayerlabs/benchmarks-fabryka-ai` (repo bez pliku licencji), przytoczone z linkami do źródła; nie są objęte licencją tego zbioru. Wartości z kart modeli: według kart. Wyniki zespołu Bench pochodzą z otwartego repo slayerlabs/benchmarks-fabryka-ai; zachęcamy do zajrzenia do źródeł.")
     lines.append("- Pełna lista: [docs/wszystkie_rekordy.md](docs/wszystkie_rekordy.md)")
     lines.append("")
 

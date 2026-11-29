@@ -13,6 +13,24 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "LoIlita",
+      "sha": "57e72190edbd2989ffc56296e49afafd2155400a"
+    },
+    {
+      "login": "Elwenor",
+      "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+    },
+    {
+      "login": "LoIlita",
+      "sha": "1d0c39ddd9536cde7441a02f9cfdf567403768c4"
+    },
+    {
+      "login": "LoIlita",
+      "sha": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
+    }
+  ],
   "data_revision": "fe82b632887857585cc5482741d19b500868698d",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +48,15 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "57e72190edbd2989ffc56296e49afafd2155400a LoIlita",
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Elwenor",
+      "1d0c39ddd9536cde7441a02f9cfdf567403768c4 LoIlita",
+      "d00c3c7e26c2500221e711c6107f9ba483058f1c LoIlita"
+    ],
+    "bench_first_commit": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
+  },
   "score": 1.6877009701817696,
   "settings": {
     "category": "Language modeling and linguistics",
@@ -47,9 +74,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/wikitext-2/pythia-1b-v0/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 181,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/181"
+    },
+    "pr_status": "merged (#181)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "b20b32af1dd2f3ae26731e32a41ffa1d8c4889e1f1df618cf4b1c0098b0f050c",
+    "sha256": "51530836ffe8a0370e8e69b1528ce0c7ab3591cd00ef54d6f009cd32627c9dc0",
+    "sha256_old": "b20b32af1dd2f3ae26731e32a41ffa1d8c4889e1f1df618cf4b1c0098b0f050c",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/pythia-1b-v0/results.json"
   },
   "status": "measured",

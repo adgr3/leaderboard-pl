@@ -27,7 +27,12 @@ def load_records():
     return recs
 
 
+SCALE_VALUES = {"fraction", "percent", "raw"}
+
 def is_percent(r):
+    scale = r.get("scale")
+    if scale in SCALE_VALUES:
+        return scale in ("fraction", "percent")
     m = (r.get("metric") or "").lower()
     b = (r.get("benchmark") or "").lower()
     if "byte_perplexity" in m or "perplexity" in m or "bytes per token" in m or "fertility" in m:
@@ -49,6 +54,11 @@ def score_display(r):
     s = r.get("score")
     if s is None:
         return None
+    scale = r.get("scale")
+    if scale == "fraction":
+        return float(s) * 100
+    if scale in ("percent", "raw"):
+        return float(s)
     if is_percent(r) and 0 <= s <= 1.5:
         return s * 100
     return float(s)
@@ -70,6 +80,7 @@ def flatten(records, opisy):
             "metric": r.get("metric"),
             "direction": o.get("direction"),
             "score": r.get("score"),
+            "scale": r.get("scale"),
             "score_display": score_display(r),
             "stderr": r.get("stderr"),
             "n": r.get("n"),
@@ -85,6 +96,7 @@ def flatten(records, opisy):
             "source_commit": src.get("commit"),
             "source_sha256": src.get("sha256"),
             "source_url": src.get("url"),
+            "source_pr": src.get("pr"),
             "file": r.get("_file"),
         })
     return rows
@@ -121,7 +133,8 @@ def build_dataset_card(opisy, rows):
     benches = sorted(opisy.values(), key=lambda x: x.get("display_pl",""))
     srcs = sorted({r.get("source_repo") for r in rows if r.get("source_repo")})
     return f"""---
-license: cc-by-4.0
+license: other
+license_name: mixed
 language:
   - pl
   - en
@@ -167,11 +180,15 @@ Public dataset of benchmark result records used by `adgr3/leaderboard-pl`.
 
 - Compare only rows with the same benchmark, metric, and comparable settings.
 - `null` / `not run` rows are explicit missing results, not measured scores.
-- This dataset is a compilation; underlying benchmark/data terms may differ by source.
 
 ## License
 
-Compilation: CC-BY-4.0. Source terms may differ; see repository README.
+- Code: MIT.
+- Our measurements (`measured_by=adgr3`): CC-BY-4.0.
+- Bench team results (`measured_by=bench-team`): owned by their authors in `slayerlabs/benchmarks-fabryka-ai` (repo without a license file), cited with links to sources; not covered by this dataset's license.
+- Model-card values: as stated on model cards.
+
+Bench team results come from the open slayerlabs/benchmarks-fabryka-ai repository; please refer to the sources.
 """
 
 

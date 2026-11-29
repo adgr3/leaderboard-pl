@@ -9,6 +9,7 @@ WYNIKI = ROOT / "wyniki"
 SCHEMA = ROOT / "schema" / "wynik.schema.json"
 ALIASES = ROOT / "schema" / "aliasy.json"
 ADGR3_EMAIL = "".join(["1316","14110","+ad","gr3","@users.noreply.github.com"])
+ADGR3_EMAILS = {ADGR3_EMAIL.lower(), "adgr3@users.noreply.github.com"}
 _USED_NAMES = set()
 
 
@@ -28,11 +29,13 @@ def normalize_benchmark(name):
     return ALIASES_MAP.get(name, name)
 
 
-def sha256_file(path):
+def sha256_file(path, normalize_newlines=True):
     h = hashlib.sha256()
     with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(65536), b""):
-            h.update(chunk)
+        data = f.read()
+    if normalize_newlines:
+        data = data.replace(b"\r\n", b"\n")
+    h.update(data)
     return h.hexdigest()
 
 
@@ -80,7 +83,8 @@ def measured_by_for(repo_name, repo_path, rel_path):
     if repo_name.startswith("local:"):
         return "adgr3"
     authors = git_authors(repo_path, rel_path)
-    if any(ADGR3_EMAIL.lower() in a.lower() for a in authors):
+    blob = "\n".join(authors).lower()
+    if any(e in blob for e in ADGR3_EMAILS):
         return "adgr3"
     return "bench-team"
 

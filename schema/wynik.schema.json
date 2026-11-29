@@ -66,6 +66,18 @@
         "null"
       ]
     },
+    "scale": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "fraction",
+        "percent",
+        "raw",
+        null
+      ]
+    },
     "metric": {
       "type": "string",
       "minLength": 1
@@ -180,6 +192,24 @@
             "string",
             "null"
           ]
+        },
+        "pr": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "required": [
+            "number",
+            "url"
+          ],
+          "properties": {
+            "number": {
+              "type": "integer"
+            },
+            "url": {
+              "type": "string"
+            }
+          }
         }
       }
     },

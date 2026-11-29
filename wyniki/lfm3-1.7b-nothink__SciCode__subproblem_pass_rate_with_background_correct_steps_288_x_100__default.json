@@ -6,6 +6,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "LoIlita",
+      "sha": "11f0c5723383d45f14eac31bb22c42e1748f4236"
+    }
+  ],
   "data_revision": "https://huggingface.co/datasets/SciCode1/SciCode @ 4510f6a6aa27c43fad7b43da2c59602a86e88480, test; test_data.h5 sha256 48b0272a88b17dbd29777c217e1b4fb2b019b92e11cc2add847409db9541b890",
   "date": "2026-11-22",
   "deviations": [
@@ -22,6 +28,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "11f0c5723383d45f14eac31bb22c42e1748f4236 LoIlita"
+    ],
+    "bench_first_commit": "11f0c5723383d45f14eac31bb22c42e1748f4236"
+  },
   "score": 24.65,
   "settings": {
     "blas_threads": 1,
@@ -68,9 +80,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/scicode/results/lfm3-1.7b-nothink.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 339,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/339"
+    },
+    "pr_status": "merged (#339)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "b39933e3d8b68988bfeb947eac6cadb6bffa7b26e335a1f03d6a36be76037e11",
+    "sha256": "030c94624d0aa11d7b164f5e36e443fdb8e771ad4d2dc9b4099b6eae3d68d749",
+    "sha256_old": "b39933e3d8b68988bfeb947eac6cadb6bffa7b26e335a1f03d6a36be76037e11",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/scicode/results/lfm3-1.7b-nothink.json"
   },
   "status": "measured",

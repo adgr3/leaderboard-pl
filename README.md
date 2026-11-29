@@ -47,15 +47,12 @@ Porównuj tylko wyniki, które mają ten sam benchmark, tę samą metrykę i zgo
 
 ### Licencje danych
 
-Kod w tym repozytorium jest objęty licencją MIT (`LICENSE`). Kompilacja danych w tym repozytorium jest udostępniana jako CC-BY-4.0, z zastrzeżeniem, że wyniki pochodzą z wymienionych źródeł i mogą podlegać ich własnym warunkom:
+- Kod: MIT (`LICENSE`).
+- Nasze pomiary (`measured_by=adgr3`): CC-BY-4.0.
+- Wyniki zespołu Bench (`measured_by=bench-team`): własność ich autorów w `slayerlabs/benchmarks-fabryka-ai` (repo bez pliku licencji), przytoczone z linkami do źródła; nie są objęte licencją tego zbioru.
+- Wartości z kart modeli: według kart.
 
-| Źródło | Licencja | Uwagi |
-|---|---|---|
-| `slayerlabs/benchmarks-fabryka-ai` | unknown | W lokalnym źródle `_zrodla/benchmarks-fabryka-ai` nie znaleziono pliku `LICENSE`; repo zawiera metadane i linki do wyników. |
-| `adgr3/tokenizatorex` | unknown | W lokalnym źródle `_zrodla/tokenizatorex` nie znaleziono pliku `LICENSE`; rekordy zawierają metadane i linki do plików wynikowych. |
-| `local:bielik-if-pl` | unknown | Lokalny zestaw ewaluacyjny; w repo nie ma jawnego pliku licencji dołączonego do tych wyników. |
-
-Przed ponownym użyciem danych sprawdź licencję i warunki źródła pierwotnego.
+Wyniki zespołu Bench pochodzą z otwartego repo slayerlabs/benchmarks-fabryka-ai; zachęcamy do zajrzenia do źródeł. Przed ponownym użyciem danych sprawdź licencję i warunki źródła pierwotnego.
 
 ## English
 
@@ -98,12 +95,9 @@ Compare only results with the same benchmark, metric, and compatible settings. D
 
 ### Data licenses
 
-Code in this repository is MIT-licensed (`LICENSE`). The compiled dataset in this repository is published as CC-BY-4.0, while underlying results come from the listed sources and may have their own terms:
+- Code: MIT (`LICENSE`).
+- Our measurements (`measured_by=adgr3`): CC-BY-4.0.
+- Bench team results (`measured_by=bench-team`): owned by their authors in `slayerlabs/benchmarks-fabryka-ai` (repo without a license file), cited with links to sources; not covered by this dataset's license.
+- Model-card values: as stated on model cards.
 
-| Source | License | Notes |
-|---|---|---|
-| `slayerlabs/benchmarks-fabryka-ai` | unknown | No `LICENSE` file found in local `_zrodla/benchmarks-fabryka-ai`; repository stores metadata and links to results. |
-| `adgr3/tokenizatorex` | unknown | No `LICENSE` file found in local `_zrodla/tokenizatorex`; records store metadata and links to result files. |
-| `local:bielik-if-pl` | unknown | Local evaluation set; no explicit license file attached to these results in this repo. |
-
-Check the original source license and terms before reusing data.
+Bench team results come from the open slayerlabs/benchmarks-fabryka-ai repository; please refer to the sources. Check the original source license and terms before reusing data.

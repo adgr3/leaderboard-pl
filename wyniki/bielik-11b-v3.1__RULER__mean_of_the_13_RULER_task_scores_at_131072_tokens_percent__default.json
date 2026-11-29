@@ -6,6 +6,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "LoIlita",
+      "sha": "3c40cd00ef4953a0cb5e9be2ba7906bfd7879396"
+    }
+  ],
   "data_revision": "RULER synthetic tasks generated with the model's tokenizer, seed 20261122, 50 samples per task and length; source files sha256: PaulGrahamEssays.json 58e352531a80cef2d22c205dbebfbfd64a8afe55a32434de845f200718756c65, english_words.json affcd6d45fdf3cc843d585c99c97ad615094e760e6c4756b654bab6c73bc2eca, hotpotqa.json e3da074df24e8369009918aa5cdbdd254dadcde4c63f7569d36afd6f2268caa8, squad.json 80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
   "date": "2026-11-22",
   "deviations": [
@@ -22,6 +28,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": "the 32768-token context window does not hold a 131072-token RULER sample",
+  "provenance_extra": {
+    "bench_commits": [
+      "3c40cd00ef4953a0cb5e9be2ba7906bfd7879396 LoIlita"
+    ],
+    "bench_first_commit": "3c40cd00ef4953a0cb5e9be2ba7906bfd7879396"
+  },
   "score": null,
   "settings": {
     "context_window": 32768,
@@ -48,9 +60,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/ruler-128k/results/bielik-11b-v3.1.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 337,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/337"
+    },
+    "pr_status": "merged (#337)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "eb24d960c7eb17e9fe8b0ab83e09e767b37986fc1110b547641945d71eb62885",
+    "sha256": "0f85c4fe93d56c823fb7712b5dfdc2bac99fa66d804228a88b4af2f3318038a3",
+    "sha256_old": "eb24d960c7eb17e9fe8b0ab83e09e767b37986fc1110b547641945d71eb62885",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ruler-128k/results/bielik-11b-v3.1.json"
   },
   "status": "null",

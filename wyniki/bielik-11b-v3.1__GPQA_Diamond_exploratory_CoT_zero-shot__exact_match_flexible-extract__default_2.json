@@ -6,6 +6,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "DarioRSL",
+      "sha": "890ad0d544becc6e1822526226f2226c8150d031"
+    }
+  ],
   "data_revision": "https://huggingface.co/datasets/Idavidrein/gpqa, config gpqa_diamond @ 83022cefff930aea54f654c0b282e74b9eeda5c6 (gated), 198 questions",
   "date": "2026-11-20",
   "deviations": [
@@ -22,6 +28,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "890ad0d544becc6e1822526226f2226c8150d031 DarioRSL"
+    ],
+    "bench_first_commit": "890ad0d544becc6e1822526226f2226c8150d031"
+  },
   "score": 37.88,
   "settings": {
     "chat_template": true,
@@ -43,9 +55,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/gpqa-diamond/results/bielik-11b-v3.1.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 335,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/335"
+    },
+    "pr_status": "merged (#335)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "86f07725f5f7014ab7def86ad4aa08313af3090039723e47e139b8d8db92c34a",
+    "sha256": "9f933e2d757357eaf7c4cbee2ee6e84889b3670df8d8b528ec926e5ca70f86b8",
+    "sha256_old": "86f07725f5f7014ab7def86ad4aa08313af3090039723e47e139b8d8db92c34a",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/gpqa-diamond/results/bielik-11b-v3.1.json"
   },
   "status": "measured",

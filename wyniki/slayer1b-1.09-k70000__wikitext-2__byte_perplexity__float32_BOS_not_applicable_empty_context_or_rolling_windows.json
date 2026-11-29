@@ -13,6 +13,32 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "Elwenor",
+      "sha": "f6c80ab730d174203c4029ff5527361e6689cfe3"
+    },
+    {
+      "login": "LoIlita",
+      "sha": "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4"
+    },
+    {
+      "login": "LoIlita",
+      "sha": "57e72190edbd2989ffc56296e49afafd2155400a"
+    },
+    {
+      "login": "Elwenor",
+      "sha": "f91fe9c3e4775b4a61b4e1ad5396df38522750ed"
+    },
+    {
+      "login": "LoIlita",
+      "sha": "1d0c39ddd9536cde7441a02f9cfdf567403768c4"
+    },
+    {
+      "login": "LoIlita",
+      "sha": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
+    }
+  ],
   "data_revision": "6b8fb528fccf7dd0e0fdd3b06465b4af95507ec8",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +56,17 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "f6c80ab730d174203c4029ff5527361e6689cfe3 Elwenor",
+      "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4 LoIlita",
+      "57e72190edbd2989ffc56296e49afafd2155400a LoIlita",
+      "f91fe9c3e4775b4a61b4e1ad5396df38522750ed Elwenor",
+      "1d0c39ddd9536cde7441a02f9cfdf567403768c4 LoIlita",
+      "d00c3c7e26c2500221e711c6107f9ba483058f1c LoIlita"
+    ],
+    "bench_first_commit": "d00c3c7e26c2500221e711c6107f9ba483058f1c"
+  },
   "score": 1.7141499307215788,
   "settings": {
     "category": "Language modeling and linguistics",
@@ -47,9 +84,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/wikitext-2/slayer1b-1.09-k70000/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 334,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/334"
+    },
+    "pr_status": "merged (#334)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "b00a303efddf52525a22771a332b410219ae37a02f904f563c2e27969393f212",
+    "sha256": "43343072eede07f353ed546453c972f563d2bfec3a65fc439896c0f6fbfcc511",
+    "sha256_old": "b00a303efddf52525a22771a332b410219ae37a02f904f563c2e27969393f212",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/slayer1b-1.09-k70000/results.json"
   },
   "status": "measured",

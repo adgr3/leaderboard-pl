@@ -13,6 +13,12 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "LoIlita",
+      "sha": "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4"
+    }
+  ],
   "data_revision": "full-run-2026-11",
   "date": "2026-11-26",
   "deviations": [],
@@ -30,6 +36,12 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": null,
+  "provenance_extra": {
+    "bench_commits": [
+      "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4 LoIlita"
+    ],
+    "bench_first_commit": "1689cdb08b4acd48d794fdc5dc5b4c74ada690f4"
+  },
   "score": 0.30050203203442505,
   "settings": {
     "category": "Knowledge (medical)",
@@ -47,9 +59,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/results/full-run-2026-11/medmcqa/slayer1b-1.09-k40000/results.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 200,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/200"
+    },
+    "pr_status": "merged (#200)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "5f910989ae8511b6b743b162c22fc774232f137955a244e2da101ac567b6ba52",
+    "sha256": "0c30b78739499a9fe49a422a1727b4d61724ebaf136763adba86c91372a99ffb",
+    "sha256_old": "5f910989ae8511b6b743b162c22fc774232f137955a244e2da101ac567b6ba52",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/slayer1b-1.09-k40000/results.json"
   },
   "status": "measured",

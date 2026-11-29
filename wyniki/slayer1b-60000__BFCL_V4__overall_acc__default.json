@@ -6,6 +6,16 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "Maggio333",
+      "sha": "c46b8c28c76f8fe092772978c050bf70bf262367"
+    },
+    {
+      "login": "Maggio333",
+      "sha": "f2a93d584693715c4b53926d000f1bc361c5e406"
+    }
+  ],
   "data_revision": "bundled with the harness: berkeley-function-call-leaderboard/bfcl_eval/data @ 6ea57973c7a6097fd7c5915698c54c17c5b1b6c8",
   "date": "2026-11-19",
   "deviations": [
@@ -22,14 +32,26 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": "Slayer 1B is a base model without a chat template or tool-calling format; the serving endpoint rejects requests with tools (HTTP 400), so no syntactically valid call is possible.",
+  "provenance_extra": {
+    "bench_commits": [
+      "c46b8c28c76f8fe092772978c050bf70bf262367 Maggio333",
+      "f2a93d584693715c4b53926d000f1bc361c5e406 Maggio333"
+    ],
+    "bench_first_commit": "f2a93d584693715c4b53926d000f1bc361c5e406"
+  },
   "score": null,
   "settings": {},
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/bfcl-v4/results/slayer1b-60000.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 328,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/328"
+    },
+    "pr_status": "merged (#328)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "28c2c96778b2cbb5ab1ac2eeb7fb3b1c1c7f6baabd4136b908579a90bdfda1d1",
+    "sha256": "dd9858154df2ffad0807cd7298ec9598bad3116504141469a8d06fbe751181c0",
+    "sha256_old": "28c2c96778b2cbb5ab1ac2eeb7fb3b1c1c7f6baabd4136b908579a90bdfda1d1",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/bfcl-v4/results/slayer1b-60000.json"
   },
   "status": "null",

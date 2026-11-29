@@ -6,6 +6,20 @@
     "comparable": true,
     "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
   },
+  "contributors": [
+    {
+      "login": "adgr3",
+      "sha": "718a503be9b7bbddc42bfbcb2e285f8a7909bfc8"
+    },
+    {
+      "login": "adgr3",
+      "sha": "5379932bff8b24e6a7c43b000d9ff2ac1df674c0"
+    },
+    {
+      "login": "LoIlita",
+      "sha": "11f0c5723383d45f14eac31bb22c42e1748f4236"
+    }
+  ],
   "data_revision": "https://huggingface.co/datasets/SciCode1/SciCode @ 4510f6a6aa27c43fad7b43da2c59602a86e88480, test; test_data.h5 sha256 48b0272a88b17dbd29777c217e1b4fb2b019b92e11cc2add847409db9541b890",
   "date": "2026-11-24",
   "deviations": [
@@ -14,7 +28,7 @@
   "family": "Slayer",
   "harness": "https://github.com/scicode-bench/SciCode @ e3158ea011d4235245a547460d3688d7ccbf9900",
   "judge": null,
-  "measured_by": "bench-team",
+  "measured_by": "adgr3",
   "metric": "subproblem pass rate, with background (correct steps / 288 x 100, test_generated_code.py)",
   "model": "slayer1b-1.09-k70000",
   "model_revision": null,
@@ -22,6 +36,14 @@
   "n_empty": null,
   "n_overflow": null,
   "null_reason": "with_background: 216/288 subproblems (75.0%) had prompt_tokens > 4096 - SLAYER_MIN_ANSWER_TOKENS (256), so they were recorded as context_overflow/unsupported per PROTOCOL.md Amendment 3; headline score is null. Overflow is caused by inserting prior steps' long degenerate extracted outputs into subsequent with-background prompts. See other_metrics.with_background.unsupported and Amendment 3 'Result after the run'.",
+  "provenance_extra": {
+    "bench_commits": [
+      "718a503be9b7bbddc42bfbcb2e285f8a7909bfc8 adgr3",
+      "5379932bff8b24e6a7c43b000d9ff2ac1df674c0 adgr3",
+      "11f0c5723383d45f14eac31bb22c42e1748f4236 LoIlita"
+    ],
+    "bench_first_commit": "11f0c5723383d45f14eac31bb22c42e1748f4236"
+  },
   "score": null,
   "settings": {
     "blas_threads": 1,
@@ -54,9 +76,14 @@
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
     "path": "research/api-benchmarks/scicode/results/slayer1b-1.09-k70000.json",
-    "pr_status": "merged (main)",
+    "pr": {
+      "number": 355,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/355"
+    },
+    "pr_status": "merged (#355)",
     "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "1559675e7afd9b36652a9417b38af1aa0d09a3ba2542d4b5935c7b071ee804a0",
+    "sha256": "9e7a7a2ce9f4723e1e037074b9dac11ca4512e9d7a7df73eec5a759435f068f8",
+    "sha256_old": "1559675e7afd9b36652a9417b38af1aa0d09a3ba2542d4b5935c7b071ee804a0",
     "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/scicode/results/slayer1b-1.09-k70000.json"
   },
   "status": "null",
