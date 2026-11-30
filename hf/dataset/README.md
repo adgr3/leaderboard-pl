@@ -42,6 +42,7 @@ Public dataset of benchmark result records used by `adgr3/leaderboard-pl`.
 
 - `SlayerLab/Slayer1B`
 - `adgr3/tokenizatorex`
+- `huggingface:LiquidAI/LFM3-1.7B`
 - `local:bielik-if-pl`
 - `slayerlabs/benchmarks-fabryka-ai`
 

@@ -3,8 +3,8 @@
 > **PL:** Publiczny, generowany leaderboard wyników benchmarków modeli.  
 > **EN:** Public, generated leaderboard of model benchmark results.
 
-Modele: **55** · Benchmarki: **44** · Rekordy: **391** (measured: 380, null: 11) · Wyniki liczbowe: **380**  
-Najnowszy rekord: **2026-11-29** · Dane SHA-256: `feb4d96184afe13e5ccaad9a3ddd20641c679ee509eae686787dd38e3715ed2e`
+Modele: **56** · Benchmarki: **45** · Rekordy: **393** (measured: 382, null: 11) · Wyniki liczbowe: **382**  
+Najnowszy rekord: **2026-11-29** · Dane SHA-256: `0ee3a5970461f97e08b71ff0c0188af59f2d726475a17e76f948160c59888e04`
 
 Linki: [Hugging Face Space](https://huggingface.co/spaces/adegier/leaderboard-pl) · [Hugging Face Dataset](https://huggingface.co/datasets/adegier/leaderboard-pl-results) · [Metodologia](METODOLOGIA.md) · [Pełne rekordy](docs/wszystkie_rekordy.md)
 
@@ -907,6 +907,17 @@ Język: en · Metryka: `overall_acc` (↑ wyżej lepiej) · n=4906
 | slayer1b-60000 | overall_acc | null (Slayer 1B is a base model without a chat template or tool-calling format; the serving endpoint rejects requests with tools (HTTP 400), so no syntactically valid call is possible.) | 0 | †∅ | — | [slayer1b-60000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/bfcl-v4/results/slayer1b-60000.json) | Slayer 1B is a base model without a chat template or tool-calling format; the serving endpoint rejects requests with tools (HTTP 400), so no syntactically valid call is possible. |
 | bielik-11b-v3.1-vllm | overall_acc | not run (they need a search API key. See other_metrics.) | 4906 | †∅ | — | [bielik-11b-v3.1-vllm.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/bfcl-v4/results/bielik-11b-v3.1-vllm.json) | Overall Acc needs the web_search categories (200 tasks, 40% x 1/2 of the weight), which were not run: they need a search API key. See other_metrics. |
 
+### Claw-Eval General (EN)
+Agentowy benchmark Claw-Eval (split general, EN); zadania asystenta osobistego z oceną pass^3. W tym repo rekord Bielika to podzbiór 83 zadań EN oceniany sędzią Claude Sonnet 5.5 przez Anthropic Message Batches.
+_Claw-Eval agent benchmark (general split, EN); real-world personal-assistant tasks scored by pass^3. In this repo the Bielik record is an 83-task EN subset judged by Claude Sonnet 5.5 via Anthropic Message Batches._  
+Język: en · Metryka: `pass^3 (percent)` (↑ wyżej lepiej) · n=161  
+Źródło: [https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/373](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/373)
+
+| Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
+|---|---|---|---|---|---|---|---|
+| LFM3-1.7B | pass^3 (percent) | 51.4% | 161 | †ⓡ | general (161 tasks, model card) | [README.md](https://huggingface.co/LiquidAI/LFM3-1.7B) | Model card value, not measured by this project; Full 161-task general set, official harness/judge (gemini-3-flash), greedy, 3 trials per task |
+| bielik-11b-v3.1 | pass^3 (percent) | 2.4% ± 1.7% | 83 | ★† | EN 83 tasks (30 mock + 53 sandbox) | [bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/373) | Judge: Claude Sonnet 5.5 via Anthropic Message Batches (official harness uses gemini-3-flash); 83 of 161 tasks graded (30 mock + 53 sandbox); 60 ZH and 25 SERP tasks skipped; Not directly comparable to LFM3 model card (68.64 avg / 51.40 pass^3 on full 161-task set with official judge) |
+
 ### Terminal-Bench 2.1
 Odsetek zaliczonych zadań w Terminal-Bench 2.1; agent wykonuje zadania w terminalu, oceniane testami.
 _Pass rate on Terminal-Bench 2.1; agent completes terminal tasks graded by tests._  
@@ -1279,6 +1290,7 @@ Kompresja tokenizera na korpusie held-out: średnia liczba bajtów UTF-8 na toke
 
 - [adgr3] Bielik-11B-v2.3 / Token fertility (tokens per word, 7 Polish domains) / fertility (tokens/word): Same tokenizer family/value as PLLuM-8x7B-2412 (Mistral/Mixtral tokenizer); identical fertility observed in source. ([benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json))
 - [adgr3] PLLuM-8x7B-2412 / Token fertility (tokens per word, 7 Polish domains) / fertility (tokens/word): Same tokenizer family/value as Bielik-11B-v2.3 (Mistral/Mixtral tokenizer); identical fertility observed in source. ([benchmark.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json))
+- [adgr3] bielik-11b-v3.1 / Claw-Eval General (EN) / pass^3 (percent): Judge: Claude Sonnet 5.5 via Anthropic Message Batches (official harness uses gemini-3-flash); 83 of 161 tasks graded (30 mock + 53 sandbox); 60 ZH and 25 SERP tasks skipped; Not directly comparable to LFM3 model card (68.64 avg / 51.40 pass^3 on full 161-task set with official judge); not comparable: measured by this project (adgr3); not directly comparable to LFM3 model card (judge Claude Sonnet 5.5 via Batches vs gemini-3-flash; 83-task EN subset, 25 SERP skipped) ([bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/373))
 - [adgr3] bielik-11b-v3.1 / Humanity's Last Exam (no tools) / accuracy: 1 sample per item (methodology: 10); 5 unjudged answers counted incorrect; see source README Deviations ([bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358))
 - [adgr3] bielik-11b-v3.1 / IFBench (Bielik IF-PL local) / instruction_level_loose: local Bielik IF-PL protocol; not part of Bench Team harness; not comparable: different harness from Bench IFEval (ifbench.json (lokalnie))
 - [adgr3] bielik-11b-v3.1 / IFBench (Bielik IF-PL local) / instruction_level_strict: local Bielik IF-PL protocol; not part of Bench Team harness; not comparable: different harness from Bench IFEval (ifbench.json (lokalnie))
@@ -1358,6 +1370,7 @@ Kompresja tokenizera na korpusie held-out: średnia liczba bajtów UTF-8 na toke
 - [bench-team] slayer1b-60000 / IFBench / prompt_level_strict_acc: see README.md, Deviations ([slayer1b-60000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifbench/results/slayer1b-60000.json))
 - [bench-team] slayer1b-60000 / IFStruct / pass_rate: see README.md, Deviations ([slayer1b-60000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifstruct/results/slayer1b-60000.json))
 - [bench-team] slayer1b-60000 / Multi-IF / mean over 3 turns of all-languages overall: run stopped after 2 of 3 turns (compute budget); turn 3 ran at about 10 conversations per minute; null: run stopped after 2 of 3 turns (compute budget); turn 3 ran at about 10 conversations per minute ([slayer1b-60000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/multi-if/results/slayer1b-60000.json))
+- [model-card] LFM3-1.7B / Claw-Eval General (EN) / pass^3 (percent): Model card value, not measured by this project; Full 161-task general set, official harness/judge (gemini-3-flash), greedy, 3 trials per task; not comparable: value from model card/reference; not measured by this project; full 161-task general set with official judge (gemini-3-flash), different from Bielik 83-task EN subset judged by Claude Sonnet 5.5 ([README.md](https://huggingface.co/LiquidAI/LFM3-1.7B))
 
 ## Metodologia skrótem / Methodology summary
 
@@ -1376,8 +1389,8 @@ Kompresja tokenizera na korpusie held-out: średnia liczba bajtów UTF-8 na toke
 ## Stopka
 
 - Najnowszy rekord: 2026-11-29
-- SHA-256 danych (`wyniki/*.json`): `feb4d96184afe13e5ccaad9a3ddd20641c679ee509eae686787dd38e3715ed2e`
-- Rekordy per measured_by: {'adgr3': 42, 'bench-team': 349} (adgr3: 42)
+- SHA-256 danych (`wyniki/*.json`): `0ee3a5970461f97e08b71ff0c0188af59f2d726475a17e76f948160c59888e04`
+- Rekordy per measured_by: {'adgr3': 43, 'bench-team': 349, 'model-card': 1} (adgr3: 43)
 - Modele w rankingu g??wnym (komplet 15/15): 16 / 19
 - Licencja: kod MIT. Nasze pomiary (`measured_by=adgr3`): CC-BY-4.0. Wyniki zespołu Bench (`measured_by=bench-team`): własność ich autorów w `slayerlabs/benchmarks-fabryka-ai` (repo bez pliku licencji), przytoczone z linkami do źródła; nie są objęte licencją tego zbioru. Wartości z kart modeli: według kart. Wyniki zespołu Bench pochodzą z otwartego repo slayerlabs/benchmarks-fabryka-ai; zachęcamy do zajrzenia do źródeł.
 - Pełna lista: [docs/wszystkie_rekordy.md](docs/wszystkie_rekordy.md)
