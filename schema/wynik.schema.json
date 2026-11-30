@@ -310,6 +310,20 @@
           }
         }
       }
+    },
+    {
+      "properties": {
+        "measured_by": {
+          "const": "model-card"
+        },
+        "status": {
+          "const": "measured"
+        }
+      },
+      "required": [
+        "measured_by",
+        "status"
+      ]
     }
   ]
 }

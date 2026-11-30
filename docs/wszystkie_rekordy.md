@@ -3,10 +3,11 @@
 Pełna lista rekordów z `wyniki/*.json`.
 
 Najnowszy rekord: 2026-11-29  
-SHA-256: `feb4d96184afe13e5ccaad9a3ddd20641c679ee509eae686787dd38e3715ed2e`  
+SHA-256: `0ee3a5970461f97e08b71ff0c0188af59f2d726475a17e76f948160c59888e04`  
 
 | measured_by | model | benchmark | metric | score | n | status | source | deviations |
 |---|---|---|---|---|---|---|---|---|
+| adgr3 | bielik-11b-v3.1 | Claw-Eval General (EN) | pass^3 (percent) | 2.4% ± 1.7% | 83 | measured | [bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/373) | Judge: Claude Sonnet 5.5 via Anthropic Message Batches (official harness uses gemini-3-flash); 83 of 161 tasks graded (30 mock + 53 sandbox); 60 ZH and 25 SERP tasks skipped; Not directly comparable to LFM3 model card (68.64 avg / 51.40 pass^3 on full 161-task set with official judge) |
 | adgr3 | cl100k_base | Held-out corpus (bytes per token) | bytes per token | 2.8317 | 10017776 | measured | [metrics.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/metrics.json) | — |
 | adgr3 | o200k_base | Held-out corpus (bytes per token) | bytes per token | 3.3023 | 10017776 | measured | [metrics.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/metrics.json) | — |
 | adgr3 | superbpe-32k-t16k | Held-out corpus (bytes per token) | bytes per token | 5.1442 | 10017776 | measured | [metrics.json](https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/metrics.json) | — |
@@ -398,4 +399,5 @@ SHA-256: `feb4d96184afe13e5ccaad9a3ddd20641c679ee509eae686787dd38e3715ed2e`
 | bench-team | qwen3.5-0.8b-base | wsc273 | acc | 71.4% ± 2.3% | 273 | measured | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/qwen3.5-0.8b-base/results.json) | — |
 | bench-team | eurollm-1.7b | wsc273 | acc | 71.1% ± 2.6% | 273 | measured | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/eurollm-1.7b/results.json) | — |
 | bench-team | pythia-1b-v0 | wsc273 | acc | 67.4% ± 2.1% | 273 | measured | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/pythia-1b-v0/results.json) | — |
+| model-card | LFM3-1.7B | Claw-Eval General (EN) | pass^3 (percent) | 51.4% | 161 | measured | [README.md](https://huggingface.co/LiquidAI/LFM3-1.7B) | Model card value, not measured by this project; Full 161-task general set, official harness/judge (gemini-3-flash), greedy, 3 trials per task |
 

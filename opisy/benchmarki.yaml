@@ -626,3 +626,17 @@ CRUXEval-O:
   n_items: 389
   source_url: https://huggingface.co/SlayerLab/Slayer1B-1.10
   source_note: Slayer1B 1.10 panel (SlayerLab/Slayer1B); CRUXEval-O.
+Claw-Eval General (EN):
+  display_pl: Claw-Eval General (EN)
+  display_en: Claw-Eval General (EN)
+  family: agents_tools
+  family_pl: Agenci i narzędzia
+  family_en: Agents and tools
+  measures_pl: Agentowy benchmark Claw-Eval (split general, EN); zadania asystenta osobistego z oceną pass^3. W tym repo rekord Bielika to podzbiór 83 zadań EN oceniany sędzią Claude Sonnet 5.5 przez Anthropic Message Batches.
+  measures_en: Claw-Eval agent benchmark (general split, EN); real-world personal-assistant tasks scored by pass^3. In this repo the Bielik record is an 83-task EN subset judged by Claude Sonnet 5.5 via Anthropic Message Batches.
+  language: en
+  metric: pass^3 (percent)
+  direction: higher
+  n_items: 161
+  source_url: https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/373
+  source_note: Official Claw-Eval General has 161 tasks; Bielik record uses 83-task EN subset (60 ZH + 25 SERP skipped) with Claude judge deviation.

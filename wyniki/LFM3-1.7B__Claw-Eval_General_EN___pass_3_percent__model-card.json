@@ -1,0 +1,52 @@
+{
+  "benchmark": "Claw-Eval General (EN)",
+  "benchmark_version": "claw-eval/Claw-Eval, general split (161 tasks, EN) as reported on model card",
+  "ci95": null,
+  "comparable_to_reference": {
+    "comparable": false,
+    "reason": "value from model card/reference; not measured by this project; full 161-task general set with official judge (gemini-3-flash), different from Bielik 83-task EN subset judged by Claude Sonnet 5.5"
+  },
+  "contributors": [],
+  "data_revision": "claw-eval/Claw-Eval, general split",
+  "date": "2026-10-27",
+  "deviations": [
+    "Model card value, not measured by this project",
+    "Full 161-task general set, official harness/judge (gemini-3-flash), greedy, 3 trials per task"
+  ],
+  "family": "LFM",
+  "harness": "claw-eval (as reported on LiquidAI/LFM3-1.7B model card)",
+  "judge": "gemini-3-flash (official, per model card)",
+  "measured_by": "model-card",
+  "metric": "pass^3 (percent)",
+  "model": "LFM3-1.7B",
+  "model_revision": null,
+  "n": 161,
+  "n_empty": null,
+  "n_overflow": null,
+  "null_reason": null,
+  "provenance_extra": {
+    "model_card_readme_sha256": "63ef157d747e4fd77376a6eca0d7177bbeb4a2db3c9f5baacfd6afaf5a338e55",
+    "model_card_url": "https://huggingface.co/LiquidAI/LFM3-1.7B",
+    "source_type": "model-card"
+  },
+  "scale": "percent",
+  "score": 51.4,
+  "settings": {
+    "average_score": 68.64,
+    "subset": "general EN (as reported)",
+    "temperature": 0.0,
+    "trials": 3
+  },
+  "source": {
+    "commit": null,
+    "path": "README.md",
+    "pr": null,
+    "pr_status": null,
+    "repo": "huggingface:LiquidAI/LFM3-1.7B",
+    "sha256": "63ef157d747e4fd77376a6eca0d7177bbeb4a2db3c9f5baacfd6afaf5a338e55",
+    "url": "https://huggingface.co/LiquidAI/LFM3-1.7B"
+  },
+  "status": "measured",
+  "stderr": null,
+  "subset": "general (161 tasks, model card)"
+}

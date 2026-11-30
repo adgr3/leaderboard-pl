@@ -112,6 +112,22 @@
     "source_url": "https://huggingface.co/SlayerLab/Slayer1B-1.10"
   },
   {
+    "benchmark": "Claw-Eval General (EN)",
+    "direction": "higher",
+    "display_en": "Claw-Eval General (EN)",
+    "display_pl": "Claw-Eval General (EN)",
+    "family": "agents_tools",
+    "family_en": "Agents and tools",
+    "family_pl": "Agenci i narzędzia",
+    "language": "en",
+    "measures_en": "Claw-Eval agent benchmark (general split, EN); real-world personal-assistant tasks scored by pass^3. In this repo the Bielik record is an 83-task EN subset judged by Claude Sonnet 5.5 via Anthropic Message Batches.",
+    "measures_pl": "Agentowy benchmark Claw-Eval (split general, EN); zadania asystenta osobistego z oceną pass^3. W tym repo rekord Bielika to podzbiór 83 zadań EN oceniany sędzią Claude Sonnet 5.5 przez Anthropic Message Batches.",
+    "metric": "pass^3 (percent)",
+    "n_items": 161,
+    "source_note": "Official Claw-Eval General has 161 tasks; Bielik record uses 83-task EN subset (60 ZH + 25 SERP skipped) with Claude judge deviation.",
+    "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/373"
+  },
+  {
     "benchmark": "GPQA Diamond (exploratory, CoT zero-shot)",
     "direction": "higher",
     "display_en": "GPQA Diamond (exploratory, CoT zero-shot)",
