@@ -4,7 +4,7 @@
 > **EN:** Public, generated leaderboard of model benchmark results.
 
 Modele: **56** · Benchmarki: **45** · Rekordy: **393** (measured: 382, null: 11) · Wyniki liczbowe: **382**  
-Najnowszy rekord: **2026-11-29** · Dane SHA-256: `67858f4a3e81d3a657846cd8670a9de38c8c600ef7d66211c829d96aba13ba11`
+Najnowszy rekord: **2026-11-29** · Dane SHA-256: `320b5c50f4c6b393d6b29da1f5181c26f13badc04e5c0850ee3a1bb0c8372434`
 
 Linki: [Hugging Face Space](https://huggingface.co/spaces/adegier/leaderboard-pl) · [Hugging Face Dataset](https://huggingface.co/datasets/adegier/leaderboard-pl-results) · [Metodologia](METODOLOGIA.md) · [Pełne rekordy](docs/wszystkie_rekordy.md)
 
@@ -1389,7 +1389,7 @@ Kompresja tokenizera na korpusie held-out: średnia liczba bajtów UTF-8 na toke
 ## Stopka
 
 - Najnowszy rekord: 2026-11-29
-- SHA-256 danych (`wyniki/*.json`): `67858f4a3e81d3a657846cd8670a9de38c8c600ef7d66211c829d96aba13ba11`
+- SHA-256 danych (`wyniki/*.json`): `320b5c50f4c6b393d6b29da1f5181c26f13badc04e5c0850ee3a1bb0c8372434`
 - Rekordy per measured_by: {'adgr3': 43, 'bench-team': 349, 'model-card': 1} (adgr3: 43)
 - Modele w rankingu g??wnym (komplet 15/15): 16 / 19
 - Licencja: kod MIT. Nasze pomiary (`measured_by=adgr3`): CC-BY-4.0. Wyniki zespołu Bench (`measured_by=bench-team`): własność ich autorów w `slayerlabs/benchmarks-fabryka-ai` (repo bez pliku licencji), przytoczone z linkami do źródła; nie są objęte licencją tego zbioru. Wartości z kart modeli: według kart. Wyniki zespołu Bench pochodzą z otwartego repo slayerlabs/benchmarks-fabryka-ai; zachęcamy do zajrzenia do źródeł.

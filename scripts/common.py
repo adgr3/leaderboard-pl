@@ -29,7 +29,7 @@ def normalize_benchmark(name):
     return ALIASES_MAP.get(name, name)
 
 
-def sha256_file(path, normalize_newlines=True):
+def sha256_file(path, normalize_newlines=False):
     h = hashlib.sha256()
     with open(path, "rb") as f:
         data = f.read()

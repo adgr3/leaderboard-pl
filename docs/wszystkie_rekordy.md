@@ -3,7 +3,7 @@
 Pełna lista rekordów z `wyniki/*.json`.
 
 Najnowszy rekord: 2026-11-29  
-SHA-256: `67858f4a3e81d3a657846cd8670a9de38c8c600ef7d66211c829d96aba13ba11`  
+SHA-256: `320b5c50f4c6b393d6b29da1f5181c26f13badc04e5c0850ee3a1bb0c8372434`  
 
 | measured_by | model | benchmark | metric | score | n | status | source | deviations |
 |---|---|---|---|---|---|---|---|---|

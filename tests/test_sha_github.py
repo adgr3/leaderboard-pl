@@ -35,5 +35,5 @@ def test_source_sha_matches_github():
     for name, src in sample:
         url = RAW.format(repo=src["repo"], commit=src["commit"], path=src["path"])
         with urllib.request.urlopen(url, timeout=60) as resp:
-            data = resp.read().replace(b"\r\n", b"\n")
+            data = resp.read()
         assert hashlib.sha256(data).hexdigest() == src["sha256"], (name, url)
