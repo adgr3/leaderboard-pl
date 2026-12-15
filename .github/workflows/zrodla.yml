@@ -23,12 +23,13 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           python - <<'PY'
-          import hashlib, json, os, urllib.request, urllib.error
+          import hashlib, json, os, re, urllib.request, urllib.error
           from pathlib import Path
 
           repo = os.environ['GITHUB_REPOSITORY']
           token = os.environ.get('GITHUB_TOKEN')
           mismatches = []
+          mismatch_keys = []
           checked = 0
           for p in sorted(Path('wyniki').glob('*.json')):
               rec = json.loads(p.read_text(encoding='utf-8'))
@@ -48,31 +49,93 @@ jobs:
                       data = resp.read()
               except Exception as e:
                   mismatches.append(f'- {p.name}: cannot fetch {url} ({e})')
+                  mismatch_keys.append(f'{p.name}|cannot-fetch|{url}')
                   continue
               checked += 1
               got = hashlib.sha256(data).hexdigest()
               if got != expected:
                   mismatches.append(f'- {p.name}: expected {expected}, got {got}, source {url}')
+                  mismatch_keys.append(f'{p.name}|{expected}|{got}|{url}')
 
           print(f'checked={checked} mismatches={len(mismatches)}')
           if not mismatches:
               raise SystemExit(0)
 
-          body = 'Wykryto rozbieżności SHA-256 źródeł:\n\n' + '\n'.join(mismatches[:100])
+          title = 'Rozbieżność SHA-256 w źródłach wyników'
+          fingerprint = hashlib.sha256('\n'.join(mismatch_keys).encode('utf-8')).hexdigest()
+          marker = f'<!-- lb-source-mismatches:{fingerprint} -->'
+          listing = '\n'.join(mismatches[:100])
           if len(mismatches) > 100:
-              body += f'\n\n... i {len(mismatches)-100} więcej.'
-          api = f'https://api.github.com/repos/{repo}/issues'
-          payload = json.dumps({
-              'title': 'Rozbieżność SHA-256 w źródłach wyników',
-              'body': body,
-          }).encode('utf-8')
-          req = urllib.request.Request(api, data=payload, method='POST', headers={
+              listing += f'\n\n... i {len(mismatches)-100} więcej.'
+          headers = {
               'Authorization': f'Bearer {token}',
               'Accept': 'application/vnd.github+json',
               'Content-Type': 'application/json',
               'User-Agent': 'leaderboard-pl-source-check',
+          }
+          api_base = f'https://api.github.com/repos/{repo}'
+
+          def api(method, path, payload=None):
+              data = json.dumps(payload).encode('utf-8') if payload is not None else None
+              req = urllib.request.Request(api_base + path, data=data, method=method, headers=headers)
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  return resp.status, json.loads(resp.read().decode('utf-8') or '{}')
+
+          def api_all(path):
+              items, page = [], 1
+              sep = '&' if '?' in path else '?'
+              while True:
+                  _, batch = api('GET', f'{path}{sep}per_page=100&page={page}')
+                  items.extend(batch)
+                  if len(batch) < 100:
+                      return items
+                  page += 1
+
+          def extract_keys(text):
+              found = []
+              for line in (text or '').splitlines():
+                  line = line.strip()
+                  m = re.match(r'- (.+?): expected ([0-9a-f]{64}), got ([0-9a-f]{64}), source (\S+)', line)
+                  if m:
+                      found.append(f'{m.group(1)}|{m.group(2)}|{m.group(3)}|{m.group(4)}')
+                      continue
+                  m = re.match(r'- (.+?): cannot fetch (\S+)', line)
+                  if m:
+                      found.append(f'{m.group(1)}|cannot-fetch|{m.group(2)}')
+              return found
+
+          def extract_fingerprint(text):
+              m = re.search(r'<!-- lb-source-mismatches:([0-9a-f]{64}) -->', text or '')
+              return m.group(1) if m else None
+
+          open_issues = api_all('/issues?state=open')
+          candidates = [i for i in open_issues if i.get('title') == title and 'pull_request' not in i]
+          if not candidates:
+              status, _ = api('POST', '/issues', {
+                  'title': title,
+                  'body': f'Wykryto rozbieżności SHA-256 źródeł:\n\n{listing}\n\n{marker}',
+              })
+              print('issue_created_status', status)
+              raise SystemExit(1)
+
+          existing = max(candidates, key=lambda i: i['number'])
+          prev_text = existing.get('body') or ''
+          for comment in api_all(f"/issues/{existing['number']}/comments"):
+              cbody = comment.get('body') or ''
+              if extract_keys(cbody) or extract_fingerprint(cbody):
+                  prev_text = cbody
+          prev_fp = extract_fingerprint(prev_text)
+          if prev_fp is not None:
+              unchanged = prev_fp == fingerprint
+          else:
+              unchanged = extract_keys(prev_text) == mismatch_keys
+          if unchanged:
+              print(f'issue #{existing["number"]} unchanged, no comment')
+              raise SystemExit(1)
+
+          status, _ = api('POST', f"/issues/{existing['number']}/comments", {
+              'body': f'Lista rozbieżności SHA-256 źródeł zmieniła się:\n\n{listing}\n\n{marker}',
           })
-          with urllib.request.urlopen(req, timeout=30) as resp:
-              print('issue_status', resp.status)
+          print(f'issue #{existing["number"]} comment_status', status)
           raise SystemExit(1)
           PY
