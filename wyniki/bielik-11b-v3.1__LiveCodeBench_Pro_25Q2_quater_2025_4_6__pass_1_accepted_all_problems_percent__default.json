@@ -41,6 +41,7 @@
     ],
     "bench_first_commit": "804098dfdc30d1dc2dec69c373efaa2ecbff7fd5"
   },
+  "scale": "percent",
   "score": 1.8,
   "settings": {
     "chat_template_kwargs": null,
