@@ -34,6 +34,7 @@
     ],
     "bench_first_commit": "3593dd12ae7026c7446da3522b40a400e4209910"
   },
+  "scale": "percent",
   "score": 30.95,
   "settings": {
     "max_tokens_per_turn": 29603,

@@ -4,7 +4,7 @@
 > **EN:** Public, generated leaderboard of model benchmark results.
 
 Modele: **56** · Benchmarki: **45** · Rekordy: **393** (measured: 382, null: 11) · Wyniki liczbowe: **382**  
-Najnowszy rekord: **2026-11-29** · Dane SHA-256: `0ee3a5970461f97e08b71ff0c0188af59f2d726475a17e76f948160c59888e04`
+Najnowszy rekord: **2026-11-29** · Dane SHA-256: `67858f4a3e81d3a657846cd8670a9de38c8c600ef7d66211c829d96aba13ba11`
 
 Linki: [Hugging Face Space](https://huggingface.co/spaces/adegier/leaderboard-pl) · [Hugging Face Dataset](https://huggingface.co/datasets/adegier/leaderboard-pl-results) · [Metodologia](METODOLOGIA.md) · [Pełne rekordy](docs/wszystkie_rekordy.md)
 
@@ -265,7 +265,7 @@ Język: en · Metryka: `pass_rate` (↑ wyżej lepiej) · n=2000
 
 | Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
 |---|---|---|---|---|---|---|---|
-| bielik-11b-v3.1-vllm | pass_rate | 30.9% ± 103.0% | 2000 | † | — | [bielik-11b-v3.1-vllm.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifstruct/results/bielik-11b-v3.1-vllm.json) | see README.md, Deviations |
+| bielik-11b-v3.1-vllm | pass_rate | 30.9% ± 1.0% | 2000 | † | — | [bielik-11b-v3.1-vllm.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifstruct/results/bielik-11b-v3.1-vllm.json) | see README.md, Deviations |
 | slayer1b-60000 | pass_rate | 0.0% | 2000 | † | — | [slayer1b-60000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifstruct/results/slayer1b-60000.json) | see README.md, Deviations |
 
 ### Multi-IF
@@ -496,7 +496,7 @@ Język: en · Metryka: `accuracy` (↑ wyżej lepiej) · n=2158
 | Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
 |---|---|---|---|---|---|---|---|
 | bielik-11b-v3.1 | accuracy | 5.4% ± 0.5% | 2158 | ★† | text-only | [bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358) | 1 sample per item (methodology: 10); 5 unjudged answers counted incorrect; see source README Deviations |
-| slayer1b-1.09-k70000 | accuracy | not run (— maintainer decision (Slayer not run in PR #358) | — | ★∅ | text-only | [slayer1b-1.09-k70000 (not run; PR #358)](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358) | — |
+| slayer1b-1.09-k70000 | accuracy | not run (maintainer decision (Slayer not run in PR #358)) | — | ★∅ | text-only | [slayer1b-1.09-k70000 (not run; PR #358)](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358) | — |
 
 ### LogiQA
 Rozumowanie logiczne (pytania wielokrotnego wyboru).
@@ -787,7 +787,7 @@ Język: en · Metryka: `pass@1 (accepted / all problems, percent)` (↑ wyżej l
 |---|---|---|---|---|---|---|---|
 | lfm3-1.7b | pass@1 (accepted / all problems, percent) | 32.3% ± 3.6% | 167 | † | — | [lfm3-1.7b.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-pro-25q2/results/lfm3-1.7b.json) | see README.md, Deviations |
 | lfm3-1.7b-nothink | pass@1 (accepted / all problems, percent) | 28.7% ± 3.5% | 167 | † | — | [lfm3-1.7b-nothink.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-pro-25q2/results/lfm3-1.7b-nothink.json) | see README.md, Deviations |
-| bielik-11b-v3.1 | pass@1 (accepted / all problems, percent) | 1.8% ± 103.0% | 167 | † | — | [bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-pro-25q2/results/bielik-11b-v3.1.json) | see README.md, Deviations |
+| bielik-11b-v3.1 | pass@1 (accepted / all problems, percent) | 1.8% ± 1.0% | 167 | † | — | [bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-pro-25q2/results/bielik-11b-v3.1.json) | see README.md, Deviations |
 | slayer1b-1.09-k70000 | pass@1 (accepted / all problems, percent) | 0.0% | 167 | ★† | — | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-pro-25q2/results/slayer1b-1.09-k70000.json) | see README.md, Deviations |
 
 ![LiveCodeBench Pro 25Q2 pass@1 (accepted / all problems, percent)](docs/wykresy/LiveCodeBench_Pro_25Q2__quater_2025_4_6___pass_1__accepted___all_problems__percent_.svg)
@@ -855,8 +855,8 @@ Język: en · Metryka: `accuracy over the 100 AA-LCR questions, judged by an LLM
 
 | Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
 |---|---|---|---|---|---|---|---|
-| slayer1b-1.09-k70000 | accuracy over the 100 AA-LCR questions, judged by an LLM equality checker (percent) | not run (the 4096-token context window does not hold any AA-LCR prompt: the shortest of 100 prompts has 85211 tokens, the longest 135882; the benchmark is not cut down (no truncation, chunking or retrieval) | — | †∅ | — | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/aa-lcr/results/slayer1b-1.09-k70000.json) | not run: the 4096-token context window does not hold any AA-LCR prompt: the shortest of 100 prompts has 85211 tokens, the longest 135882; the benchmark is not cut down (no truncation, chunking or retrieval) |
-| bielik-11b-v3.1 | accuracy over the 100 AA-LCR questions, judged by an LLM equality checker (percent) | not run (the 32768-token context window does not hold any AA-LCR prompt: the shortest of 100 prompts has 100913 tokens, the longest 141519; the benchmark is not cut down (no truncation, chunking or retrieval) | — | †∅ | — | [bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/aa-lcr/results/bielik-11b-v3.1.json) | not run: the 32768-token context window does not hold any AA-LCR prompt: the shortest of 100 prompts has 100913 tokens, the longest 141519; the benchmark is not cut down (no truncation, chunking or retrieval) |
+| slayer1b-1.09-k70000 | accuracy over the 100 AA-LCR questions, judged by an LLM equality checker (percent) | not run (the 4096-token context window does not hold any AA-LCR prompt: the shortest of 100 prompts has 85211 tokens, the longest 135882; the benchmark is not cut down (no truncation, chunking or retrieval)) | — | †∅ | — | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/aa-lcr/results/slayer1b-1.09-k70000.json) | not run: the 4096-token context window does not hold any AA-LCR prompt: the shortest of 100 prompts has 85211 tokens, the longest 135882; the benchmark is not cut down (no truncation, chunking or retrieval) |
+| bielik-11b-v3.1 | accuracy over the 100 AA-LCR questions, judged by an LLM equality checker (percent) | not run (the 32768-token context window does not hold any AA-LCR prompt: the shortest of 100 prompts has 100913 tokens, the longest 141519; the benchmark is not cut down (no truncation, chunking or retrieval)) | — | †∅ | — | [bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/aa-lcr/results/bielik-11b-v3.1.json) | not run: the 32768-token context window does not hold any AA-LCR prompt: the shortest of 100 prompts has 100913 tokens, the longest 141519; the benchmark is not cut down (no truncation, chunking or retrieval) |
 
 ### RULER
 Średnia z 13 zadań RULER przy kontekście 131072 tokenów (procent); mierzy użyteczność długiego kontekstu.
@@ -927,7 +927,7 @@ Język: en · Metryka: `pass rate (task tests pass, reward 1), mean over tasks a
 | Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
 |---|---|---|---|---|---|---|---|
 | lfm3-1.7b | pass rate (task tests pass, reward 1), mean over tasks and trials | 10.6% ± 2.7% | 89 | † | — | [lfm3-1.7b.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/terminal-bench-2-1/results/lfm3-1.7b.json) | see README.md, Deviations |
-| slayer1b-1.09-k70000 | pass rate (task tests pass, reward 1), mean over tasks and trials | not run (a base model without a chat template or a tool-call format, so OpenCode cannot drive it (see README) | 0 | †∅ | — | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/terminal-bench-2-1/results/slayer1b-1.09-k70000.json) | not run: a base model without a chat template or a tool-call format, so OpenCode cannot drive it (see README) |
+| slayer1b-1.09-k70000 | pass rate (task tests pass, reward 1), mean over tasks and trials | not run (a base model without a chat template or a tool-call format, so OpenCode cannot drive it (see README)) | 0 | †∅ | — | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/terminal-bench-2-1/results/slayer1b-1.09-k70000.json) | not run: a base model without a chat template or a tool-call format, so OpenCode cannot drive it (see README) |
 
 ## Modelowanie języka / Language modeling
 
@@ -1181,12 +1181,12 @@ Język: en · Metryka: `byte_perplexity` (↓ niżej lepiej) · n=62
 | slayer1b-1.09-k40000 | WikiText-2 | byte_perplexity | 1.7023 ± 0.0156 | 62 |  | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/slayer1b-1.09-k40000/results.json) |
 | slayer1b-1.09-k40000 | WinoGrande | acc | 57.7% ± 1.3% | 1267 |  | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/slayer1b-1.09-k40000/results.json) |
 | slayer1b-1.09-k40000 | WSC273 | acc | 63.7% ± 2.4% | 273 |  | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/slayer1b-1.09-k40000/results.json) |
-| slayer1b-1.09-k70000 | AA-LCR | accuracy over the 100 AA-LCR questions, judged by an LLM equality checker (percent) | not run (the 4096-token context window does not hold any AA-LCR prompt: the shortest of 100 prompts has 85211 tokens, the longest 135882; the benchmark is not cut down (no truncation, chunking or retrieval) | — | †∅ | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/aa-lcr/results/slayer1b-1.09-k70000.json) |
-| slayer1b-1.09-k70000 | Humanity's Last Exam (bez narzędzi) | accuracy | not run (— maintainer decision (Slayer not run in PR #358) | — | ★∅ | [slayer1b-1.09-k70000 (not run; PR #358)](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358) |
+| slayer1b-1.09-k70000 | AA-LCR | accuracy over the 100 AA-LCR questions, judged by an LLM equality checker (percent) | not run (the 4096-token context window does not hold any AA-LCR prompt: the shortest of 100 prompts has 85211 tokens, the longest 135882; the benchmark is not cut down (no truncation, chunking or retrieval)) | — | †∅ | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/aa-lcr/results/slayer1b-1.09-k70000.json) |
+| slayer1b-1.09-k70000 | Humanity's Last Exam (bez narzędzi) | accuracy | not run (maintainer decision (Slayer not run in PR #358)) | — | ★∅ | [slayer1b-1.09-k70000 (not run; PR #358)](https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358) |
 | slayer1b-1.09-k70000 | LiveCodeBench Pro 25Q2 | pass@1 (accepted / all problems, percent) | 0.0% | 167 | ★† | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-pro-25q2/results/slayer1b-1.09-k70000.json) |
 | slayer1b-1.09-k70000 | RULER | mean of the 13 RULER task scores at 131072 tokens (percent) | null (the 4096-token context window does not hold a 131072-token RULER sample) | — | †∅ | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ruler-128k/results/slayer1b-1.09-k70000.json) |
 | slayer1b-1.09-k70000 | SciCode | subproblem pass rate, with background (correct steps / 288 x 100, test_generated_code.py) | null (with_background: 216/288 subproblems (75.0%) had prompt_tokens > 4096 - SLAYER_MIN_ANSWER_TOKENS (256), so they were recorded as context_overflow/unsupported per PROTOCOL.md Amendment 3; headline score is null. Overflow is caused by inserting prior steps' long degenerate extracted outputs into subsequent with-background prompts. See other_metrics.with_background.unsupported and Amendment 3 'Result after the run'.) | 288 | ★†∅ | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/scicode/results/slayer1b-1.09-k70000.json) |
-| slayer1b-1.09-k70000 | Terminal-Bench 2.1 | pass rate (task tests pass, reward 1), mean over tasks and trials | not run (a base model without a chat template or a tool-call format, so OpenCode cannot drive it (see README) | 0 | †∅ | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/terminal-bench-2-1/results/slayer1b-1.09-k70000.json) |
+| slayer1b-1.09-k70000 | Terminal-Bench 2.1 | pass rate (task tests pass, reward 1), mean over tasks and trials | not run (a base model without a chat template or a tool-call format, so OpenCode cannot drive it (see README)) | 0 | †∅ | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/terminal-bench-2-1/results/slayer1b-1.09-k70000.json) |
 | slayer1b-1.09-k70000 | ARC-Challenge | acc_norm | 35.4% ± 1.4% | 1172 |  | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/slayer1b-1.09-k70000/results.json) |
 | slayer1b-1.09-k70000 | ARC-Easy | acc | 66.2% ± 1.0% | 2376 |  | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/slayer1b-1.09-k70000/results.json) |
 | slayer1b-1.09-k70000 | BLiMP | acc | 81.5% ± 2.1% | 67000 |  | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/slayer1b-1.09-k70000/results.json) |
@@ -1389,7 +1389,7 @@ Kompresja tokenizera na korpusie held-out: średnia liczba bajtów UTF-8 na toke
 ## Stopka
 
 - Najnowszy rekord: 2026-11-29
-- SHA-256 danych (`wyniki/*.json`): `0ee3a5970461f97e08b71ff0c0188af59f2d726475a17e76f948160c59888e04`
+- SHA-256 danych (`wyniki/*.json`): `67858f4a3e81d3a657846cd8670a9de38c8c600ef7d66211c829d96aba13ba11`
 - Rekordy per measured_by: {'adgr3': 43, 'bench-team': 349, 'model-card': 1} (adgr3: 43)
 - Modele w rankingu g??wnym (komplet 15/15): 16 / 19
 - Licencja: kod MIT. Nasze pomiary (`measured_by=adgr3`): CC-BY-4.0. Wyniki zespołu Bench (`measured_by=bench-team`): własność ich autorów w `slayerlabs/benchmarks-fabryka-ai` (repo bez pliku licencji), przytoczone z linkami do źródła; nie są objęte licencją tego zbioru. Wartości z kart modeli: według kart. Wyniki zespołu Bench pochodzą z otwartego repo slayerlabs/benchmarks-fabryka-ai; zachęcamy do zajrzenia do źródeł.

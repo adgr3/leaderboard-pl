@@ -87,3 +87,20 @@ def test_import_twice_identical():
         subprocess.run(c, cwd=ROOT, check=True)
     second = snapshot()
     assert first == second
+
+
+def test_no_duplicate_source_metric_subset_model():
+    # the review's key (source.path, metric, subset) plus model: one source file
+    # can legitimately hold several models (HLE, tokenizer fertility, bytes/token)
+    seen = {}
+    for f, data in load_all():
+        src = data.get("source", {})
+        key = (
+            src.get("path"),
+            data.get("benchmark"),  # one panel CSV holds many benchmarks (R7)
+            data.get("metric"),
+            data.get("subset"),
+            data.get("model"),
+        )
+        assert key not in seen, (f.name, seen.get(key))
+        seen[key] = f.name

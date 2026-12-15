@@ -194,9 +194,11 @@ def fmt_score(r):
         low = reason.lower()
         if "not run" in low:
             idx = low.find("not run")
-            rest = reason[idx + len("not run"):].strip(" -\":()")
+            rest = reason[idx + len("not run"):].strip(" -:\"\u2013\u2014\ufffd")
             if rest:
-                return f"not run ({rest})"
+                out = f"not run ({rest})"
+                missing = out.count("(") - out.count(")")
+                return out + ")" * missing if missing > 0 else out
             return "not run"
         return f"null ({reason})"
     v = score_value(r)
