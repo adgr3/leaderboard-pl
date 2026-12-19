@@ -4,7 +4,7 @@
 
 `leaderboard-pl` to publiczne repozytorium z wynikami benchmarków modeli językowych, zebranymi w ujednoliconym formacie JSON. Każdy rekord ma źródło, metadane uruchomienia i jest walidowany schematem. Tabela `leaderboard.md` jest generowana skryptem z plików `wyniki/*.json`.
 
-- Hugging Face Space: https://huggingface.co/spaces/adegier/leaderboard-pl
+- Hugging Face Space: https://huggingface.co/spaces/SlayerLab/leaderboard-pl
 - Hugging Face Dataset: https://huggingface.co/datasets/adegier/leaderboard-pl-results
 
 ### Co tu jest
@@ -58,7 +58,7 @@ Wyniki zespołu Bench pochodzą z otwartego repo slayerlabs/benchmarks-fabryka-a
 
 `leaderboard-pl` is a public repository of language-model benchmark results collected in a unified JSON format. Every record includes provenance, run metadata, and is validated against a schema. `leaderboard.md` is generated from `wyniki/*.json`.
 
-- Hugging Face Space: https://huggingface.co/spaces/adegier/leaderboard-pl
+- Hugging Face Space: https://huggingface.co/spaces/SlayerLab/leaderboard-pl
 - Hugging Face Dataset: https://huggingface.co/datasets/adegier/leaderboard-pl-results
 
 ### Contents

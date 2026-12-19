@@ -6,7 +6,7 @@
 Modele: **56** · Benchmarki: **45** · Rekordy: **393** (measured: 382, null: 11) · Wyniki liczbowe: **382**  
 Najnowszy rekord: **2026-11-29** · Dane SHA-256: `320b5c50f4c6b393d6b29da1f5181c26f13badc04e5c0850ee3a1bb0c8372434`
 
-Linki: [Hugging Face Space](https://huggingface.co/spaces/adegier/leaderboard-pl) · [Hugging Face Dataset](https://huggingface.co/datasets/adegier/leaderboard-pl-results) · [Metodologia](METODOLOGIA.md) · [Pełne rekordy](docs/wszystkie_rekordy.md)
+Linki: [Hugging Face Space](https://huggingface.co/spaces/SlayerLab/leaderboard-pl) · [Hugging Face Dataset](https://huggingface.co/datasets/adegier/leaderboard-pl-results) · [Metodologia](METODOLOGIA.md) · [Pełne rekordy](docs/wszystkie_rekordy.md)
 
 ## Jak czytać / How to read
 
