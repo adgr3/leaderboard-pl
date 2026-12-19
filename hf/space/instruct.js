@@ -162,6 +162,7 @@ function buildInstruct(rows, arena){
       const posortowane=cell.wyniki.slice().sort(porownajRekordy);
       cell.primary=posortowane[0]||null;
       cell.others=posortowane.slice(1);
+      cell.warianty=posortowane.filter(r=>r._wariant && r!==cell.primary);
     }
     m.liczba=INSTRUCT_COLUMNS.filter(k=>{const c=m.cells[k.key]; return c&&(c.primary||c.arena);}).length;
   }
@@ -186,6 +187,8 @@ function renderKomorke(cell){
     tipy.push(`<div class="muted">Arena autora Wróbla (bez pierwszeństwa, bo Bench ma pomiar): ${escI(fmtWartosc(cell.arena.value))}</div>`);
     tipy.push(tipAreny(cell.arena.model));
   }
+  const warianty=(cell.warianty||[]).map(r=>`<span class="war">${escI(r._wariant)}: ${escI(fmtWartosc(r.score_display??r.score))}</span>`).join(' ');
+  if(warianty) wart+=` ${warianty}`;
   const extra=cell.others||[];
   let det='';
   if(extra.length){

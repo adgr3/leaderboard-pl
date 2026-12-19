@@ -46,6 +46,13 @@ const lfm=modele.find(m=>m.id==='lfm3-1.7b');
 assert.equal(lfm.cells.ifeval.primary.measured_by,'bench-team');
 assert.ok(lfm.cells.gpqa.primary && lfm.cells.gpqa.arena);
 
+// 5a. Warianty (-nothink, -cardsampling) to dopisek przy modelu, nie osobny wiersz.
+assert.ok(lfm.cells.lcb_v6.warianty.some(r=>r._wariant==='cardsampling'));
+assert.ok(lfm.cells.scicode.warianty.some(r=>r._wariant==='nothink'));
+assert.ok(!modele.some(m=>/-(nothink|cardsampling)$/.test(m.id)));
+// 5b. Wszystkie kolumny zadania są w nagłówku.
+for(const col of instr.INSTRUCT_COLUMNS) assert.ok(html.head.includes(col.label),'brak kolumny '+col.label);
+
 // 6. Modele z areny, których u nas brak, są z etykietą; arena nie udaje Bench.
 const zAreny=modele.filter(m=>m.spoza);
 assert.ok(zAreny.length>0);
