@@ -47,7 +47,9 @@ assert.equal(wrobel.cells.ifeval.primary.score,66.54);
 assert.equal(wrobel.cells.ifbench.primary.score,13.67);
 assert.equal(wrobel.cells.ifstruct.primary.score,30.6);
 assert.ok(instr.oczekujeNaPrScalenie(wrobel.cells.ifeval.primary));
-assert.ok(html.body.includes('czeka na zatwierdzenie w zespole Bench'));
+assert.ok(html.body.includes('>O</span>'),'brak znaku O przy wyniku oczekującym');
+assert.ok(html.body.includes('oczekuje na zatwierdzenie w zespole Bench'),'brak pełnego opisu znaku O');
+assert.ok(czytaj('index.html').includes('oczekuje na zatwierdzenie w zespole Bench'),'brak legendy znaków nad tabelą');
 
 // 5. Przy tym samym teście Bench ma pierwszeństwo przed areną.
 const lfm=modele.find(m=>m.id==='lfm3-1.7b');

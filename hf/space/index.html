@@ -50,6 +50,9 @@
     #tip{position:fixed;z-index:60;max-width:440px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px;font-size:.82rem;box-shadow:0 8px 24px rgba(0,0,0,.18);line-height:1.35}
     #tip a{color:var(--accent)}
     .instr-search{max-width:320px;margin:8px 0}
+    .legenda{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0;font-size:.8rem;align-items:center}
+    .legenda>span{white-space:nowrap}
+    .znak{cursor:help}
     table.instr td.model{min-width:160px}
     @media (max-width:700px){main{padding:14px} header{padding:0 14px 12px;position:static} .baner{padding:20px 14px} .baner h1{font-size:1.5rem} th,td{font-size:.8rem;padding:6px 4px}}
   </style>
@@ -85,6 +88,14 @@
     <div class="muted">Modele po treningu (instruct, SFT, RL). Wartości od zespołu Bench i z areny autora Wróbla; przy tym samym teście pierwszeństwo ma Bench. Najedź na wynik albo go dotknij, żeby zobaczyć ustawienia, datę, kto mierzył i link. Brak pomiaru: „—”. Sortowanie: kliknij nagłówek kolumny.</div>
     <label class="instr-search">Szukaj modelu<input id="instr-search" placeholder="np. lfm, instruct, wrobel"></label>
     <div class="muted" id="instr-count"></div>
+    <div class="legenda muted" aria-label="Legenda znaków">
+      <span><span class="pill">★</span> nasz pomiar (adgr3)</span>
+      <span><span class="pill">ⓡ</span> wartość z karty modelu</span>
+      <span><span class="pill">†</span> odstępstwa od metodyki (opis w dymku wyniku)</span>
+      <span><span class="pill">◇</span> wynik niepowtórzony</span>
+      <span><span class="pill arena">A</span> zgłoszone przez autora (arena)</span>
+      <span><span class="pill oczek">O</span> oczekuje na zatwierdzenie w zespole Bench</span>
+    </div>
     <div class="table-wrap"><table class="instr"><thead><tr id="instr-head"></tr></thead><tbody id="instr-body"></tbody></table></div>
   </section>
 
@@ -243,13 +254,13 @@ function renderRanking(){ state.rankData=LB.computeRanking(state.rows, state.ben
 function renderInstruct(){ if(!window.INSTR) return; const r=INSTR.renderInstruct(state.instrModele,{sort:state.instrSort,search:$('instr-search').value}); $('instr-head').innerHTML=r.head; $('instr-head').querySelectorAll('th').forEach(th=>th.onclick=()=>{ const k=th.dataset.k; if(state.instrSort.k===k) state.instrSort.dir*=-1; else { state.instrSort.k=k; state.instrSort.dir=(k==='model'?1:-1); } renderInstruct(); }); $('instr-body').innerHTML=r.body; $('instr-count').textContent=`Modeli: ${r.count}`; }
 function wireTips(){
   const tip=$('tip'); let pinned=null;
-  const pokaz=(el)=>{ const src=el.parentElement.querySelector('.tip-src'); if(!src) return; tip.innerHTML=src.innerHTML; tip.hidden=false; const r=el.getBoundingClientRect(); const w=tip.offsetWidth, h=tip.offsetHeight; let left=Math.min(window.innerWidth-w-10, Math.max(8,r.left)); let top=r.bottom+6; if(top+h>window.innerHeight-8) top=Math.max(8,r.top-h-6); tip.style.left=left+'px'; tip.style.top=top+'px'; };
+  const pokaz=(el)=>{ const src=el.parentElement.querySelector('.tip-src'); const opis=el.getAttribute?el.getAttribute('data-opis'):null; if(!src&&!opis) return; tip.innerHTML=(opis?`<div><b>${esc(el.textContent)}</b> - ${esc(opis)}</div>`:'')+(src?src.innerHTML:''); tip.hidden=false; const r=el.getBoundingClientRect(); const w=tip.offsetWidth, h=tip.offsetHeight; let left=Math.min(window.innerWidth-w-10, Math.max(8,r.left)); let top=r.bottom+6; if(top+h>window.innerHeight-8) top=Math.max(8,r.top-h-6); tip.style.left=left+'px'; tip.style.top=top+'px'; };
   const ukryj=()=>{ if(!pinned) tip.hidden=true; };
-  document.addEventListener('mouseover',e=>{ const el=e.target.closest('.val'); if(el) pokaz(el); });
-  document.addEventListener('mouseout',e=>{ const el=e.target.closest('.val'); if(el) ukryj(); });
-  document.addEventListener('focusin',e=>{ const el=e.target.closest('.val'); if(el) pokaz(el); });
+  document.addEventListener('mouseover',e=>{ const el=e.target.closest('.val,.znak'); if(el) pokaz(el); });
+  document.addEventListener('mouseout',e=>{ const el=e.target.closest('.val,.znak'); if(el) ukryj(); });
+  document.addEventListener('focusin',e=>{ const el=e.target.closest('.val,.znak'); if(el) pokaz(el); });
   document.addEventListener('focusout',()=>ukryj());
-  document.addEventListener('click',e=>{ const el=e.target.closest('.val'); if(!el){ pinned=null; tip.hidden=true; return; } if(pinned===el){ pinned=null; tip.hidden=true; } else { pinned=el; pokaz(el); } });
+  document.addEventListener('click',e=>{ const el=e.target.closest('.val,.znak'); if(!el){ pinned=null; tip.hidden=true; return; } if(pinned===el){ pinned=null; tip.hidden=true; } else { pinned=el; pokaz(el); } });
 }
 function onResize(){ Object.values(state.charts).forEach(c=>{try{c.resize();}catch(e){}}); }
 async function main(){ const [r1,r2]=await Promise.all([fetch('results.json'),fetch('benchmarks.json')]); state.rows=await r1.json(); const bl=await r2.json(); bl.forEach(b=>state.bench[b.benchmark]=b); try{ state.arena=await (await fetch('arena.json')).json(); }catch(e){ state.arena=null; } setCards(); fillSel('f-bench',[...new Set(state.rows.map(r=>r.benchmark))].sort()); fillSel('f-family',[...new Set(state.rows.map(r=>r.benchmark_family).filter(Boolean))].sort()); wire(); window.addEventListener('resize', onResize); if(window.ResizeObserver){ const ro=new ResizeObserver(()=>onResize()); ['avgChartBox','famChartBox','plChartBox','slChartBox','tokChartBox'].forEach(id=>{const el=$(id); if(el) ro.observe(el);}); } renderTable(); renderRanking(); renderFamilies(); renderPolish(); renderSlayer(); renderTok(); renderAbout(); state.instrModele=window.INSTR?INSTR.buildInstruct(state.rows,state.arena):[]; renderInstruct(); }

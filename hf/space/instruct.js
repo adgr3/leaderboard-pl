@@ -114,13 +114,17 @@ function opisUstawien(settings){
   return czesci.length?czesci.join(', '):'brak';
 }
 
+function znak(cls, sym, opis){
+  return `<span class="pill znak${cls?' '+cls:''}" tabindex="0" data-opis="${escI(opis)}">${sym}</span>`;
+}
+
 function flagiRekordu(r){
   const out=[];
-  if(r.measured_by==='adgr3') out.push('<span class="pill">★</span>');
-  if(r.measured_by==='model-card') out.push('<span class="pill">ⓡ</span>');
-  if(r.verification==='unverified') out.push('<span class="pill">◇</span>');
-  if(r.deviations) out.push('<span class="pill">†</span>');
-  if(oczekujeNaPrScalenie(r)) out.push('<span class="pill oczek">czeka na zatwierdzenie w zespole Bench</span>');
+  if(r.measured_by==='adgr3') out.push(znak('','★','nasz pomiar (adgr3)'));
+  if(r.measured_by==='model-card') out.push(znak('','ⓡ','wartość z karty modelu'));
+  if(r.verification==='unverified') out.push(znak('','◇','wynik niepowtórzony (zgłoszenie niepowtórzone)'));
+  if(r.deviations) out.push(znak('','†','odstępstwa od metodyki - opis w dymku wyniku'));
+  if(oczekujeNaPrScalenie(r)) out.push(znak('oczek','O','oczekuje na zatwierdzenie w zespole Bench (otwarty PR)'));
   return out.join(' ');
 }
 
@@ -215,7 +219,7 @@ function renderKomorke(cell){
     tipy.push(tipRekordu(r));
   } else if(cell.arena){
     wart=fmtWartosc(cell.arena.value);
-    flagi='<span class="pill arena">zgłoszone przez autora</span>';
+    flagi=znak('arena','A','zgłoszone przez autora - arena autora Wróbla');
     tipy.push(tipAreny(cell.arena.model));
   }
   if(cell.arena && cell.primary){
@@ -234,7 +238,7 @@ function renderKomorke(cell){
 
 function renderWiersz(m){
   const cells=INSTRUCT_COLUMNS.map(k=>renderKomorke(m.cells[k.key])).join('');
-  const znacznik=m.spoza?' <span class="pill arena">zgłoszone przez autora</span>':(m.arena?' <a class="arena-link" href="'+escI(ARENA_URL)+'" target="_blank" rel="noopener">arena</a>':'');
+  const znacznik=m.spoza?znak('arena','A','zgłoszone przez autora - arena autora Wróbla'):(m.arena?' <a class="arena-link" href="'+escI(ARENA_URL)+'" target="_blank" rel="noopener">źródło: arena autora</a>':'');
   return `<tr><td class="model"><div class="nm">${escI(m.name)}${znacznik}</div><div class="mid muted">${escI(m.id)}</div></td>${cells}</tr>`;
 }
 
