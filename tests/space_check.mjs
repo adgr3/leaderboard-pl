@@ -93,6 +93,8 @@ assert.ok(strona.includes('.instr-cards{display:grid'),'karty nie pokazują się
 assert.ok(strona.includes("['Wyniki',state.rows.length]")&&strona.includes("['Zmierzone',measured]"),'liczniki: brak Wyniki/Zmierzone');
 assert.ok(!strona.includes("'Measured'")&&!strona.includes("'Rekordy'"),'liczniki wciąż po angielsku');
 assert.ok(strona.includes('.cards{grid-template-columns:repeat(2,1fr)}'),'liczniki nie są 2x2 na telefonie');
+// 6b. Zdanie nad tabelą: różne ustawienia, porównanie nie jest w pełni równe.
+assert.ok(strona.includes('w różnych ustawieniach')&&strona.includes('z włączonym myśleniem')&&strona.includes('Wróbel 1.7B SFT bez'),'brak zdania o różnych ustawieniach nad tabelą');
 
 // 7. Cała strona uruchamia się bez błędu w stubie DOM i renderuje zakładkę.
 const els={};
