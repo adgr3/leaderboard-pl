@@ -3,15 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>leaderboard-pl</title>
+  <title>Polski leaderboard modeli AI</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
   <style>
     :root{--bg:#ffffff;--fg:#111827;--muted:#6b7280;--card:#f8fafc;--border:#d1d5db;--accent:#2563eb;--good:#166534;--bad:#991b1b;--pill:#e5e7eb}
     [data-theme="dark"]{--bg:#0b1220;--fg:#e5e7eb;--muted:#9ca3af;--card:#111827;--border:#374151;--accent:#60a5fa;--good:#86efac;--bad:#fca5a5;--pill:#1f2937}
     *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--fg);line-height:1.4}
-    header{padding:20px;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--bg);z-index:5}
+    header{padding:0 20px 12px;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--bg);z-index:5}
     h1{margin:0 0 6px;font-size:1.6rem} .sub{color:var(--muted);font-size:.95rem}
+    .baner{padding:28px 20px;color:#fff;background:linear-gradient(100deg,#4338ca,#7e22ce)} .baner h1{font-size:2rem}
+    footer{max-width:1400px;margin:0 auto;padding:20px;border-top:1px solid var(--border);color:var(--muted);font-size:.9rem} footer a{color:var(--accent)}
     .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}
     a.add{background:var(--accent);color:#fff;text-decoration:none;padding:8px 12px;border-radius:8px;font-size:.92rem}
     button,.tab{border:1px solid var(--border);background:var(--card);color:var(--fg);padding:8px 12px;border-radius:8px;cursor:pointer;font-size:.92rem}
@@ -35,13 +37,12 @@
     details{border:1px solid var(--border);border-radius:8px;padding:8px 10px;background:var(--card);margin:8px 0}
     summary{cursor:pointer;font-weight:600}
     .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}
-    @media (max-width:700px){header,main{padding:14px} th,td{font-size:.8rem;padding:6px 4px}}
+    @media (max-width:700px){main{padding:14px} header{padding:0 14px 12px;position:static} .baner{padding:20px 14px} .baner h1{font-size:1.5rem} th,td{font-size:.8rem;padding:6px 4px}}
   </style>
 </head>
 <body>
+<div class="baner"><h1>🏆 Polski leaderboard modeli AI</h1><div>Wyniki polskich i otwartych modeli językowych. Każdy ma źródło i datę.</div></div>
 <header>
-  <h1>leaderboard-pl</h1>
-  <div class="sub">Publiczny, generowany leaderboard wyników benchmarków. Dane: <code>results.json</code> + <code>benchmarks.json</code>.</div>
   <div class="row" id="tabs">
     <button class="tab active" data-tab="ranking">Ranking</button>
     <button class="tab" data-tab="all">Wszystkie wyniki</button>
@@ -111,6 +112,7 @@
     <div id="bench-list"></div>
   </section>
 </main>
+<footer>Autor projektu: <a href="https://github.com/adgr3" target="_blank" rel="noopener">adgr3</a> (na Hugging Face <a href="https://huggingface.co/adegier" target="_blank" rel="noopener">adegier</a>). Część wyników pochodzi od zespołu Bench ze <a href="https://github.com/slayerlabs/benchmarks-fabryka-ai" target="_blank" rel="noopener">SlayerLabs</a>. <a href="https://github.com/adgr3/leaderboard-pl" target="_blank" rel="noopener">Kod i dane</a>.</footer>
 <script>
 if (window.ChartDataLabels) Chart.register(window.ChartDataLabels);
 const LM15=["arc-challenge","arc-easy","blimp","ewok","hellaswag","lambada","mathqa","medmcqa","multiblimp-pl","piqa","pubmedqa","social-iqa","wikitext-2","winogrande","wsc273"];

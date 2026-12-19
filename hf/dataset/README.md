@@ -30,11 +30,11 @@ Wyniki testów polskich i otwartych modeli językowych w jednej tabeli. Każdy w
 
 | | |
 |---|---:|
-| Wiersze / rows | 393 |
-| Zmierzone / measured | 382 |
+| Wiersze / rows | 401 |
+| Zmierzone / measured | 390 |
 | Jawne braki z powodem / explicit nulls with a reason | 11 |
-| Benchmarki / benchmarks | 45 |
-| Modele, warianty i tokenizery / models, variants and tokenizers | 56 |
+| Benchmarki / benchmarks | 46 |
+| Modele, warianty i tokenizery / models, variants and tokenizers | 57 |
 
 Najnowszy wynik / latest result: 2026-11-29.
 
@@ -91,3 +91,7 @@ English summary: benchmark results for Polish and open language models. Every ro
 - Model-card values: as stated on model cards.
 
 Bench team results come from the open slayerlabs/benchmarks-fabryka-ai repository; please refer to the sources.
+
+## Author
+
+Autor projektu / project author: [adgr3](https://github.com/adgr3), Hugging Face: [adegier](https://huggingface.co/adegier).

@@ -63,6 +63,7 @@ body:
     - SciCode
     - Terminal-Bench 2.1
     - Token fertility (tokens per word, 7 Polish domains)
+    - ToolSandbox
     - arc-challenge
     - arc-easy
     - blimp

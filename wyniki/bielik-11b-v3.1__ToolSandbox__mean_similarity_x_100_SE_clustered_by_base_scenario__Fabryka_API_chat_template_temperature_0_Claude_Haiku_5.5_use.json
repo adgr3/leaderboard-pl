@@ -1,0 +1,50 @@
+{
+  "benchmark": "ToolSandbox",
+  "benchmark_version": null,
+  "ci95": null,
+  "comparable_to_reference": {
+    "comparable": true,
+    "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
+  },
+  "data_revision": "api-benchmarks",
+  "date": "2026-11-28",
+  "deviations": [],
+  "family": "Bielik",
+  "harness": {
+    "commit": null,
+    "name": "https://github.com/apple/ToolSandbox @ c8571d7854316d2e1c5f288e59fe1e34e53f6dd1"
+  },
+  "judge": null,
+  "measured_by": "bench-team",
+  "metric": "mean similarity x 100, SE clustered by base scenario",
+  "model": "bielik-11b-v3.1",
+  "model_revision": null,
+  "n": 808,
+  "n_empty": null,
+  "n_overflow": null,
+  "null_reason": null,
+  "scale": "percent",
+  "score": 45.18,
+  "settings": {
+    "category": "Tool use",
+    "codesota_status": "not-implemented",
+    "language": "EN",
+    "protocol": "api-benchmarks",
+    "repo": null,
+    "review_flag": "ok",
+    "review_notes": [],
+    "unit": "percent",
+    "variant": "Fabryka API, chat template, temperature 0, Claude Haiku 5.5 user simulator"
+  },
+  "source": {
+    "commit": "3e27f7a089c3738dbaca8ead7bc234436f6c861b",
+    "path": "research/benchmarks/toolsandbox/results/bielik-11b-v3.1.json",
+    "pr_status": "merged (main)",
+    "repo": "slayerlabs/benchmarks-fabryka-ai",
+    "sha256": "3aef9df7a135dbdbe314fb6ea132bae923dc03b723514481b9c0e65d338e1458",
+    "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/toolsandbox/results/bielik-11b-v3.1.json"
+  },
+  "status": "measured",
+  "stderr": 3.72,
+  "subset": null
+}

@@ -1,0 +1,50 @@
+{
+  "benchmark": "IFStruct",
+  "benchmark_version": null,
+  "ci95": null,
+  "comparable_to_reference": {
+    "comparable": true,
+    "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
+  },
+  "data_revision": "api-benchmarks",
+  "date": "2026-11-29",
+  "deviations": [],
+  "family": "LFM",
+  "harness": {
+    "commit": null,
+    "name": "https://github.com/Liquid4All/ifstruct @ 73e03a6d3a8508357ba430675a106d4887abedf3 (ifstruct-eval)"
+  },
+  "judge": null,
+  "measured_by": "bench-team",
+  "metric": "pass_rate",
+  "model": "lfm3-1.7b",
+  "model_revision": null,
+  "n": 2000,
+  "n_empty": null,
+  "n_overflow": null,
+  "null_reason": null,
+  "scale": "percent",
+  "score": 93.75,
+  "settings": {
+    "category": "Instruction following",
+    "codesota_status": "not-implemented",
+    "language": "EN",
+    "protocol": "api-benchmarks",
+    "repo": null,
+    "review_flag": "ok",
+    "review_notes": [],
+    "unit": "percent",
+    "variant": "own vLLM, card settings"
+  },
+  "source": {
+    "commit": "3e27f7a089c3738dbaca8ead7bc234436f6c861b",
+    "path": "research/benchmarks/ifstruct/results/lfm3-1.7b.json",
+    "pr_status": "merged (main)",
+    "repo": "slayerlabs/benchmarks-fabryka-ai",
+    "sha256": "4aab93d34c185a0a69dff2200920abd758299c3e20fdfa18c3ff754973c2a657",
+    "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/ifstruct/results/lfm3-1.7b.json"
+  },
+  "status": "measured",
+  "stderr": 0.54,
+  "subset": null
+}

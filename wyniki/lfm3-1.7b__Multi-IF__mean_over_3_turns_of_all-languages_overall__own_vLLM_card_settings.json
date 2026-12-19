@@ -1,0 +1,50 @@
+{
+  "benchmark": "Multi-IF",
+  "benchmark_version": null,
+  "ci95": null,
+  "comparable_to_reference": {
+    "comparable": true,
+    "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
+  },
+  "data_revision": "api-benchmarks",
+  "date": "2026-11-29",
+  "deviations": [],
+  "family": "LFM",
+  "harness": {
+    "commit": null,
+    "name": "https://github.com/facebookresearch/Multi-IF @ 1cdb53ed18499ad729e0766e5d3099dd5344406f; api_client.py @ 1cdb53ed18499ad729e0766e5d3099dd5344406f patched by patch_api_client.py"
+  },
+  "judge": null,
+  "measured_by": "bench-team",
+  "metric": "mean over 3 turns of all-languages overall",
+  "model": "lfm3-1.7b",
+  "model_revision": null,
+  "n": 13447,
+  "n_empty": null,
+  "n_overflow": null,
+  "null_reason": null,
+  "scale": "percent",
+  "score": 89.1,
+  "settings": {
+    "category": "Instruction following",
+    "codesota_status": "not-implemented",
+    "language": "multi",
+    "protocol": "api-benchmarks",
+    "repo": null,
+    "review_flag": "ok",
+    "review_notes": [],
+    "unit": "percent",
+    "variant": "own vLLM, card settings"
+  },
+  "source": {
+    "commit": "3e27f7a089c3738dbaca8ead7bc234436f6c861b",
+    "path": "research/benchmarks/multi-if/results/lfm3-1.7b.json",
+    "pr_status": "merged (main)",
+    "repo": "slayerlabs/benchmarks-fabryka-ai",
+    "sha256": "1f48a51fe20d76ceacde3b9c10165066eac443f725ab036acb514a9c2723aedf",
+    "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/multi-if/results/lfm3-1.7b.json"
+  },
+  "status": "measured",
+  "stderr": 0.31,
+  "subset": null
+}

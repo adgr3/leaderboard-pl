@@ -1,0 +1,50 @@
+{
+  "benchmark": "IFBench",
+  "benchmark_version": null,
+  "ci95": null,
+  "comparable_to_reference": {
+    "comparable": true,
+    "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
+  },
+  "data_revision": "api-benchmarks",
+  "date": "2026-11-29",
+  "deviations": [],
+  "family": "LFM",
+  "harness": {
+    "commit": null,
+    "name": "https://github.com/allenai/IFBench @ 488918665d53f867fa908a293769ec6e71e74aec (generate_responses.py, run_eval)"
+  },
+  "judge": null,
+  "measured_by": "bench-team",
+  "metric": "prompt_level_strict_acc",
+  "model": "lfm3-1.7b",
+  "model_revision": null,
+  "n": 300,
+  "n_empty": null,
+  "n_overflow": null,
+  "null_reason": null,
+  "scale": "percent",
+  "score": 72.33,
+  "settings": {
+    "category": "Instruction following",
+    "codesota_status": "not-implemented",
+    "language": "EN",
+    "protocol": "api-benchmarks",
+    "repo": null,
+    "review_flag": "ok",
+    "review_notes": [],
+    "unit": "percent",
+    "variant": "own vLLM, card settings"
+  },
+  "source": {
+    "commit": "3e27f7a089c3738dbaca8ead7bc234436f6c861b",
+    "path": "research/benchmarks/ifbench/results/lfm3-1.7b.json",
+    "pr_status": "merged (main)",
+    "repo": "slayerlabs/benchmarks-fabryka-ai",
+    "sha256": "858ba65944a01b74525e53466480b3c520b338de86bab955188d7fec2d63c57d",
+    "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/ifbench/results/lfm3-1.7b.json"
+  },
+  "status": "measured",
+  "stderr": 2.58,
+  "subset": null
+}

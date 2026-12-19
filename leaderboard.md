@@ -3,8 +3,8 @@
 > **PL:** Publiczny, generowany leaderboard wyników benchmarków modeli.  
 > **EN:** Public, generated leaderboard of model benchmark results.
 
-Modele: **56** · Benchmarki: **45** · Rekordy: **393** (measured: 382, null: 11) · Wyniki liczbowe: **382**  
-Najnowszy rekord: **2026-11-29** · Dane SHA-256: `320b5c50f4c6b393d6b29da1f5181c26f13badc04e5c0850ee3a1bb0c8372434`
+Modele: **57** · Benchmarki: **46** · Rekordy: **401** (measured: 390, null: 11) · Wyniki liczbowe: **390**  
+Najnowszy rekord: **2026-11-29** · Dane SHA-256: `0bfaac34a41a60bb4ba31457dc5a7c1521da5cfeff107a2d8c7a4aa7c2c2e9bf`
 
 Linki: [Hugging Face Space](https://huggingface.co/spaces/SlayerLab/leaderboard-pl) · [Hugging Face Dataset](https://huggingface.co/datasets/adegier/leaderboard-pl-results) · [Metodologia](METODOLOGIA.md) · [Pełne rekordy](docs/wszystkie_rekordy.md)
 
@@ -193,8 +193,12 @@ Język: en · Metryka: `prompt_level_strict_acc` (↑ wyżej lepiej) · n=300
 
 | Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
 |---|---|---|---|---|---|---|---|
+| lfm3-1.7b | prompt_level_strict_acc | 72.3% ± 2.6% | 300 |  | own vLLM, card settings | [lfm3-1.7b.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/ifbench/results/lfm3-1.7b.json) | — |
 | bielik-11b-v3.1-vllm | prompt_level_strict_acc | 18.3% ± 2.2% | 300 | † | — | [bielik-11b-v3.1-vllm.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifbench/results/bielik-11b-v3.1-vllm.json) | see README.md, Deviations |
+| bielik-11b-v3.1-vllm-t0.3 | prompt_level_strict_acc | 18.0% ± 2.2% | 300 |  | own vLLM, chat template, own sampling (temperature 0.3) | [bielik-11b-v3.1-vllm-t0.3.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/ifbench/results/bielik-11b-v3.1-vllm-t0.3.json) | — |
 | slayer1b-60000 | prompt_level_strict_acc | 8.3% ± 1.6% | 300 | † | — | [slayer1b-60000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifbench/results/slayer1b-60000.json) | see README.md, Deviations |
+
+![IFBench prompt_level_strict_acc](docs/wykresy/IFBench__prompt_level_strict_acc.svg)
 
 ### IFBench (Bielik IF-PL, lokalny)
 Lokalny przebieg IFBench w protokole Bielik IF-PL; metryki strict/loose na poziomie promptu i instrukcji. Nieporównywalny z harnessami Bench Team.
@@ -228,6 +232,7 @@ Język: en · Metryka: `prompt_level_strict_acc` (↑ wyżej lepiej) · n=541
 |---|---|---|---|---|---|---|---|
 | lfm3-1.7b | prompt_level_strict_acc | 94.6% ± 1.0% | 541 | † | own vLLM, card settings, reasoning on | [lfm3-1.7b.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/lfm3-1.7b.json) | see README.md, Deviations |
 | bielik-11b-v3.1-vllm | prompt_level_strict_acc | 60.6% ± 2.1% | 541 |  | own vLLM, chat template, sampled | [bielik-11b-v3.1-vllm.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/bielik-11b-v3.1-vllm.json) | — |
+| bielik-11b-v3.1-vllm-t0.3 | prompt_level_strict_acc | 60.3% ± 2.1% | 541 |  | own vLLM, chat template, own sampling (temperature 0.3) | [bielik-11b-v3.1-vllm-t0.3.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/ifeval/results/bielik-11b-v3.1-vllm-t0.3.json) | — |
 | bielik-11b-v3.1-vllm-no-provider | prompt_level_strict_acc | 57.3% ± 2.1% | 541 |  | own vLLM, no provider system prompt | [bielik-11b-v3.1-vllm-no-provider.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/bielik-11b-v3.1-vllm-no-provider.json) | — |
 | bielik-11b-v3.1 | prompt_level_strict_acc | 55.3% ± 2.1% | 541 |  | Fabryka API, chat template, sampled | [bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/bielik-11b-v3.1.json) | — |
 | slayer1b-1.08 | prompt_level_strict_acc | 18.1% ± 1.7% | 541 |  | local GPU, raw prompt, greedy | [slayer1b-1.08.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/slayer1b-1.08.json) | — |
@@ -265,8 +270,12 @@ Język: en · Metryka: `pass_rate` (↑ wyżej lepiej) · n=2000
 
 | Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
 |---|---|---|---|---|---|---|---|
+| lfm3-1.7b | pass_rate | 93.8% ± 0.5% | 2000 |  | own vLLM, card settings | [lfm3-1.7b.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/ifstruct/results/lfm3-1.7b.json) | — |
+| bielik-11b-v3.1-vllm-t0.3 | pass_rate | 32.1% ± 1.0% | 2000 |  | own vLLM, chat template, own sampling (temperature 0.3) | [bielik-11b-v3.1-vllm-t0.3.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/ifstruct/results/bielik-11b-v3.1-vllm-t0.3.json) | — |
 | bielik-11b-v3.1-vllm | pass_rate | 30.9% ± 1.0% | 2000 | † | — | [bielik-11b-v3.1-vllm.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifstruct/results/bielik-11b-v3.1-vllm.json) | see README.md, Deviations |
 | slayer1b-60000 | pass_rate | 0.0% | 2000 | † | — | [slayer1b-60000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifstruct/results/slayer1b-60000.json) | see README.md, Deviations |
+
+![IFStruct pass_rate](docs/wykresy/IFStruct__pass_rate.svg)
 
 ### Multi-IF
 Średnia z 3 tur w Multi-IF (overall, wszystkie języki); mierzy wykonywanie instrukcji w rozmowie wieloturowej.
@@ -276,8 +285,12 @@ Język: multilingual · Metryka: `mean over 3 turns of all-languages overall` (�
 
 | Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
 |---|---|---|---|---|---|---|---|
+| lfm3-1.7b | mean over 3 turns of all-languages overall | 89.1% ± 0.3% | 13447 |  | own vLLM, card settings | [lfm3-1.7b.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/multi-if/results/lfm3-1.7b.json) | — |
 | bielik-11b-v3.1-vllm | mean over 3 turns of all-languages overall | 48.66 ± 0.44 | 13447 | † | — | [bielik-11b-v3.1-vllm.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/multi-if/results/bielik-11b-v3.1-vllm.json) | see README.md, Deviations |
+| bielik-11b-v3.1-vllm-t0.3 | mean over 3 turns of all-languages overall | 48.6% ± 0.4% | 13447 |  | own vLLM, chat template, own sampling (temperature 0.3) | [bielik-11b-v3.1-vllm-t0.3.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/multi-if/results/bielik-11b-v3.1-vllm-t0.3.json) | — |
 | slayer1b-60000 | mean over 3 turns of all-languages overall | null (run stopped after 2 of 3 turns (compute budget); turn 3 ran at about 10 conversations per minute) | 0 | †∅ | — | [slayer1b-60000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/multi-if/results/slayer1b-60000.json) | run stopped after 2 of 3 turns (compute budget); turn 3 ran at about 10 conversations per minute |
+
+![Multi-IF mean over 3 turns of all-languages overall](docs/wykresy/Multi-IF__mean_over_3_turns_of_all-languages_overall.svg)
 
 ### MultiBLiMP PL
 Polski podzbiór MultiBLiMP: minimalne pary sprawdzające zgodność gramatyczną w języku polskim.
@@ -929,6 +942,16 @@ Język: en · Metryka: `pass rate (task tests pass, reward 1), mean over tasks a
 | lfm3-1.7b | pass rate (task tests pass, reward 1), mean over tasks and trials | 10.6% ± 2.7% | 89 | † | — | [lfm3-1.7b.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/terminal-bench-2-1/results/lfm3-1.7b.json) | see README.md, Deviations |
 | slayer1b-1.09-k70000 | pass rate (task tests pass, reward 1), mean over tasks and trials | not run (a base model without a chat template or a tool-call format, so OpenCode cannot drive it (see README)) | 0 | †∅ | — | [slayer1b-1.09-k70000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/terminal-bench-2-1/results/slayer1b-1.09-k70000.json) | not run: a base model without a chat template or a tool-call format, so OpenCode cannot drive it (see README) |
 
+### ToolSandbox
+Wieloetapowe używanie narzędzi w rozmowie z symulowanym użytkownikiem; 808 z 1032 scenariuszy, bez tych, które wymagają płatnego klucza RapidAPI.
+_Stateful multi-step tool use in a dialogue with a simulated user; 808 of 1032 scenarios, excluding those that need a paid RapidAPI key._  
+Język: en · Metryka: `mean similarity x 100, SE clustered by base scenario` (↑ wyżej lepiej) · n=808  
+Źródło: [https://github.com/slayerlabs/benchmarks-fabryka-ai/tree/main/research/benchmarks/toolsandbox](https://github.com/slayerlabs/benchmarks-fabryka-ai/tree/main/research/benchmarks/toolsandbox)
+
+| Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
+|---|---|---|---|---|---|---|---|
+| bielik-11b-v3.1 | mean similarity x 100, SE clustered by base scenario | 45.2% ± 3.7% | 808 |  | Fabryka API, chat template, temperature 0, Claude Haiku 5.5 user simulator | [bielik-11b-v3.1.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/toolsandbox/results/bielik-11b-v3.1.json) | — |
+
 ## Modelowanie języka / Language modeling
 
 Sekcja obejmuje benchmarki z rodziny „Modelowanie języka”. Porównuj tylko w obrębie tego samego benchmarku, metryki i ustawień.
@@ -1391,8 +1414,8 @@ Najprościej: [wypełnij formularz](https://github.com/adgr3/leaderboard-pl/issu
 ## Stopka
 
 - Najnowszy rekord: 2026-11-29
-- SHA-256 danych (`wyniki/*.json`): `320b5c50f4c6b393d6b29da1f5181c26f13badc04e5c0850ee3a1bb0c8372434`
-- Rekordy per measured_by: {'adgr3': 43, 'bench-team': 349, 'model-card': 1} (adgr3: 43)
+- SHA-256 danych (`wyniki/*.json`): `0bfaac34a41a60bb4ba31457dc5a7c1521da5cfeff107a2d8c7a4aa7c2c2e9bf`
+- Rekordy per measured_by: {'adgr3': 43, 'bench-team': 357, 'model-card': 1} (adgr3: 43)
 - Modele w rankingu g??wnym (komplet 15/15): 16 / 19
 - Licencja: kod MIT. Nasze pomiary (`measured_by=adgr3`): CC-BY-4.0. Wyniki zespołu Bench (`measured_by=bench-team`): własność ich autorów w `slayerlabs/benchmarks-fabryka-ai` (repo bez pliku licencji), przytoczone z linkami do źródła; nie są objęte licencją tego zbioru. Wartości z kart modeli: według kart. Wyniki zespołu Bench pochodzą z otwartego repo slayerlabs/benchmarks-fabryka-ai; zachęcamy do zajrzenia do źródeł.
 - Pełna lista: [docs/wszystkie_rekordy.md](docs/wszystkie_rekordy.md)

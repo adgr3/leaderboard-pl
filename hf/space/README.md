@@ -1,12 +1,13 @@
 ---
-title: leaderboard-pl
-emoji: 📊
-colorFrom: blue
-colorTo: green
+title: Polski leaderboard modeli AI
+emoji: 🏆
+colorFrom: indigo
+colorTo: purple
 sdk: static
 pinned: true
 license: mit
 app_file: index.html
+thumbnail: https://huggingface.co/spaces/SlayerLab/leaderboard-pl/resolve/main/okladka.png
 short_description: Polish LLM leaderboard with sources for every score
 datasets:
   - adegier/leaderboard-pl-results
@@ -27,3 +28,5 @@ Benchmark results for Polish and open language models. Every score links to its 
 - Część wyników pochodzi od Bench Team: [slayerlabs/benchmarks-fabryka-ai](https://github.com/slayerlabs/benchmarks-fabryka-ai)
 
 Porównuj tylko wyniki tego samego testu, z tą samą miarą i zgodnymi ustawieniami.
+
+Autor projektu / author: [adgr3](https://github.com/adgr3), Hugging Face: [adegier](https://huggingface.co/adegier).

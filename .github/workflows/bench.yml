@@ -1,0 +1,65 @@
+name: Wyniki zespolu Bench
+
+# Codziennie porownuje plik zbiorczy slayerlabs/benchmarks-fabryka-ai z wyniki/*.json.
+# Zmiany trafiaja na galaz auto/bench i do zgloszenia. Do main nic nie wchodzi bez czlowieka.
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: bench
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TYTUL: Nowe wyniki zespołu Bench do zatwierdzenia
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install pytest jsonschema pyarrow pyyaml
+      - name: Compare
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/synchronizuj_bench.py --raport "$RUNNER_TEMP/raport.md"
+      - name: Rebuild and test
+        run: |
+          python scripts/buduj.py
+          python scripts/eksport_hf.py
+          python -m pytest -q
+      - name: Propose the change
+        run: |
+          git add -A
+          if git diff --cached --quiet && [ ! -s "$RUNNER_TEMP/raport.md" ]; then echo "Bez zmian."; exit 0; fi
+          {
+            echo "Automat porównał wyniki zespołu Bench z tym repozytorium."
+            echo
+            cat "$RUNNER_TEMP/raport.md"
+            echo
+          } > "$RUNNER_TEMP/tresc.md"
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -qm "Wyniki zespolu Bench"
+            git push -q --force origin HEAD:refs/heads/auto/bench
+            echo "Testy przeszły. Żeby przyjąć zmianę: [utwórz z niej PR](https://github.com/$GITHUB_REPOSITORY/compare/main...auto/bench?expand=1) i scal go." >> "$RUNNER_TEMP/tresc.md"
+          fi
+          NR=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --author "app/github-actions" --json number,title -q "[.[]|select(.title==\"$TYTUL\")][0].number // empty")
+          if [ -n "$NR" ]; then
+            gh issue edit "$NR" -R "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/tresc.md"
+          else
+            gh issue create -R "$GITHUB_REPOSITORY" --title "$TYTUL" --body-file "$RUNNER_TEMP/tresc.md"
+          fi

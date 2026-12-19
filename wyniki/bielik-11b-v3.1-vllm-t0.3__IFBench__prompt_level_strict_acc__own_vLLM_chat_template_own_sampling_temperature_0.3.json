@@ -1,0 +1,50 @@
+{
+  "benchmark": "IFBench",
+  "benchmark_version": null,
+  "ci95": null,
+  "comparable_to_reference": {
+    "comparable": true,
+    "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
+  },
+  "data_revision": "api-benchmarks",
+  "date": "2026-11-29",
+  "deviations": [],
+  "family": "Bielik",
+  "harness": {
+    "commit": null,
+    "name": "https://github.com/allenai/IFBench @ 488918665d53f867fa908a293769ec6e71e74aec (generate_responses.py, run_eval)"
+  },
+  "judge": null,
+  "measured_by": "bench-team",
+  "metric": "prompt_level_strict_acc",
+  "model": "bielik-11b-v3.1-vllm-t0.3",
+  "model_revision": null,
+  "n": 300,
+  "n_empty": null,
+  "n_overflow": null,
+  "null_reason": null,
+  "scale": "percent",
+  "score": 18.0,
+  "settings": {
+    "category": "Instruction following",
+    "codesota_status": "not-implemented",
+    "language": "EN",
+    "protocol": "api-benchmarks",
+    "repo": null,
+    "review_flag": "ok",
+    "review_notes": [],
+    "unit": "percent",
+    "variant": "own vLLM, chat template, own sampling (temperature 0.3)"
+  },
+  "source": {
+    "commit": "3e27f7a089c3738dbaca8ead7bc234436f6c861b",
+    "path": "research/benchmarks/ifbench/results/bielik-11b-v3.1-vllm-t0.3.json",
+    "pr_status": "merged (main)",
+    "repo": "slayerlabs/benchmarks-fabryka-ai",
+    "sha256": "2d19c883cc26a4728b89a043c9c49506b458cbe8dffb3dbe0d266deddb72a5d0",
+    "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/ifbench/results/bielik-11b-v3.1-vllm-t0.3.json"
+  },
+  "status": "measured",
+  "stderr": 2.22,
+  "subset": null
+}

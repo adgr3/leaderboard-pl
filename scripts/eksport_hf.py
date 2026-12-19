@@ -3,6 +3,7 @@ import csv
 import json
 from pathlib import Path
 
+from buduj import is_percent
 ROOT = Path(__file__).resolve().parents[1]
 WYNIKI = ROOT / "wyniki"
 OPISY = ROOT / "opisy" / "benchmarki.yaml"
@@ -28,27 +29,6 @@ def load_records():
 
 
 SCALE_VALUES = {"fraction", "percent", "raw"}
-
-def is_percent(r):
-    scale = r.get("scale")
-    if scale in SCALE_VALUES:
-        return scale in ("fraction", "percent")
-    m = (r.get("metric") or "").lower()
-    b = (r.get("benchmark") or "").lower()
-    if "byte_perplexity" in m or "perplexity" in m or "bytes per token" in m or "fertility" in m:
-        return False
-    if any(x in m for x in ("acc", "pass", "accuracy")) or m in {
-        "prompt_level_strict_acc","overall_acc","exact_match (flexible-extract)","ewok","omniscience_index"
-    }:
-        s = r.get("score")
-        if s is None:
-            return any(h in b for h in ("ifeval","ifbench","ruler","hle","aa-lcr","automationbench","bfcl"))
-        if 0 <= s <= 1.5:
-            return True
-        if 0 <= s <= 100 and any(h in b for h in ("ifeval","ifbench","ifstruct","multi-if","bfcl","automationbench","aa-omniscience","aa-lcr","ruler","hle","terminal-bench","humanity")):
-            return True
-    return False
-
 
 def score_display(r):
     s = r.get("score")
@@ -225,6 +205,10 @@ English summary: benchmark results for Polish and open language models. Every ro
 - Model-card values: as stated on model cards.
 
 Bench team results come from the open slayerlabs/benchmarks-fabryka-ai repository; please refer to the sources.
+
+## Author
+
+Autor projektu / project author: [adgr3](https://github.com/adgr3), Hugging Face: [adegier](https://huggingface.co/adegier).
 """
 
 
