@@ -63,7 +63,7 @@ English summary: benchmark results for Polish and open language models. Every ro
 ## Schema (results)
 
 - `model`, `family`, `benchmark`, `benchmark_display_pl`, `benchmark_family`
-- `metric`, `direction`, `score`, `score_display`, `stderr`, `n`
+- `metric`, `direction`, `score`, `score_display`, `stderr`, `n`, `max_gen_toks`, `rerun_subset`
 - `status`, `null_reason`, `measured_by`, `date`
 - `submitted_by`, `verification`, `relation_to_model` — only for community submissions (`unverified` or `reproduced`)
 - `deviations`, `comparable`, `comparable_reason`

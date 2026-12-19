@@ -1,5 +1,6 @@
 /* Zakładka „Modele instruct”: jeden wiersz na model, kolumny = testy po treningu.
    Wyniki zespołu Bench mają pierwszeństwo przed areną autora Wróbla.
+   Główna liczba komórki z wieloma wynikami: reguła w docs/GLOWNA_LICZBA.md (porownajRekordy).
    Ten sam plik działa w przeglądarce (window.INSTR) i w testach Node (module.exports). */
 const ARENA_URL='https://huggingface.co/spaces/SlayerLab/post-training-arena';
 
@@ -35,7 +36,16 @@ const ARENA_DO_NAS={
   'ref-qwen35-0.8b':'qwen3.5-0.8b-base',
 };
 
-const WARIANTY=['-nothink','-cardsampling'];
+/* warianty serwowania/ustawień tego samego modelu: jeden wiersz, resztę schowaj w „inne ustawienia”.
+   p = kolejność głównej liczby, gdy są tylko warianty (mniejsze = bliżej ustawień domyślnych) */
+const WARIANTY=[
+  {n:'vllm-no-provider',p:5},
+  {n:'vllm-t0.3',p:6},
+  {n:'cardsampling',p:4},
+  {n:'nothink',p:3},
+  {n:'modal',p:2},
+  {n:'vllm',p:1},
+];
 
 function escI(s){ return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 
@@ -45,8 +55,9 @@ function bezAkcentow(s){
 
 function rozlozModel(id){
   const low=String(id??'').toLowerCase();
-  for(const suf of WARIANTY){
-    if(low.endsWith(suf)) return {base:low.slice(0,-suf.length), wariant:suf.slice(1)};
+  for(const w of WARIANTY){
+    const suf='-'+w.n;
+    if(low.endsWith(suf)) return {base:low.slice(0,-suf.length), wariant:w.n};
   }
   return {base:low, wariant:null};
 }
@@ -63,11 +74,35 @@ function oczekujeNaPrScalenie(r){
   return !!s && !s.startsWith('merged');
 }
 
+function priorytetWariantu(w){
+  if(!w) return 0;
+  const x=WARIANTY.find(v=>v.n===w);
+  return x?x.p:9;
+}
+
+/* Wynik złożony z kilku przebiegów (np. kompozycja 32k GPQA) nie jest jedną liczbą nagłówkową. */
+function czyZlozony(r){
+  return !!(r.rerun_subset || (r.settings||{}).rerun_subset);
+}
+
+function budzetTokenow(r){
+  const v=r.max_gen_toks!=null?r.max_gen_toks:(r.settings||{}).max_gen_toks;
+  return typeof v==='number'?v:-1;
+}
+
+/* Reguła głównej liczby (docs/GLOWNA_LICZBA.md): najpierw oficjalny wiersz README testu,
+   potem ustawienia zalecone przez autora modelu, potem czysty przebieg z największym budżetem. */
 function porownajRekordy(a,b){
-  const aw=a._wariant?1:0, bw=b._wariant?1:0;
-  if(aw!==bw) return aw-bw;
+  const pw=priorytetWariantu(a._wariant)-priorytetWariantu(b._wariant);
+  if(pw) return pw;
+  const pz=(czyZlozony(a)?1:0)-(czyZlozony(b)?1:0);
+  if(pz) return pz;
   const at=a.measured_by==='bench-team'?1:0, bt=b.measured_by==='bench-team'?1:0;
   if(at!==bt) return bt-at;
+  const ak=/card_settings/.test(a.source_path||'')?1:0, bk=/card_settings/.test(b.source_path||'')?1:0;
+  if(ak!==bk) return bk-ak;
+  const ab=budzetTokenow(a), bb=budzetTokenow(b);
+  if(ab!==bb) return bb-ab;
   const an=a.n||0, bn=b.n||0;
   if(an!==bn) return bn-an;
   return String(b.date||'').localeCompare(String(a.date||'')) || String(a.file||'').localeCompare(String(b.file||''));
@@ -187,14 +222,14 @@ function renderKomorke(cell){
     tipy.push(`<div class="muted">Arena autora Wróbla (bez pierwszeństwa, bo Bench ma pomiar): ${escI(fmtWartosc(cell.arena.value))}</div>`);
     tipy.push(tipAreny(cell.arena.model));
   }
-  const warianty=(cell.warianty||[]).map(r=>`<span class="war">${escI(r._wariant)}: ${escI(fmtWartosc(r.score_display??r.score))}</span>`).join(' ');
-  if(warianty) wart+=` ${warianty}`;
+  const warianty=cell.warianty||[];
+  const detW=warianty.length?`<details class="more warianty"><summary>inne ustawienia</summary><ul>${warianty.map(r=>`<li>${escI(r._wariant)}: ${escI(fmtWartosc(r.score_display??r.score))} · n ${escI(r.n??'?')} · ${escI(r.date||'brak daty')}</li>`).join('')}</ul></details>`:'';
   const extra=cell.others||[];
   let det='';
   if(extra.length){
     det=`<details class="more"><summary>+${extra.length}</summary><ul>${extra.map(r=>`<li>${escI(fmtWartosc(r.score_display??r.score))}${r._wariant?` (${escI(r._wariant)})`:''} · n ${escI(r.n??'?')} · ${escI(r.date||'brak daty')} · ${escI(r.measured_by||'')}${r.source_url?` · <a href="${escI(r.source_url)}" target="_blank" rel="noopener">link</a>`:''}</li>`).join('')}</ul></details>`;
   }
-  return `<td class="ic"><span class="val" tabindex="0">${wart}</span> ${flagi}${det}<div class="tip-src">${tipy.join('')}</div></td>`;
+  return `<td class="ic"><span class="val" tabindex="0">${wart}</span> ${flagi}${detW}${det}<div class="tip-src">${tipy.join('')}</div></td>`;
 }
 
 function renderWiersz(m){
@@ -239,6 +274,6 @@ function renderInstruct(models, opts){
   return {head, body, count:lista.length};
 }
 
-const INSTR={INSTRUCT_COLUMNS,MODEL_NAZWY,ARENA_DO_NAS,ARENA_URL,bezAkcentow,rozlozModel,nazwaModelu,fmtWartosc,oczekujeNaPrScalenie,buildInstruct,renderInstruct};
+const INSTR={INSTRUCT_COLUMNS,MODEL_NAZWY,ARENA_DO_NAS,ARENA_URL,WARIANTY,bezAkcentow,rozlozModel,nazwaModelu,fmtWartosc,oczekujeNaPrScalenie,czyZlozony,porownajRekordy,buildInstruct,renderInstruct};
 if(typeof window!=='undefined') window.INSTR=INSTR;
 if(typeof module!=='undefined' && module.exports) module.exports=INSTR;

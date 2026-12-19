@@ -54,10 +54,20 @@ const lfm=modele.find(m=>m.id==='lfm3-1.7b');
 assert.equal(lfm.cells.ifeval.primary.measured_by,'bench-team');
 assert.ok(lfm.cells.gpqa.primary && lfm.cells.gpqa.arena);
 
-// 5a. Warianty (-nothink, -cardsampling) to dopisek przy modelu, nie osobny wiersz.
+// 5a. Warianty (-nothink, -cardsampling, -vllm, -modal) to „inne ustawienia” przy modelu, nie osobny wiersz.
 assert.ok(lfm.cells.lcb_v6.warianty.some(r=>r._wariant==='cardsampling'));
 assert.ok(lfm.cells.scicode.warianty.some(r=>r._wariant==='nothink'));
-assert.ok(!modele.some(m=>/-(nothink|cardsampling)$/.test(m.id)));
+assert.ok(!modele.some(m=>/-(nothink|cardsampling|vllm|vllm-no-provider|vllm-t0.3|modal)$/.test(m.id)));
+assert.ok(html.body.includes('inne ustawienia'),'brak rozwijanych „innych ustawień”');
+// 5c. Główna liczba przy wielu wynikach: reguła docs/GLOWNA_LICZBA.md, nigdy „najwyższa”.
+assert.equal(lfm.cells.gpqa.primary.score,58.59,'GPQA LFM3: główna liczba to czysty przebieg 16384, nie kompozycja 64.65');
+assert.ok(lfm.cells.gpqa.wyniki.some(r=>r.score===64.65&&instr.czyZlozony(r)),'kompozycja 32k nie jest oznaczona jako złożona');
+const bielik=modele.find(m=>m.id==='bielik-11b-v3.1');
+assert.equal(bielik.cells.ifeval.primary.score,55.27,'IFEval Bielik: wiersz główny z README to API');
+assert.equal(bielik.cells.gpqa.primary.score,37.88,'GPQA Bielik: większy budżet tokenów');
+assert.equal(bielik.cells.ifbench.primary._wariant,'vllm','IFBench Bielik: domyślne ustawienia vllm przed t0.3');
+assert.equal(modele.find(m=>m.id==='slayer1b-1.08').cells.ifeval.primary.score,18.11,'IFEval Slayer: lokalny wiersz przed Modal');
+
 // 5b. Wszystkie kolumny zadania są w nagłówku.
 for(const col of instr.INSTRUCT_COLUMNS) assert.ok(html.head.includes(col.label),'brak kolumny '+col.label);
 

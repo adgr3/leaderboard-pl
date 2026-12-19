@@ -53,6 +53,8 @@ def flatten(records, opisy):
         o = opisy.get(b, {})
         src = r.get("source") or {}
         comp = r.get("comparable_to_reference") or {}
+        st = r.get("settings") or {}
+        mgt = st.get("max_gen_toks")
         rows.append({
             "model": r.get("model"),
             "family": r.get("family"),
@@ -73,6 +75,8 @@ def flatten(records, opisy):
             "verification": (r.get("submission") or {}).get("verification", ""),
             "relation_to_model": (r.get("submission") or {}).get("relation_to_model", ""),
             "date": r.get("date"),
+            "max_gen_toks": mgt if isinstance(mgt, int) else None,
+            "rerun_subset": bool(st.get("rerun_subset")),
             "deviations": "; ".join(r.get("deviations", [])) if r.get("deviations") else "",
             "comparable": bool(comp.get("comparable")) if isinstance(comp, dict) else None,
             "comparable_reason": comp.get("reason") if isinstance(comp, dict) else None,
@@ -185,7 +189,7 @@ English summary: benchmark results for Polish and open language models. Every ro
 ## Schema (results)
 
 - `model`, `family`, `benchmark`, `benchmark_display_pl`, `benchmark_family`
-- `metric`, `direction`, `score`, `score_display`, `stderr`, `n`
+- `metric`, `direction`, `score`, `score_display`, `stderr`, `n`, `max_gen_toks`, `rerun_subset`
 - `status`, `null_reason`, `measured_by`, `date`
 - `submitted_by`, `verification`, `relation_to_model` — only for community submissions (`unverified` or `reproduced`)
 - `deviations`, `comparable`, `comparable_reason`
