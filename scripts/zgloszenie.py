@@ -151,6 +151,8 @@ def zbuduj(body, login, numer, dzis=None, pobierz=pobierz):
     wez("Link do modelu", lambda t: warunek(re.fullmatch(r"https://[^\s<>\"'|]{4,300}", t),
         "Link do modelu musi zaczynać się od https://.", t))
     wez("Benchmark", lambda t: warunek(t in znane, "Wybierz benchmark z listy w formularzu.", t))
+    wez("Metryka", lambda t: warunek(re.fullmatch(r"[\w][\w .%()/+-]{0,119}", t),
+        "Metryka może mieć do 120 znaków: litery, cyfry, spacje oraz . + - _ / ( ) %.", t), False)
     wez("Wynik", lambda t: liczba(t, "Wynik"))
     wez("Skala wyniku", lambda t: warunek(t in SKALE, "Wybierz skalę wyniku z listy.", SKALE.get(t)))
     wez("Liczba pytań", lambda t: int(warunek(re.fullmatch(r"[1-9]\d{0,9}", t.replace(" ", "")),
@@ -189,7 +191,7 @@ def zbuduj(body, login, numer, dzis=None, pobierz=pobierz):
     return {
         "model": model, "model_revision": None, "family": rodzina,
         "benchmark": w["Benchmark"], "benchmark_version": None, "data_revision": None, "subset": None,
-        "metric": znane[w["Benchmark"]], "scale": w["Skala wyniku"], "score": w["Wynik"],
+        "metric": w.get("Metryka") or znane[w["Benchmark"]], "scale": w["Skala wyniku"], "score": w["Wynik"],
         "stderr": w.get("Błąd standardowy"), "ci95": None, "n": w["Liczba pytań"],
         "n_empty": None, "n_overflow": None,
         "settings": {"model_url": w["Link do modelu"], "opis": w["Ustawienia"]},

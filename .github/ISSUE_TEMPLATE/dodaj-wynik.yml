@@ -82,6 +82,14 @@ body:
   validations:
     required: true
 - type: input
+  id: metric
+  attributes:
+    label: Metryka
+    description: Puste = metryka kanoniczna testu. Wpisz własną, jeśli mierzyłeś inaczej (np. acc zamiast acc_norm). / Leave empty for the benchmark's canonical metric; enter yours if different.
+    placeholder: np. acc_norm
+  validations:
+    required: false
+- type: input
   id: score
   attributes:
     label: Wynik

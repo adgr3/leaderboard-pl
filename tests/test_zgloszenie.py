@@ -17,7 +17,7 @@ FORM = yaml.safe_load((ROOT / ".github/ISSUE_TEMPLATE/dodaj-wynik.yml").read_tex
 SHA = "a" * 40
 DOBRE = {
     "Nazwa modelu": "Test-1B", "Link do modelu": "https://huggingface.co/x/y", "Benchmark": "piqa",
-    "Wynik": "71,4", "Skala wyniku": "procent (0-100)", "Liczba pytań": "1838", "Błąd standardowy": "_No response_",
+    "Metryka": "_No response_", "Wynik": "71,4", "Skala wyniku": "procent (0-100)", "Liczba pytań": "1838", "Błąd standardowy": "_No response_",
     "Program pomiarowy": "lm-eval 0.4.9", "Ustawienia": "0-shot\nfloat32",
     "Link do pełnych wyników": "https://github.com/x/y/blob/main/out/wynik.json", "Data pomiaru": "2026-12-01",
     "Odstępstwa od standardowego pomiaru": "_No response_", "Związek z modelem": "Nie mam związku z modelem / none",
@@ -78,6 +78,19 @@ def test_zle_zgloszenia(pole, wartosc):
 ])
 def test_liczby_poza_sensownym_zakresem(zmiany):
     r, bledy = zbuduj(**zmiany)
+    assert r is None and len(bledy) == 1
+
+
+def test_metryka_z_zgloszenia():
+    r, bledy = zbuduj(Metryka="acc")
+    assert not bledy and r["metric"] == "acc"
+    r, bledy = zbuduj()
+    assert not bledy and r["metric"] == "acc_norm"
+
+
+@pytest.mark.parametrize("metryka", ["x" * 121, "<script>"])
+def test_zla_metryka(metryka):
+    r, bledy = zbuduj(Metryka=metryka)
     assert r is None and len(bledy) == 1
 
 
