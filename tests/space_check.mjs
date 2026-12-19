@@ -70,8 +70,14 @@ assert.equal(bielik.cells.gpqa.primary.score,37.88,'GPQA Bielik: większy budże
 assert.equal(bielik.cells.ifbench.primary._wariant,'vllm','IFBench Bielik: domyślne ustawienia vllm przed t0.3');
 assert.equal(modele.find(m=>m.id==='slayer1b-1.08').cells.ifeval.primary.score,18.11,'IFEval Slayer: lokalny wiersz przed Modal');
 
-// 5b. Wszystkie kolumny zadania są w nagłówku.
+// 5b. Wszystkie kolumny zadania są w nagłówku (poza usuniętą pustą Claw-Eval PL).
+assert.ok(!instr.INSTRUCT_COLUMNS.some(c=>c.label==='Claw-Eval PL'),'pusta kolumna Claw-Eval PL nie została usunięta');
 for(const col of instr.INSTRUCT_COLUMNS) assert.ok(html.head.includes(col.label),'brak kolumny '+col.label);
+// 5d. Modele bazowe bez wyników: jedno zdanie pod tabelą z linkiem do Rankingu, nie wiersze tabeli.
+assert.ok(!html.body.includes('LFM3-1.7B Base'),'LFM3-1.7B Base nie powinien być wierszem tabeli');
+assert.ok(html.bez.includes('LFM3-1.7B Base')&&html.bez.includes('Wrobel-1.7B-Preview (CPT)'),'brak modeli bazowych w zdaniu pod tabelą: '+html.bez.join(', '));
+const strona=czytaj('index.html');
+assert.ok(/id="instr-bez"[^>]*>[\s\S]*?data-tab="ranking"/.test(strona),'zdanie pod tabelą bez linku do zakładki Ranking');
 
 // 6. Modele z areny, których u nas brak, są z etykietą; arena nie udaje Bench.
 const zAreny=modele.filter(m=>m.spoza);

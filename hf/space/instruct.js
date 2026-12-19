@@ -15,7 +15,6 @@ const INSTRUCT_COLUMNS=[
   {key:'ruler', label:'RULER', benches:['RULER'], arena:['ruler_128k','ruler']},
   {key:'bfcl', label:'BFCL V4', benches:['BFCL V4'], arena:['bfcl_v4']},
   {key:'terminal', label:'Terminal-Bench 2.1', benches:['Terminal-Bench 2.1'], arena:['terminal_bench_2_1']},
-  {key:'claw_pl', label:'Claw-Eval PL', benches:['Claw-Eval General (PL)'], arena:[]},
   {key:'claw_en', label:'Claw-Eval EN', benches:['Claw-Eval General (EN)'], arena:[]},
 ];
 
@@ -266,16 +265,14 @@ function renderInstruct(models, opts){
   const head='<th data-k="model">Model'+(sort.k==='model'?(sort.dir>0?' ▲':' ▼'):'')+'</th>'+
     INSTRUCT_COLUMNS.map(c=>`<th data-k="${c.key}">${escI(c.label)}${sort.k===c.key?(sort.dir>0?' ▲':' ▼'):''}</th>`).join('');
   let body;
-  if(!lista.length){
-    body=`<tr><td colspan="${1+INSTRUCT_COLUMNS.length}" class="muted">Brak modeli dla „${escI(o.search||'')}”.</td></tr>`;
+  const bezPomiarow=lista.filter(m=>m.liczba===0).map(m=>m.name);
+  const zPomiarami=lista.filter(m=>m.liczba>0);
+  if(!zPomiarami.length){
+    body=`<tr><td colspan="${1+INSTRUCT_COLUMNS.length}" class="muted">Brak modeli z pomiarami dla „${escI(o.search||'')}”.</td></tr>`;
   } else {
-    const bezPomiarow=lista.filter(m=>m.liczba===0);
-    body=lista.filter(m=>m.liczba>0).map(renderWiersz).join('');
-    if(bezPomiarow.length){
-      body+=`<tr><td colspan="${1+INSTRUCT_COLUMNS.length}" class="muted" style="padding:10px 6px;border-top:2px solid var(--border)">Bez pomiarów w testach instruktowych</td></tr>`+bezPomiarow.map(renderWiersz).join('');
-    }
+    body=zPomiarami.map(renderWiersz).join('');
   }
-  return {head, body, count:lista.length};
+  return {head, body, count:zPomiarami.length, bez:bezPomiarow};
 }
 
 const INSTR={INSTRUCT_COLUMNS,MODEL_NAZWY,ARENA_DO_NAS,ARENA_URL,WARIANTY,bezAkcentow,rozlozModel,nazwaModelu,fmtWartosc,oczekujeNaPrScalenie,czyZlozony,porownajRekordy,buildInstruct,renderInstruct};
