@@ -1,0 +1,241 @@
+/* Zakładka „Modele instruct”: jeden wiersz na model, kolumny = testy po treningu.
+   Wyniki zespołu Bench mają pierwszeństwo przed areną autora Wróbla.
+   Ten sam plik działa w przeglądarce (window.INSTR) i w testach Node (module.exports). */
+const ARENA_URL='https://huggingface.co/spaces/SlayerLab/post-training-arena';
+
+const INSTRUCT_COLUMNS=[
+  {key:'ifeval', label:'IFEval', benches:['IFEval'], arena:['ifeval']},
+  {key:'ifbench', label:'IFBench', benches:['IFBench'], arena:['ifbench']},
+  {key:'ifstruct', label:'IFStruct', benches:['IFStruct'], arena:['ifstruct']},
+  {key:'multi_if', label:'Multi-IF', benches:['Multi-IF'], arena:['multi_if']},
+  {key:'gpqa', label:'GPQA Diamond', benches:['GPQA Diamond (exploratory, CoT zero-shot)'], arena:['gpqa_diamond']},
+  {key:'lcb_v6', label:'LiveCodeBench v6', benches:['LiveCodeBench v6 (code generation, release_v6)'], arena:['livecodebench_v6']},
+  {key:'scicode', label:'SciCode', benches:['SciCode'], arena:['scicode']},
+  {key:'ruler', label:'RULER', benches:['RULER'], arena:['ruler_128k','ruler']},
+  {key:'bfcl', label:'BFCL V4', benches:['BFCL V4'], arena:['bfcl_v4']},
+  {key:'terminal', label:'Terminal-Bench 2.1', benches:['Terminal-Bench 2.1'], arena:['terminal_bench_2_1']},
+  {key:'claw_pl', label:'Claw-Eval PL', benches:['Claw-Eval General (PL)'], arena:[]},
+  {key:'claw_en', label:'Claw-Eval EN', benches:['Claw-Eval General (EN)'], arena:[]},
+];
+
+const MODEL_NAZWY={
+  'lfm3-1.7b':{name:'LFM3-1.7B Instruct', alias:['instruct']},
+  'lfm3-1.7b-base':{name:'LFM3-1.7B Base', alias:['base']},
+  'wrobel-1.7b-sft':{name:'Wróbel 1.7B SFT', alias:['wrobel','slayer']},
+  'bielik-11b-v3.1':{name:'Bielik 11B v3.1 Instruct'},
+};
+
+/* modele z areny, które już mamy w leaderboardzie (dopasowanie po ręcznej liście) */
+const ARENA_DO_NAS={
+  'wrobel-sft':'wrobel-1.7b-sft',
+  'wrobel-base':'lfm3-1.7b-base',
+  'ref-lfm3-instruct':'lfm3-1.7b',
+  'ref-bielik-11b':'bielik-11b-v3.1',
+  'ref-bielik-1.5b':'bielik-1.5b-v3',
+  'ref-qwen35-0.8b':'qwen3.5-0.8b-base',
+};
+
+const WARIANTY=['-nothink','-cardsampling'];
+
+function escI(s){ return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+function bezAkcentow(s){
+  return String(s??'').toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+}
+
+function rozlozModel(id){
+  const low=String(id??'').toLowerCase();
+  for(const suf of WARIANTY){
+    if(low.endsWith(suf)) return {base:low.slice(0,-suf.length), wariant:suf.slice(1)};
+  }
+  return {base:low, wariant:null};
+}
+
+function nazwaModelu(id){ return (MODEL_NAZWY[id]||{}).name||id; }
+
+function fmtWartosc(v){
+  if(v==null||Number.isNaN(Number(v))) return '—';
+  return Number(v).toFixed(1)+'%';
+}
+
+function oczekujeNaPrScalenie(r){
+  const s=r.source_pr_status||(r.source||{}).pr_status||'';
+  return !!s && !s.startsWith('merged');
+}
+
+function porownajRekordy(a,b){
+  const aw=a._wariant?1:0, bw=b._wariant?1:0;
+  if(aw!==bw) return aw-bw;
+  const at=a.measured_by==='bench-team'?1:0, bt=b.measured_by==='bench-team'?1:0;
+  if(at!==bt) return bt-at;
+  const an=a.n||0, bn=b.n||0;
+  if(an!==bn) return bn-an;
+  return String(b.date||'').localeCompare(String(a.date||'')) || String(a.file||'').localeCompare(String(b.file||''));
+}
+
+function opisUstawien(settings){
+  if(!settings||typeof settings!=='object') return 'brak';
+  const czesci=Object.entries(settings).filter(([,v])=>v!=null&&v!=='').map(([k,v])=>`${k}: ${typeof v==='object'?JSON.stringify(v):v}`);
+  return czesci.length?czesci.join(', '):'brak';
+}
+
+function flagiRekordu(r){
+  const out=[];
+  if(r.measured_by==='adgr3') out.push('<span class="pill">★</span>');
+  if(r.measured_by==='model-card') out.push('<span class="pill">ⓡ</span>');
+  if(r.verification==='unverified') out.push('<span class="pill">◇</span>');
+  if(r.deviations) out.push('<span class="pill">†</span>');
+  if(oczekujeNaPrScalenie(r)) out.push('<span class="pill oczek">czeka na zatwierdzenie w zespole Bench</span>');
+  return out.join(' ');
+}
+
+function tipRekordu(r){
+  const d=[];
+  d.push(`<div><b>Wynik:</b> ${escI(fmtWartosc(r.score_display??r.score))}${r._wariant?` <span class="war">(wariant: ${escI(r._wariant)})</span>`:''}${r.n!=null?` · n: ${escI(r.n)}`:''}${r.stderr!=null?` · ± ${escI(r.stderr)}`:''}</div>`);
+  d.push(`<div><b>Test:</b> ${escI(r.benchmark)} · <b>Metryka:</b> ${escI(r.metric)}</div>`);
+  d.push(`<div><b>Ustawienia:</b> ${escI(opisUstawien(r.settings))}</div>`);
+  d.push(`<div><b>Data:</b> ${escI(r.date||'brak')} · <b>Mierzył:</b> ${escI(r.measured_by||'brak')}</div>`);
+  const pr=r.source_pr||(r.source||{}).pr;
+  if(oczekujeNaPrScalenie(r)) d.push(`<div><b>Status:</b> czeka na zatwierdzenie w zespole Bench${pr?` (PR #${escI(pr.number)})`:''}</div>`);
+  if(r.deviations) d.push(`<div><b>Odstępstwa:</b> ${escI(r.deviations)}</div>`);
+  if(r.source_url) d.push(`<div><a href="${escI(r.source_url)}" target="_blank" rel="noopener">źródło: ${escI(String(r.source_path||'link').split('/').pop())}</a></div>`);
+  return d.join('');
+}
+
+function tipAreny(a){
+  const d=[`<div><b>Arena autora Wróbla:</b> ${escI(a.name||'')}${a.stage?` · etap ${escI(a.stage)}`:''}${a.params_b?` · ${escI(a.params_b)}B`:''}</div>`];
+  if(a.hf_repo) d.push(`<div><b>Model:</b> ${escI(a.hf_repo)}</div>`);
+  if(a.author) d.push(`<div><b>Zgłosił:</b> ${escI(a.author)}</div>`);
+  d.push(`<div><a href="${escI(ARENA_URL)}" target="_blank" rel="noopener">post-training-arena</a></div>`);
+  return d.join('');
+}
+
+function metaAreny(a){
+  return {url:ARENA_URL, id:a.id, name:a.name, hf_repo:a.hf_repo, stage:a.stage, params_b:a.params_b, author:a.author, is_base_only:a.is_base_only};
+}
+
+function wierszModelu(modele, id, name, alias){
+  if(!modele[id]) modele[id]={id, name:name||nazwaModelu(id), alias:alias||((MODEL_NAZWY[id]||{}).alias||[]), arena:null, cells:{}, spoza:false};
+  return modele[id];
+}
+
+function buildInstruct(rows, arena){
+  const modele={};
+  const kolumnaDla=b=>INSTRUCT_COLUMNS.find(c=>c.benches.includes(b))||null;
+  for(const r of rows){
+    const kol=kolumnaDla(r.benchmark);
+    if(!kol) continue;
+    if(r.status!=='measured'||(r.score_display??r.score)==null) continue;
+    const {base,wariant}=rozlozModel(r.model);
+    const m=wierszModelu(modele, base);
+    const cell=m.cells[kol.key]||(m.cells[kol.key]={wyniki:[]});
+    cell.wyniki.push(Object.assign({}, r, {_wariant:wariant}));
+  }
+  const areny=(arena&&arena.models)||[];
+  for(const a of areny){
+    const nas=ARENA_DO_NAS[a.id];
+    let m=null;
+    if(nas){
+      m=modele[nas]||null;
+      if(!m) continue; // model jest u nas, ale nie w tej zakładce
+      if(!m.arena) m.arena=metaAreny(a);
+    } else {
+      m=modele['arena:'+a.id]={id:'arena:'+a.id, name:a.name||a.id, alias:['arena'], arena:metaAreny(a), cells:{}, spoza:true};
+    }
+    for(const kol of INSTRUCT_COLUMNS){
+      for(const k of kol.arena){
+        if(a.metrics && a.metrics[k]!=null){
+          const cell=m.cells[kol.key]||(m.cells[kol.key]={wyniki:[]});
+          if(cell.arena==null) cell.arena={value:a.metrics[k], model:a, kolumna:kol.label};
+        }
+      }
+    }
+  }
+  // nazwy wymagane przez zadanie zawsze mają wiersz (nawet gdy brak pomiaru)
+  wierszModelu(modele,'lfm3-1.7b');
+  wierszModelu(modele,'lfm3-1.7b-base');
+  wierszModelu(modele,'wrobel-1.7b-sft');
+  for(const m of Object.values(modele)){
+    for(const kol of INSTRUCT_COLUMNS){
+      const cell=m.cells[kol.key];
+      if(!cell) continue;
+      const posortowane=cell.wyniki.slice().sort(porownajRekordy);
+      cell.primary=posortowane[0]||null;
+      cell.others=posortowane.slice(1);
+    }
+    m.liczba=INSTRUCT_COLUMNS.filter(k=>{const c=m.cells[k.key]; return c&&(c.primary||c.arena);}).length;
+  }
+  return Object.values(modele).sort((a,b)=>a.name.localeCompare(b.name,'pl'));
+}
+
+function renderKomorke(cell){
+  if(!cell || (!cell.primary && !cell.arena && !cell.others.length)) return '<td class="ic">—</td>';
+  let wart='', flagi='';
+  const tipy=[];
+  if(cell.primary){
+    const r=cell.primary;
+    wart=fmtWartosc(r.score_display??r.score)+(r._wariant?` <span class="war">(${escI(r._wariant)})</span>`:'');
+    flagi=flagiRekordu(r);
+    tipy.push(tipRekordu(r));
+  } else if(cell.arena){
+    wart=fmtWartosc(cell.arena.value);
+    flagi='<span class="pill arena">zgłoszone przez autora</span>';
+    tipy.push(tipAreny(cell.arena.model));
+  }
+  if(cell.arena && cell.primary){
+    tipy.push(`<div class="muted">Arena autora Wróbla (bez pierwszeństwa, bo Bench ma pomiar): ${escI(fmtWartosc(cell.arena.value))}</div>`);
+    tipy.push(tipAreny(cell.arena.model));
+  }
+  const extra=cell.others||[];
+  let det='';
+  if(extra.length){
+    det=`<details class="more"><summary>+${extra.length}</summary><ul>${extra.map(r=>`<li>${escI(fmtWartosc(r.score_display??r.score))}${r._wariant?` (${escI(r._wariant)})`:''} · n ${escI(r.n??'?')} · ${escI(r.date||'brak daty')} · ${escI(r.measured_by||'')}${r.source_url?` · <a href="${escI(r.source_url)}" target="_blank" rel="noopener">link</a>`:''}</li>`).join('')}</ul></details>`;
+  }
+  return `<td class="ic"><span class="val" tabindex="0">${wart}</span> ${flagi}${det}<div class="tip-src">${tipy.join('')}</div></td>`;
+}
+
+function renderWiersz(m){
+  const cells=INSTRUCT_COLUMNS.map(k=>renderKomorke(m.cells[k.key])).join('');
+  const znacznik=m.spoza?' <span class="pill arena">zgłoszone przez autora</span>':(m.arena?' <a class="arena-link" href="'+escI(ARENA_URL)+'" target="_blank" rel="noopener">arena</a>':'');
+  return `<tr><td class="model"><div class="nm">${escI(m.name)}${znacznik}</div><div class="mid muted">${escI(m.id)}</div></td>${cells}</tr>`;
+}
+
+function renderInstruct(models, opts){
+  const o=opts||{};
+  const sort=o.sort||{k:'model',dir:1};
+  const fraza=bezAkcentow(o.search||'');
+  const widoczne=models.filter(m=>!fraza||bezAkcentow([m.name,m.id,(m.alias||[]).join(' ')].join(' ')).includes(fraza));
+  const wartosc=(m,k)=>{
+    if(k==='model') return m.name;
+    const c=m.cells[k];
+    if(!c) return null;
+    if(c.primary) return c.primary.score_display??c.primary.score;
+    if(c.arena) return c.arena.value;
+    return null;
+  };
+  const lista=widoczne.slice().sort((a,b)=>{
+    const va=wartosc(a,sort.k), vb=wartosc(b,sort.k);
+    if(va==null&&vb==null) return a.name.localeCompare(b.name,'pl');
+    if(va==null) return 1;
+    if(vb==null) return -1;
+    if(typeof va==='string') return va.localeCompare(vb,'pl')*sort.dir;
+    return (va<vb?-1:va>vb?1:0)*sort.dir;
+  });
+  const head='<th data-k="model">Model'+(sort.k==='model'?(sort.dir>0?' ▲':' ▼'):'')+'</th>'+
+    INSTRUCT_COLUMNS.map(c=>`<th data-k="${c.key}">${escI(c.label)}${sort.k===c.key?(sort.dir>0?' ▲':' ▼'):''}</th>`).join('');
+  let body;
+  if(!lista.length){
+    body=`<tr><td colspan="${1+INSTRUCT_COLUMNS.length}" class="muted">Brak modeli dla „${escI(o.search||'')}”.</td></tr>`;
+  } else {
+    const bezPomiarow=lista.filter(m=>m.liczba===0);
+    body=lista.filter(m=>m.liczba>0).map(renderWiersz).join('');
+    if(bezPomiarow.length){
+      body+=`<tr><td colspan="${1+INSTRUCT_COLUMNS.length}" class="muted" style="padding:10px 6px;border-top:2px solid var(--border)">Bez pomiarów w testach instruktowych</td></tr>`+bezPomiarow.map(renderWiersz).join('');
+    }
+  }
+  return {head, body, count:lista.length};
+}
+
+const INSTR={INSTRUCT_COLUMNS,MODEL_NAZWY,ARENA_DO_NAS,ARENA_URL,bezAkcentow,rozlozModel,nazwaModelu,fmtWartosc,oczekujeNaPrScalenie,buildInstruct,renderInstruct};
+if(typeof window!=='undefined') window.INSTR=INSTR;
+if(typeof module!=='undefined' && module.exports) module.exports=INSTR;

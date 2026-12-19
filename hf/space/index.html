@@ -37,6 +37,20 @@
     details{border:1px solid var(--border);border-radius:8px;padding:8px 10px;background:var(--card);margin:8px 0}
     summary{cursor:pointer;font-weight:600}
     .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}
+    .tab-link{border:none;background:none;color:var(--accent);cursor:pointer;padding:0;font:inherit;text-decoration:underline}
+    .pill.arena{background:#fde68a;color:#78350f}
+    [data-theme="dark"] .pill.arena{background:#78350f;color:#fde68a}
+    .pill.oczek{background:#fecaca;color:#7f1d1d}
+    [data-theme="dark"] .pill.oczek{background:#7f1d1d;color:#fecaca}
+    .mid{font-size:.75rem}.war{font-size:.75rem;color:var(--muted)}
+    td.ic{white-space:nowrap}.val{cursor:help;border-bottom:1px dotted var(--muted)}
+    details.more{display:inline-block;margin-left:4px;font-size:.75rem;color:var(--muted)}
+    details.more ul{margin:4px 0;padding-left:16px}
+    .tip-src{display:none}
+    #tip{position:fixed;z-index:60;max-width:440px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:10px;font-size:.82rem;box-shadow:0 8px 24px rgba(0,0,0,.18);line-height:1.35}
+    #tip a{color:var(--accent)}
+    .instr-search{max-width:320px;margin:8px 0}
+    table.instr td.model{min-width:160px}
     @media (max-width:700px){main{padding:14px} header{padding:0 14px 12px;position:static} .baner{padding:20px 14px} .baner h1{font-size:1.5rem} th,td{font-size:.8rem;padding:6px 4px}}
   </style>
 </head>
@@ -45,6 +59,7 @@
 <header>
   <div class="row" id="tabs">
     <button class="tab active" data-tab="ranking">Ranking</button>
+    <button class="tab" data-tab="instruct">Modele instruct</button>
     <button class="tab" data-tab="all">Wszystkie wyniki</button>
     <button class="tab" data-tab="families">Rodziny</button>
     <button class="tab" data-tab="polish">Polszczyzna</button>
@@ -60,9 +75,17 @@
   <div class="cards" id="cards"></div>
 
   <section class="panel active" id="panel-ranking">
+    <div class="muted" style="margin-bottom:6px">Tu są testy modeli bazowych. LFM3-1.7B Instruct, Wróbel i inne modele po treningu: <button class="tab-link" data-tab="instruct">zakładka Modele instruct</button></div>
     <div class="muted">Ranking główny: 15 benchmarków lm-eval, porównywalne ustawienia. Średnia znormalizowana (0–100) tylko przy komplecie 15/15. ★ = nasz pomiar. Przy kilku wynikach tego samego testu liczy się ten z większą liczbą pytań, a potem nowszy. Kliknij nagłówek kolumny, żeby sortować.</div>
     <div class="chart-box" id="avgChartBox" style="height:320px"><canvas id="avgChart"></canvas></div>
     <div class="table-wrap"><table><thead><tr id="rank-head"></tr></thead><tbody id="rank-body"></tbody></table></div>
+  </section>
+
+  <section class="panel" id="panel-instruct">
+    <div class="muted">Modele po treningu (instruct, SFT, RL). Wartości od zespołu Bench i z areny autora Wróbla; przy tym samym teście pierwszeństwo ma Bench. Najedź na wynik albo go dotknij, żeby zobaczyć ustawienia, datę, kto mierzył i link. Brak pomiaru: „—”. Sortowanie: kliknij nagłówek kolumny.</div>
+    <label class="instr-search">Szukaj modelu<input id="instr-search" placeholder="np. lfm, instruct, wrobel"></label>
+    <div class="muted" id="instr-count"></div>
+    <div class="table-wrap"><table class="instr"><thead><tr id="instr-head"></tr></thead><tbody id="instr-body"></tbody></table></div>
   </section>
 
   <section class="panel" id="panel-all">
@@ -112,23 +135,24 @@
     <div id="bench-list"></div>
   </section>
 </main>
+<div id="tip" hidden></div>
 <footer>Autor projektu: <a href="https://github.com/adgr3" target="_blank" rel="noopener">adgr3</a> (na Hugging Face <a href="https://huggingface.co/adegier" target="_blank" rel="noopener">adegier</a>). Część wyników pochodzi od zespołu Bench ze <a href="https://github.com/slayerlabs/benchmarks-fabryka-ai" target="_blank" rel="noopener">SlayerLabs</a>. <a href="https://github.com/adgr3/leaderboard-pl" target="_blank" rel="noopener">Kod i dane</a>.</footer>
+<script src="logic.js"></script>
+<script src="instruct.js"></script>
 <script>
 if (window.ChartDataLabels) Chart.register(window.ChartDataLabels);
-const LM15=["arc-challenge","arc-easy","blimp","ewok","hellaswag","lambada","mathqa","medmcqa","multiblimp-pl","piqa","pubmedqa","social-iqa","wikitext-2","winogrande","wsc273"];
-const state={rows:[],bench:{},charts:{},sort:{k:'model',dir:1},rankSort:{k:'avg',dir:-1},rankData:{models:[],chosen:{},avg:{},star:{}}};
+const state={rows:[],bench:{},charts:{},sort:{k:'model',dir:1},rankSort:{k:'avg',dir:-1},rankData:{models:[],chosen:{},avg:{},star:{}},arena:null,instrModele:[],instrSort:{k:'model',dir:1}};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function fmt(r){ if(r.status!=='measured'||r.score==null){ const reason=r.null_reason||'brak powodu'; return r.status==='null'?`null (${esc(reason)})`:esc(reason);} const v=r.score_display??r.score; const pct = r.scale ? (r.scale==='fraction'||r.scale==='percent') : (Math.abs(v)<=1000 && String(r.metric||'').match(/acc|pass|accuracy|rate|omniscience|exact_match|ewok/i) && (r.score<=1.5 || String(r.benchmark||'').match(/ifeval|ifbench|ruler|hle|lcr|automation|bfcl|humanity|terminal/i))); if(String(r.metric).match(/bytes per token|fertility|perplexity/i) || r.scale==='raw') return Number(v).toFixed(4).replace(/0+$/,'').replace(/\.$/,''); const base = pct?`${Number(v).toFixed(1)}%`:Number(v).toFixed(4).replace(/0+$/,'').replace(/\.$/,''); const se=r.stderr; if(se!=null && se!==0){ let seV=se; if(r.scale==='fraction') seV=se*100; else if(r.scale==='percent'||r.scale==='raw') seV=se; else seV=(pct && r.score<=1.5)? se*100:se; const seS = pct?`${Number(seV).toFixed(1)}%`:Number(seV).toFixed(4).replace(/0+$/,'').replace(/\.$/,''); return `${base} ± ${seS}`; } return base; }
 function flags(r){ let f=''; if(r.measured_by==='adgr3') f+='★'; if((r.deviations||'')!=='') f+='†'; if(r.status==='null') f+='∅'; if(r.measured_by==='model-card') f+='ⓡ'; if(r.verification==='unverified') f+='◇'; return f; }
 const chartName=r=>r.model+(r.verification==='unverified'?' ◇':'');
-function isComparable(r){ return r.status==='measured' && !(r.deviations||'') && r.verification!=='unverified' && r.comparable!==false; }
 function srcCell(r){ const u=r.source_url, p=r.source_path||'źródło'; const label=p.split('/').pop(); return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(label)}</a>`:esc(label); }
 function setCards(){ const models=new Set(state.rows.map(r=>r.model)); const benches=new Set(state.rows.map(r=>r.benchmark)); const measured=state.rows.filter(r=>r.status==='measured').length; $('cards').innerHTML=[
   ['Modele',models.size],['Benchmarki',benches.size],['Rekordy',state.rows.length],['Measured',measured]
  ].map(([l,v])=>`<div class="card"><div class="v">${v}</div><div class="l">${l}</div></div>`).join(''); }
 function fillSel(id, vals){ const s=$(id); vals.forEach(v=>{const o=document.createElement('option'); o.value=v; o.textContent=v; s.appendChild(o);}); }
-function filtered(){ const m=$('f-model').value.toLowerCase(); const b=$('f-bench').value; const fam=$('f-family').value; const a=$('f-author').value; const c=$('f-comp').value; const st=$('f-status').value; return state.rows.filter(r=> (!m||String(r.model).toLowerCase().includes(m)) && (!b||r.benchmark===b) && (!fam||r.benchmark_family===fam) && (!a||r.measured_by===a) && (!c||isComparable(r)) && (!st||r.status===st)); }
+function filtered(){ const m=$('f-model').value.toLowerCase(); const b=$('f-bench').value; const fam=$('f-family').value; const a=$('f-author').value; const c=$('f-comp').value; const st=$('f-status').value; return state.rows.filter(r=> (!m||String(r.model).toLowerCase().includes(m)) && (!b||r.benchmark===b) && (!fam||r.benchmark_family===fam) && (!a||r.measured_by===a) && (!c||LB.isComparable(r)) && (!st||r.status===st)); }
 function renderTable(){ const rows=filtered().slice(); const k=state.sort.k, dir=state.sort.dir; rows.sort((a,b)=>{ let va=a[k], vb=b[k]; if(k==='score'){ va=a.score_display??-1e18; vb=b.score_display??-1e18; } va=va??''; vb=vb??''; if(va<vb) return -1*dir; if(va>vb) return 1*dir; return 0; });
   $('count').textContent=`Widoczne rekordy: ${rows.length} / ${state.rows.length}`;
   const cols=[['model','Model'],['benchmark','Benchmark'],['metric','Metryka'],['score','Wynik'],['n','n'],['measured_by','Autor'],['submitted_by','Zgłaszający'],['status','Status'],['source','Źródło']];
@@ -138,82 +162,8 @@ function renderTable(){ const rows=filtered().slice(); const k=state.sort.k, dir
 }
 function chart(id,type,data,opts){ if(state.charts[id]) state.charts[id].destroy(); const base={responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:getComputedStyle(document.body).color}},datalabels:{display:false}},scales:{x:{ticks:{color:getComputedStyle(document.body).color}},y:{ticks:{color:getComputedStyle(document.body).color}}}}; const o=opts||{}; const merged=Object.assign({},base,o); merged.plugins=Object.assign({},base.plugins,o.plugins||{}); merged.scales=Object.assign({},base.scales,o.scales||{}); state.charts[id]=new Chart($(id),{type,data,options:merged}); }
 
-function computeRanking(){
-  const byMB={};
-  for(const r of state.rows){
-    if(!LM15.includes(r.benchmark)) continue;
-    if(!isComparable(r)) continue;
-    const key=r.model+'||'+r.benchmark;
-    const cur=byMB[key];
-    if(!cur){ byMB[key]=r; }
-    else { // whoever measured it: more items first, then the newer one, then file name
-      const a=[r.n||0,r.date||''], c=[cur.n||0,cur.date||''];
-      const i=a.findIndex((v,j)=>v!==c[j]);
-      if(i<0 ? (r.file||'')<(cur.file||'') : a[i]>c[i]) byMB[key]=r;
-    }
-  }
-  const chosen={};
-  for(const key in byMB){
-    const [m,b]=key.split('||');
-    (chosen[m]=chosen[m]||{})[b]=byMB[key];
-  }
-  const benchStats={};
-  for(const b of LM15){
-    const vals=Object.values(chosen).map(m=>m[b]).filter(Boolean).map(r=>r.score_display??r.score).filter(v=>v!=null);
-    if(vals.length) benchStats[b]={min:Math.min(...vals),max:Math.max(...vals)};
-  }
-  const avg={};
-  for(const m in chosen){
-    const recs=chosen[m];
-    let complete=true; const norms=[];
-    for(const b of LM15){
-      const r=recs[b];
-      if(!r || (r.score_display??r.score)==null){ complete=false; break; }
-      const st=benchStats[b]; const v=r.score_display??r.score;
-      let nv=(v-st.min)/((st.max-st.min)||1);
-      const d=(state.bench[b]||{}).direction;
-      if(d==='lower') nv=1-nv;
-      norms.push(nv);
-    }
-    if(complete && norms.length===LM15.length) avg[m]=100*norms.reduce((a,b)=>a+b,0)/norms.length;
-  }
-  const star={};
-  for(const m in chosen) star[m]=Object.values(chosen[m]).some(r=>r.measured_by==='adgr3');
-  state.rankData={models:Object.keys(chosen),chosen,avg,star};
-  state.rankData.models.sort((a,b)=>{
-    const aHas=avg[a]!=null, bHas=avg[b]!=null;
-    if(aHas!==bHas) return aHas?-1:1;
-    if(aHas) return (avg[b]-avg[a]) || a.localeCompare(b);
-    return a.localeCompare(b);
-  });
-}
-function bestPerColumn(){
-  const best={avg:null};
-  for(const b of LM15) best[b]=null;
-  for(const b of LM15){
-    let bestVal=null,bestModel=null;
-    const dir=(state.bench[b]||{}).direction||'higher';
-    for(const m of state.rankData.models){
-      const r=(state.rankData.chosen[m]||{})[b];
-      if(!r) continue;
-      const v=r.score_display??r.score;
-      if(v==null) continue;
-      if(bestVal===null){bestVal=v;bestModel=m;}
-      else if(dir==='lower'){ if(v<bestVal){bestVal=v;bestModel=m;} }
-      else { if(v>bestVal){bestVal=v;bestModel=m;} }
-    }
-    best[b]=bestModel;
-  }
-  let ba=null,bm=null;
-  for(const m of state.rankData.models){
-    if(state.rankData.avg[m]==null) continue;
-    if(ba===null||state.rankData.avg[m]>ba){ba=state.rankData.avg[m];bm=m;}
-  }
-  best.avg=bm;
-  return best;
-}
 function renderRankingTable(){
-  const best=bestPerColumn();
+  const best=LB.bestPerColumn(state.rankData, state.bench);
   const models=[...state.rankData.models];
   const k=state.rankSort.k, dir=state.rankSort.dir;
   const getVal=(m,col)=>{
@@ -231,7 +181,7 @@ function renderRankingTable(){
     return (va<vb?-1:va>vb?1:0)*dir;
   });
   const shortBench=(b)=>(state.bench[b]||{}).display_pl||b;
-  const cols=[{k:'model',l:'Model'},{k:'avg',l:'Średnia'}].concat(LM15.map(b=>({k:b,l:shortBench(b)})));
+  const cols=[{k:'model',l:'Model'},{k:'avg',l:'Średnia'}].concat(LB.LM15.map(b=>({k:b,l:shortBench(b)})));
   $('rank-head').innerHTML=cols.map(c=>`<th data-k="${c.k}">${esc(c.l)}${state.rankSort.k===c.k?(state.rankSort.dir>0?' ▲':' ▼'):''}</th>`).join('');
   $('rank-head').querySelectorAll('th').forEach(th=>th.onclick=()=>{const kk=th.dataset.k; if(state.rankSort.k===kk) state.rankSort.dir*=-1; else {state.rankSort.k=kk; state.rankSort.dir=(kk==='model'?1:-1);} renderRankingTable();});
   const complete=models.filter(m=>state.rankData.avg[m]!=null);
@@ -242,7 +192,7 @@ function renderRankingTable(){
     const avgStr=avg==null?'—':avg.toFixed(1);
     const avgClass=best.avg===m?'best':'';
     let cells=`<td>${esc(m)}${star}</td><td class="${avgClass}">${avgStr}</td>`;
-    for(const b of LM15){
+    for(const b of LB.LM15){
       const r=(state.rankData.chosen[m]||{})[b];
       const v=r?(r.score_display??r.score):null;
       const txt=v==null?'—':fmt(r);
@@ -253,7 +203,7 @@ function renderRankingTable(){
     return `<tr>${cells}</tr>`;
   };
   let html=complete.map(renderRow).join('');
-  if(incomplete.length){ html+=`<tr><td colspan="${2+LM15.length}" class="muted" style="padding:10px 6px;border-top:2px solid var(--border)">Poza średnią (brak kompletnego, porównywalnego zestawu 15/15)</td></tr>`; html+=incomplete.map(renderRow).join(''); }
+  if(incomplete.length){ html+=`<tr><td colspan="${2+LB.LM15.length}" class="muted" style="padding:10px 6px;border-top:2px solid var(--border)">Poza średnią (brak kompletnego, porównywalnego zestawu 15/15)</td></tr>`; html+=incomplete.map(renderRow).join(''); }
   $('rank-body').innerHTML=html;
 }
 function buildMainChart(){
@@ -287,10 +237,22 @@ function renderTok(){ const rows=state.rows.filter(r=>r.benchmark_family==='toke
   chart('tokChart','bar',{labels:br.map(chartName),datasets:[{label:'Fertility (↓ lepiej)',data:br.map(r=>r.score_display??r.score),backgroundColor:'#8c564b',datalabels:{anchor:'end',align:'end',formatter:v=>Number(v).toFixed(3),display:true}}]},{indexAxis:'y',plugins:{datalabels:{anchor:'end',align:'end',formatter:v=>Number(v).toFixed(3),display:true}},scales:{y:{ticks:{color:getComputedStyle(document.body).color,autoSkip:false}}}});
 }
 function renderAbout(){ $('bench-list').innerHTML=Object.values(state.bench).sort((a,b)=>(a.display_pl||'').localeCompare(b.display_pl||'')).map(d=>`<details><summary>${esc(d.display_pl||d.benchmark)} <span class="muted">(${esc(d.family)})</span></summary><div><b>PL:</b> ${esc(d.measures_pl||'')}</div><div><b>EN:</b> ${esc(d.measures_en||'')}</div><div class="muted">Język: ${esc(d.language||'')} · Metryka: <code>${esc(d.metric||'')}</code> · Kierunek: ${esc(d.direction||'')} · n=${esc(d.n_items||'')}</div><div class="src">Źródło: ${d.source_url?`<a href="${esc(d.source_url)}" target="_blank" rel="noopener">${esc(d.source_url)}</a>`:''}</div></details>`).join(''); }
-function wire(){ document.querySelectorAll('.tab').forEach(btn=>btn.onclick=()=>{document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));btn.classList.add('active');document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));$('panel-'+btn.dataset.tab).classList.add('active'); setTimeout(onResize,50); setTimeout(onResize,250);}); ['f-model','f-bench','f-family','f-author','f-comp','f-status'].forEach(id=>$(id).addEventListener('input',renderTable)); $('themeBtn').onclick=()=>{const html=document.documentElement; const dark=html.getAttribute('data-theme')==='dark'; html.setAttribute('data-theme', dark?'light':'dark'); $('themeBtn').textContent='Motyw: '+(dark?'jasny':'ciemny'); renderRanking(); drawFamily(); renderPolish(); renderSlayer(); renderTok(); setTimeout(onResize,50);}; }
-function renderRanking(){ computeRanking(); renderRankingTable(); buildMainChart(); }
+function pokazZakladke(tab){ document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab)); document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active')); const p=$('panel-'+tab); if(p) p.classList.add('active'); setTimeout(onResize,50); setTimeout(onResize,250); }
+function wire(){ document.querySelectorAll('.tab').forEach(btn=>btn.onclick=()=>pokazZakladke(btn.dataset.tab)); document.querySelectorAll('.tab-link').forEach(btn=>btn.onclick=()=>pokazZakladke(btn.dataset.tab)); ['f-model','f-bench','f-family','f-author','f-comp','f-status'].forEach(id=>$(id).addEventListener('input',renderTable)); $('instr-search').addEventListener('input',renderInstruct); $('themeBtn').onclick=()=>{const html=document.documentElement; const dark=html.getAttribute('data-theme')==='dark'; html.setAttribute('data-theme', dark?'light':'dark'); $('themeBtn').textContent='Motyw: '+(dark?'jasny':'ciemny'); renderRanking(); drawFamily(); renderPolish(); renderSlayer(); renderTok(); setTimeout(onResize,50);}; wireTips(); }
+function renderRanking(){ state.rankData=LB.computeRanking(state.rows, state.bench); renderRankingTable(); buildMainChart(); }
+function renderInstruct(){ if(!window.INSTR) return; const r=INSTR.renderInstruct(state.instrModele,{sort:state.instrSort,search:$('instr-search').value}); $('instr-head').innerHTML=r.head; $('instr-head').querySelectorAll('th').forEach(th=>th.onclick=()=>{ const k=th.dataset.k; if(state.instrSort.k===k) state.instrSort.dir*=-1; else { state.instrSort.k=k; state.instrSort.dir=(k==='model'?1:-1); } renderInstruct(); }); $('instr-body').innerHTML=r.body; $('instr-count').textContent=`Modeli: ${r.count}`; }
+function wireTips(){
+  const tip=$('tip'); let pinned=null;
+  const pokaz=(el)=>{ const src=el.parentElement.querySelector('.tip-src'); if(!src) return; tip.innerHTML=src.innerHTML; tip.hidden=false; const r=el.getBoundingClientRect(); const w=tip.offsetWidth, h=tip.offsetHeight; let left=Math.min(window.innerWidth-w-10, Math.max(8,r.left)); let top=r.bottom+6; if(top+h>window.innerHeight-8) top=Math.max(8,r.top-h-6); tip.style.left=left+'px'; tip.style.top=top+'px'; };
+  const ukryj=()=>{ if(!pinned) tip.hidden=true; };
+  document.addEventListener('mouseover',e=>{ const el=e.target.closest('.val'); if(el) pokaz(el); });
+  document.addEventListener('mouseout',e=>{ const el=e.target.closest('.val'); if(el) ukryj(); });
+  document.addEventListener('focusin',e=>{ const el=e.target.closest('.val'); if(el) pokaz(el); });
+  document.addEventListener('focusout',()=>ukryj());
+  document.addEventListener('click',e=>{ const el=e.target.closest('.val'); if(!el){ pinned=null; tip.hidden=true; return; } if(pinned===el){ pinned=null; tip.hidden=true; } else { pinned=el; pokaz(el); } });
+}
 function onResize(){ Object.values(state.charts).forEach(c=>{try{c.resize();}catch(e){}}); }
-async function main(){ const [r1,r2]=await Promise.all([fetch('results.json'),fetch('benchmarks.json')]); state.rows=await r1.json(); const bl=await r2.json(); bl.forEach(b=>state.bench[b.benchmark]=b); setCards(); fillSel('f-bench',[...new Set(state.rows.map(r=>r.benchmark))].sort()); fillSel('f-family',[...new Set(state.rows.map(r=>r.benchmark_family).filter(Boolean))].sort()); wire(); window.addEventListener('resize', onResize); if(window.ResizeObserver){ const ro=new ResizeObserver(()=>onResize()); ['avgChartBox','famChartBox','plChartBox','slChartBox','tokChartBox'].forEach(id=>{const el=$(id); if(el) ro.observe(el);}); } renderTable(); renderRanking(); renderFamilies(); renderPolish(); renderSlayer(); renderTok(); renderAbout(); }
+async function main(){ const [r1,r2]=await Promise.all([fetch('results.json'),fetch('benchmarks.json')]); state.rows=await r1.json(); const bl=await r2.json(); bl.forEach(b=>state.bench[b.benchmark]=b); try{ state.arena=await (await fetch('arena.json')).json(); }catch(e){ state.arena=null; } setCards(); fillSel('f-bench',[...new Set(state.rows.map(r=>r.benchmark))].sort()); fillSel('f-family',[...new Set(state.rows.map(r=>r.benchmark_family).filter(Boolean))].sort()); wire(); window.addEventListener('resize', onResize); if(window.ResizeObserver){ const ro=new ResizeObserver(()=>onResize()); ['avgChartBox','famChartBox','plChartBox','slChartBox','tokChartBox'].forEach(id=>{const el=$(id); if(el) ro.observe(el);}); } renderTable(); renderRanking(); renderFamilies(); renderPolish(); renderSlayer(); renderTok(); renderAbout(); state.instrModele=window.INSTR?INSTR.buildInstruct(state.rows,state.arena):[]; renderInstruct(); }
 main().catch(e=>{ $('count').textContent='Błąd ładowania danych: '+e; console.error(e); });
 </script>
 </body>

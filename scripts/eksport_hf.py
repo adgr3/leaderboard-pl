@@ -82,6 +82,7 @@ def flatten(records, opisy):
             "source_sha256": src.get("sha256"),
             "source_url": src.get("url"),
             "source_pr": src.get("pr"),
+            "source_pr_status": src.get("pr_status"),
             "file": r.get("_file"),
         })
     return rows
@@ -188,7 +189,7 @@ English summary: benchmark results for Polish and open language models. Every ro
 - `status`, `null_reason`, `measured_by`, `date`
 - `submitted_by`, `verification`, `relation_to_model` — only for community submissions (`unverified` or `reproduced`)
 - `deviations`, `comparable`, `comparable_reason`
-- `source_repo`, `source_path`, `source_commit`, `source_sha256`, `source_url`, `file`
+- `source_repo`, `source_path`, `source_commit`, `source_sha256`, `source_url`, `source_pr`, `source_pr_status`, `file`
 
 ## Sources
 

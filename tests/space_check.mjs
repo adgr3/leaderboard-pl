@@ -1,0 +1,75 @@
+// Kontrola strony hf/space w Node: ranking bazowy bez zmian i zakładka „Modele instruct”.
+// Uruchamiane przez tests/test_space.py (pytest pomija, gdy brak Node).
+import {readFileSync} from 'node:fs';
+import {createRequire} from 'node:module';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+
+const require=createRequire(import.meta.url);
+const SP=new URL('../hf/space/', import.meta.url);
+const czytaj=nazwa=>readFileSync(new URL(nazwa,SP),'utf8');
+const logic=require('../hf/space/logic.js');
+const instr=require('../hf/space/instruct.js');
+const rows=JSON.parse(czytaj('results.json'));
+const benchRows=JSON.parse(czytaj('benchmarks.json'));
+const bench=Object.fromEntries(benchRows.map(b=>[b.benchmark,b]));
+const arena=JSON.parse(czytaj('arena.json'));
+const baseline=JSON.parse(readFileSync(new URL('./data/ranking_baseline.json',import.meta.url),'utf8'));
+
+// 1. Ranking bazowy: te same 16 średnich co przed zmianą.
+const rank=logic.computeRanking(rows,bench);
+assert.deepEqual(Object.keys(rank.avg).sort(),Object.keys(baseline).sort());
+for(const m of Object.keys(baseline)) assert.ok(Math.abs(rank.avg[m]-baseline[m])<1e-9, 'średnia się zmieniła: '+m);
+
+// 2. Zakładka „Modele instruct” zawiera oba modele.
+const modele=instr.buildInstruct(rows,arena);
+const html=instr.renderInstruct(modele,{sort:{k:'model',dir:1},search:''});
+assert.ok(html.body.includes('LFM3-1.7B Instruct'),'brak LFM3-1.7B Instruct');
+assert.ok(html.body.includes('Wróbel 1.7B SFT'),'brak Wróbla');
+
+// 3. Szukanie działa na lfm, instruct, wrobel i wróbel.
+for(const q of ['lfm','instruct','wrobel','wróbel']){
+  const r=instr.renderInstruct(modele,{sort:{k:'model',dir:1},search:q});
+  assert.ok(r.count>0,'szukanie nie znajduje: '+q);
+}
+
+// 4. Wróbel: liczby z PR #390 zespołu Bench i etykieta oczekiwania.
+const wrobel=modele.find(m=>m.id==='wrobel-1.7b-sft');
+assert.equal(wrobel.cells.ifeval.primary.score,66.54);
+assert.equal(wrobel.cells.ifbench.primary.score,13.67);
+assert.equal(wrobel.cells.ifstruct.primary.score,30.6);
+assert.ok(instr.oczekujeNaPrScalenie(wrobel.cells.ifeval.primary));
+assert.ok(html.body.includes('czeka na zatwierdzenie w zespole Bench'));
+
+// 5. Przy tym samym teście Bench ma pierwszeństwo przed areną.
+const lfm=modele.find(m=>m.id==='lfm3-1.7b');
+assert.equal(lfm.cells.ifeval.primary.measured_by,'bench-team');
+assert.ok(lfm.cells.gpqa.primary && lfm.cells.gpqa.arena);
+
+// 6. Modele z areny, których u nas brak, są z etykietą; arena nie udaje Bench.
+const zAreny=modele.filter(m=>m.spoza);
+assert.ok(zAreny.length>0);
+assert.ok(html.body.includes('zgłoszone przez autora'));
+
+// 7. Cała strona uruchamia się bez błędu w stubie DOM i renderuje zakładkę.
+const els={};
+const el=()=>({innerHTML:'',textContent:'',value:'',style:{},dataset:{},classList:{add(){},remove(){},toggle(){}},appendChild(){},addEventListener(){},querySelectorAll:()=>[],setAttribute(){},getAttribute:()=>'light',getBoundingClientRect:()=>({left:0,top:0,bottom:0,right:0}),offsetWidth:0,offsetHeight:0});
+const document={getElementById:id=>els[id]||(els[id]=el()),querySelectorAll:()=>[],createElement:()=>el(),body:{},documentElement:{getAttribute:()=>'light',setAttribute(){}},addEventListener(){}};
+const dane={'results.json':rows,'benchmarks.json':benchRows,'arena.json':arena};
+const fetch=async p=>({json:async()=>dane[p]});
+const Chart=class{constructor(){}destroy(){}resize(){}};
+const ctx={document,Chart,fetch,console,setTimeout,getComputedStyle:()=>({color:'#000'}),innerWidth:1280,innerHeight:800,addEventListener(){}};
+ctx.window=ctx; ctx.globalThis=ctx;
+vm.createContext(ctx);
+vm.runInContext(czytaj('logic.js'),ctx);
+vm.runInContext(czytaj('instruct.js'),ctx);
+const htmlPage=czytaj('index.html');
+const scripts=[...htmlPage.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m=>m[1]);
+vm.runInContext(scripts[scripts.length-1]+'\n;globalThis.__state=state;',ctx);
+await new Promise(r=>setTimeout(r,200));
+assert.ok(!String(els['count'].textContent).startsWith('Błąd'),els['count'].textContent);
+assert.ok(els['instr-body'].innerHTML.includes('LFM3-1.7B Instruct'));
+assert.ok(els['instr-body'].innerHTML.includes('Wróbel 1.7B SFT'));
+const avgStrony=ctx.__state.rankData.avg;
+assert.deepEqual(Object.keys(avgStrony).sort(),Object.keys(baseline).sort());
+console.log('OK: ranking 16 średnich bez zmian; zakładka instruct ma LFM3-1.7B Instruct i Wróbel 1.7B SFT; modeli',ctx.__state.instrModele.length);
