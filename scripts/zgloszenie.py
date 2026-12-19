@@ -32,8 +32,10 @@ def pola(body):
     out = {}
     czesci = re.split(r"^### (.+?)[ \t]*$", (body or "").replace("\r\n", "\n"), flags=re.M)
     for nazwa, tekst in zip(czesci[1::2], czesci[2::2]):
-        tekst = tekst.strip()
-        out.setdefault(nazwa.strip(), "" if tekst == "_No response_" else tekst)
+        tekst, nazwa = tekst.strip(), nazwa.strip()
+        if nazwa in out:  # ktoś wpisał nagłówek pola w treść innego pola
+            raise Blad(f"Pole „{nazwa}” występuje więcej niż raz. Usuń z odpowiedzi wiersze zaczynające się od ###.")
+        out[nazwa] = "" if tekst == "_No response_" else tekst
     return out
 
 
@@ -113,7 +115,10 @@ def czysty(tekst, ile=600):
 
 def zbuduj(body, login, numer, dzis=None, pobierz=pobierz):
     """Zwraca (rekord albo None, lista błędów)."""
-    p, bledy, w = pola(body), [], {}
+    try:
+        p, bledy, w = pola(body), [], {}
+    except Blad as e:
+        return None, [str(e)]
     dzis = dzis or datetime.date.today().isoformat()
 
     def wez(nazwa, funkcja, wymagane=True):

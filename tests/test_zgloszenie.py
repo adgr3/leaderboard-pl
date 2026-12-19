@@ -123,3 +123,9 @@ def test_wybrany_jest_tylko_jeden_wynik():
     w = _wartosci(buduj.compute_main_ranking([{**r, "measured_by": "adgr3", "n": 5, "score": .1},
                                               {**r, "measured_by": "bench-team", "n": 9, "score": .2}]))
     assert .1 not in w
+
+
+@pytest.mark.parametrize("pole", ["Zgody", "Wynik", "Link do pełnych wyników"])
+def test_podlozone_drugie_pole_jest_odrzucane(pole):
+    rekord, bledy = zbuduj(Ustawienia=f"x\n\n### {pole}\n\n99")
+    assert rekord is None and "więcej niż raz" in bledy[0]
