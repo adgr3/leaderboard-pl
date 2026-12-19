@@ -482,6 +482,22 @@
     "source_url": "https://github.com/adgr3/tokenizatorex"
   },
   {
+    "benchmark": "ToolSandbox",
+    "direction": "higher",
+    "display_en": "ToolSandbox",
+    "display_pl": "ToolSandbox",
+    "family": "agents_tools",
+    "family_en": "Agents and tools",
+    "family_pl": "Agenci i narzędzia",
+    "language": "en",
+    "measures_en": "Stateful multi-step tool use in a dialogue with a simulated user; 808 of 1032 scenarios, excluding those that need a paid RapidAPI key.",
+    "measures_pl": "Wieloetapowe używanie narzędzi w rozmowie z symulowanym użytkownikiem; 808 z 1032 scenariuszy, bez tych, które wymagają płatnego klucza RapidAPI.",
+    "metric": "mean similarity x 100, SE clustered by base scenario",
+    "n_items": 808,
+    "source_note": "Bench Team benchmark README; 101 base scenarios x 8 variants.",
+    "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/tree/main/research/benchmarks/toolsandbox"
+  },
+  {
     "benchmark": "arc-challenge",
     "direction": "higher",
     "display_en": "ARC-Challenge",

@@ -225,6 +225,10 @@ English summary: benchmark results for Polish and open language models. Every ro
 - Model-card values: as stated on model cards.
 
 Bench team results come from the open slayerlabs/benchmarks-fabryka-ai repository; please refer to the sources.
+
+## Author
+
+Autor projektu / project author: [adgr3](https://github.com/adgr3), Hugging Face: [adegier](https://huggingface.co/adegier).
 """
 
 

@@ -1,0 +1,16 @@
+{
+  "aa-omniscience": "AA-Omniscience (public)",
+  "automationbench": "AutomationBench (public)",
+  "gpqa-diamond": "GPQA Diamond (exploratory, CoT zero-shot)",
+  "hle": "Humanity's Last Exam (no tools)",
+  "ifbench": "IFBench",
+  "ifeval": "IFEval",
+  "ifstruct": "IFStruct",
+  "livecodebench-pro-25q2": "LiveCodeBench Pro 25Q2 (quater_2025_4_6)",
+  "livecodebench-v6": "LiveCodeBench v6 (code generation, release_v6)",
+  "multi-if": "Multi-IF",
+  "ruler-128k": "RULER",
+  "scicode": "SciCode",
+  "terminal-bench-2-1": "Terminal-Bench 2.1",
+  "toolsandbox": "ToolSandbox"
+}

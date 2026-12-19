@@ -259,6 +259,20 @@ Terminal-Bench 2.1:
   n_items: 89
   source_url: https://github.com/slayerlabs/benchmarks-fabryka-ai/tree/main/research/api-benchmarks/terminal-bench-2-1
   source_note: Bench Team API benchmark README; n=89 from records.
+ToolSandbox:
+  display_pl: ToolSandbox
+  display_en: ToolSandbox
+  family: agents_tools
+  family_pl: Agenci i narzędzia
+  family_en: Agents and tools
+  measures_pl: Wieloetapowe używanie narzędzi w rozmowie z symulowanym użytkownikiem; 808 z 1032 scenariuszy, bez tych, które wymagają płatnego klucza RapidAPI.
+  measures_en: Stateful multi-step tool use in a dialogue with a simulated user; 808 of 1032 scenarios, excluding those that need a paid RapidAPI key.
+  language: en
+  metric: mean similarity x 100, SE clustered by base scenario
+  direction: higher
+  n_items: 808
+  source_url: https://github.com/slayerlabs/benchmarks-fabryka-ai/tree/main/research/benchmarks/toolsandbox
+  source_note: Bench Team benchmark README; 101 base scenarios x 8 variants.
 Token fertility (tokens per word, 7 Polish domains):
   display_pl: Płodność tokenizera (tokeny/słowo, 7 domen PL)
   display_en: Token fertility (tokens per word, 7 Polish domains)

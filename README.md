@@ -112,3 +112,7 @@ Compare only results with the same benchmark, metric, and compatible settings. D
 - Model-card values: as stated on model cards.
 
 Bench team results come from the open slayerlabs/benchmarks-fabryka-ai repository; please refer to the sources. Check the original source license and terms before reusing data.
+
+## Autor / Author
+
+Autor i opiekun projektu / project author and maintainer: [adgr3](https://github.com/adgr3) (Hugging Face: [adegier](https://huggingface.co/adegier)).
