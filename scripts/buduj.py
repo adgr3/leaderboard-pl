@@ -842,7 +842,7 @@ def build():
     lines.append(f"Modele: **{len(models)}** · Benchmarki: **{len(benchmarks)}** · Rekordy: **{len(records)}** (measured: {by_status.get('measured',0)}, null: {by_status.get('null',0)}) · Wyniki liczbowe: **{n_scores}**  ")
     lines.append(f"Najnowszy rekord: **{now}** · Dane SHA-256: `{sha}`")
     lines.append("")
-    lines.append("Linki: [Hugging Face Space](https://huggingface.co/spaces/adegier/leaderboard-pl) · [Hugging Face Dataset](https://huggingface.co/datasets/adegier/leaderboard-pl-results) · [Metodologia](METODOLOGIA.md) · [Pełne rekordy](docs/wszystkie_rekordy.md)")
+    lines.append("Linki: [Hugging Face Space](https://huggingface.co/spaces/SlayerLab/leaderboard-pl) · [Hugging Face Dataset](https://huggingface.co/datasets/adegier/leaderboard-pl-results) · [Metodologia](METODOLOGIA.md) · [Pełne rekordy](docs/wszystkie_rekordy.md)")
     lines.append("")
     lines.append("## Jak czytać / How to read")
     lines.append("")

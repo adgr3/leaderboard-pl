@@ -43,6 +43,6 @@ jobs:
           import os
           from huggingface_hub import HfApi
           api = HfApi(token=os.environ["HF_TOKEN"])
-          api.upload_folder(folder_path="hf/space", repo_id="adegier/leaderboard-pl", repo_type="space", commit_message="Update space from leaderboard-pl")
+          api.upload_folder(folder_path="hf/space", repo_id="SlayerLab/leaderboard-pl", repo_type="space", commit_message="Update space from leaderboard-pl")
           print("space uploaded")
           PY
