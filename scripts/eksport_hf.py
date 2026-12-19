@@ -71,6 +71,7 @@ def flatten(records, opisy):
             "measured_by": r.get("measured_by"),
             "submitted_by": (r.get("submission") or {}).get("login", ""),
             "verification": (r.get("submission") or {}).get("verification", ""),
+            "relation_to_model": (r.get("submission") or {}).get("relation_to_model", ""),
             "date": r.get("date"),
             "deviations": "; ".join(r.get("deviations", [])) if r.get("deviations") else "",
             "comparable": bool(comp.get("comparable")) if isinstance(comp, dict) else None,
@@ -185,7 +186,7 @@ English summary: benchmark results for Polish and open language models. Every ro
 - `model`, `family`, `benchmark`, `benchmark_display_pl`, `benchmark_family`
 - `metric`, `direction`, `score`, `score_display`, `stderr`, `n`
 - `status`, `null_reason`, `measured_by`, `date`
-- `submitted_by`, `verification` — only for community submissions (`unverified` or `reproduced`)
+- `submitted_by`, `verification`, `relation_to_model` — only for community submissions (`unverified` or `reproduced`)
 - `deviations`, `comparable`, `comparable_reason`
 - `source_repo`, `source_path`, `source_commit`, `source_sha256`, `source_url`, `file`
 

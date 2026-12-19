@@ -36,6 +36,13 @@ def test_stderr_review_cases():
         assert buduj.fmt_score(load_record(name)) == expected, name
 
 
+def test_zwiazek_z_modelem_w_eksporcie():
+    import eksport_hf
+    rec = {"model": "M", "benchmark": "piqa", "metric": "acc", "score": 1, "status": "measured",
+           "submission": {"login": "ktos", "relation_to_model": "Współtworzę ten model", "verification": "unverified"}}
+    assert eksport_hf.flatten([rec], {})[0]["relation_to_model"] == "Współtworzę ten model"
+
+
 def test_aliasy_normalizowane_tak_samo_w_eksporcie(tmp_path, monkeypatch):
     import eksport_hf
     rec = {"model": "M", "benchmark": "ifeval", "metric": "acc", "score": 1, "status": "measured"}
