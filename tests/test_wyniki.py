@@ -32,7 +32,7 @@ def test_all_records_valid():
 
 def test_measured_by_enum_and_source():
     for f, data in load_all():
-        assert data["measured_by"] in {"adgr3", "bench-team", "model-card"}
+        assert data["measured_by"] in {"adgr3", "bench-team", "model-card", "community"}
         url = data.get("source", {}).get("url")
         reason = data.get("source", {}).get("url_missing_reason")
         assert url or reason, f"missing source url/reason: {f.name}"

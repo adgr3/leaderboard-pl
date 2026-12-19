@@ -218,7 +218,8 @@
       "enum": [
         "adgr3",
         "bench-team",
-        "model-card"
+        "model-card",
+        "community"
       ]
     },
     "date": {
@@ -239,6 +240,57 @@
         "string",
         "null"
       ]
+    },
+    "submission": {
+      "type": "object",
+      "required": [
+        "login",
+        "issue_url",
+        "relation_to_model",
+        "verification"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "login": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9-]{1,39}$"
+        },
+        "issue_url": {
+          "type": "string",
+          "pattern": "^https://github\\.com/adgr3/leaderboard-pl/issues/[0-9]+$"
+        },
+        "relation_to_model": {
+          "type": "string"
+        },
+        "verification": {
+          "type": "string",
+          "enum": [
+            "unverified",
+            "reproduced"
+          ]
+        },
+        "reproduced_by": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reproduced_url": {
+          "type": "string",
+          "pattern": "^https://"
+        }
+      },
+      "if": {
+        "properties": {
+          "verification": {
+            "const": "reproduced"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "reproduced_by",
+          "reproduced_url"
+        ]
+      }
     }
   },
   "allOf": [
@@ -274,6 +326,54 @@
         "properties": {
           "score": {
             "type": "number"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "measured_by": {
+            "const": "community"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "submission"
+        ]
+      },
+      "else": {
+        "not": {
+          "required": [
+            "submission"
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "submission"
+        ],
+        "properties": {
+          "submission": {
+            "properties": {
+              "verification": {
+                "const": "unverified"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "comparable_to_reference": {
+            "properties": {
+              "comparable": {
+                "const": false
+              }
+            }
           }
         }
       }
@@ -323,6 +423,16 @@
       "required": [
         "measured_by",
         "status"
+      ]
+    },
+    {
+      "properties": {
+        "measured_by": {
+          "const": "community"
+        }
+      },
+      "required": [
+        "measured_by"
       ]
     }
   ]

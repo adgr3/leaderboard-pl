@@ -18,7 +18,7 @@ def tracked_files():
 
 def test_no_lost_polish_chars():
     for p in tracked_files():
-        text = p.read_text(encoding="utf-8")
+        text = re.sub(r"https?://\S+", "", p.read_text(encoding="utf-8"))  # "?" in a URL is fine
         assert not PATTERN.search(text), f"lost char pattern in {p}"
 
 

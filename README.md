@@ -26,6 +26,7 @@
 - `†` — odstępstwo od protokołu / wynik nieporównywalny
 - `∅` — brak wyniku (`status=null`) z podanym powodem
 - `ⓡ` — wartość z karty modelu / źródła referencyjnego (`measured_by=model-card`)
+- `◇` — wynik zgłoszony przez społeczność, jeszcze niepowtórzony; nie liczy się do rankingu
 - `—` — brak błędu standardowego lub CI w źródle
 - `not run (...)` — benchmark nie był uruchamiany; powód jest w nawiasie
 
@@ -36,6 +37,10 @@ Wyniki dokładności/pass-rate są normalizowane do procentów (0–100, 1 miejs
 Porównuj tylko wyniki, które mają ten sam benchmark, tę samą metrykę i zgodne ustawienia. Różnice w prompcie, szablonie czatu, decode, judge, długości kontekstu, liczbie prób, podzbiorze danych lub harnessie mogą unieważnić porównanie. Odstępstwa muszą być opisane w polu `deviations`, a brak porównywalności w `comparable_to_reference`.
 
 ### Jak dodać wynik
+
+Najprościej: [wypełnij formularz](https://github.com/adgr3/leaderboard-pl/issues/new?template=dodaj-wynik.yml) albo [zaproponuj nowy test](https://github.com/adgr3/leaderboard-pl/issues/new?template=nowy-test.yml). Zasady są w [docs/ZGLASZANIE.md](docs/ZGLASZANIE.md).
+
+Ręcznie, przez pull request:
 
 1. Dodaj plik JSON do `wyniki/`, zgodny ze `schema/wynik.schema.json`.
 2. Uzupełnij źródło (`source.repo`, `source.path`, `source.commit`, `source.sha256`, opcjonalnie `source.url`).
@@ -50,6 +55,7 @@ Porównuj tylko wyniki, które mają ten sam benchmark, tę samą metrykę i zgo
 - Kod: MIT (`LICENSE`).
 - Nasze pomiary (`measured_by=adgr3`): CC-BY-4.0.
 - Wyniki zespołu Bench (`measured_by=bench-team`): własność ich autorów w `slayerlabs/benchmarks-fabryka-ai` (repo bez pliku licencji), przytoczone z linkami do źródła; nie są objęte licencją tego zbioru.
+- Wyniki zgłoszone przez społeczność (`measured_by=community`): CC-BY-4.0, z nazwą autora.
 - Wartości z kart modeli: według kart.
 
 Wyniki zespołu Bench pochodzą z otwartego repo slayerlabs/benchmarks-fabryka-ai; zachęcamy do zajrzenia do źródeł. Przed ponownym użyciem danych sprawdź licencję i warunki źródła pierwotnego.
@@ -69,12 +75,17 @@ Wyniki zespołu Bench pochodzą z otwartego repo slayerlabs/benchmarks-fabryka-a
 - `scripts/buduj.py` — table generator and `--check` verification mode
 - `schema/` — JSON schema and benchmark name aliases
 
+### Submit a result
+
+[Fill in the form](https://github.com/adgr3/leaderboard-pl/issues/new?template=dodaj-wynik.yml) or [propose a new benchmark](https://github.com/adgr3/leaderboard-pl/issues/new?template=nowy-test.yml). Rules: [docs/ZGLASZANIE.md](docs/ZGLASZANIE.md).
+
 ### Markers
 
 - `★` — measured by this project (`measured_by=adgr3`)
 - `†` — protocol deviation / not comparable
 - `∅` — missing result (`status=null`) with reason
 - `ⓡ` — model-card/reference value (`measured_by=model-card`)
+- `◇` — community submission, not reproduced yet; not counted in the ranking
 - `—` — missing standard error/CI in source
 - `not run (...)` — benchmark was not executed; reason in parentheses
 

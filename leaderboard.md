@@ -10,7 +10,7 @@ Linki: [Hugging Face Space](https://huggingface.co/spaces/SlayerLab/leaderboard-
 
 ## Jak czytać / How to read
 
-- `★` pomiar tego projektu (`adgr3`), `†` odstępstwo/protokół nieporównywalny, `∅` null z powodem, `ⓡ` karta modelu.
+- `★` pomiar tego projektu (`adgr3`), `†` odstępstwo/protokół nieporównywalny, `∅` null z powodem, `ⓡ` karta modelu, `◇` zgłoszony, niepowtórzony.
 - Porównuj tylko ten sam benchmark, metrykę i porównywalne ustawienia. Wiersze z `†` nie wchodzą do rankingów/średnich.
 - `—` = brak błędu standardowego/CI w źródle. SE pokazujemy jako `±` gdy jest w danych.
 - Wyniki accuracy/pass są w % gdy metryka tego wymaga; BPB/perplexity/fertility/bytes/token zostają w skali oryginalnej.
@@ -1380,6 +1380,8 @@ Kompresja tokenizera na korpusie held-out: średnia liczba bajtów UTF-8 na toke
 - Szczegóły: [METODOLOGIA.md](METODOLOGIA.md).
 
 ## Jak dodać wynik / How to add a result
+
+Najprościej: [wypełnij formularz](https://github.com/adgr3/leaderboard-pl/issues/new?template=dodaj-wynik.yml). Zasady: [docs/ZGLASZANIE.md](docs/ZGLASZANIE.md). Ręcznie, przez pull request:
 
 1. Dodaj JSON do `wyniki/` zgodny ze schematem i z pełnym `source`.
 2. Ustaw `measured_by`, `status`, `deviations`, `comparable_to_reference` uczciwie.

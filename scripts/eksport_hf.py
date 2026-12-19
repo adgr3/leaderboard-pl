@@ -87,6 +87,8 @@ def flatten(records, opisy):
             "status": r.get("status"),
             "null_reason": r.get("null_reason"),
             "measured_by": r.get("measured_by"),
+            "submitted_by": (r.get("submission") or {}).get("login", ""),
+            "verification": (r.get("submission") or {}).get("verification", ""),
             "date": r.get("date"),
             "deviations": "; ".join(r.get("deviations", [])) if r.get("deviations") else "",
             "comparable": bool(comp.get("comparable")) if isinstance(comp, dict) else None,
@@ -132,6 +134,8 @@ def write_parquet(path, rows):
 def build_dataset_card(opisy, rows):
     benches = sorted(opisy.values(), key=lambda x: x.get("display_pl",""))
     srcs = sorted({r.get("source_repo") for r in rows if r.get("source_repo")})
+    measured = sum(r["status"] == "measured" for r in rows)
+    latest = max((r["date"] for r in rows if r.get("date")), default="—")
     return f"""---
 license: other
 license_name: mixed
@@ -156,11 +160,41 @@ configs:
 
 # leaderboard-pl-results
 
+Wyniki testów polskich i otwartych modeli językowych w jednej tabeli. Każdy wiersz ma źródło, sumę SHA-256 i opis odstępstw od standardowego pomiaru.
+
+**[Zobacz tabelę na stronie / browse the leaderboard](https://huggingface.co/spaces/SlayerLab/leaderboard-pl)** · [Dodaj wynik / submit a result](https://github.com/adgr3/leaderboard-pl/issues/new?template=dodaj-wynik.yml) · [Kod / code](https://github.com/adgr3/leaderboard-pl)
+
+## W liczbach / at a glance
+
+| | |
+|---|---:|
+| Wiersze / rows | {len(rows)} |
+| Zmierzone / measured | {measured} |
+| Jawne braki z powodem / explicit nulls with a reason | {len(rows) - measured} |
+| Benchmarki / benchmarks | {len({r["benchmark"] for r in rows})} |
+| Modele, warianty i tokenizery / models, variants and tokenizers | {len({r["model"] for r in rows})} |
+
+Najnowszy wynik / latest result: {latest}.
+
+## Jak użyć / usage
+
+```python
+from datasets import load_dataset
+
+df = load_dataset("adegier/leaderboard-pl-results", split="train").to_pandas()
+t = df[(df.benchmark == "multiblimp-pl") & (df.status == "measured")]
+print(t.sort_values("score", ascending=False)[["model", "score", "n", "source_url"]])
+```
+
+Sprawdź kolumnę `direction`, zanim posortujesz: w części testów mniej znaczy lepiej.
+
 Public dataset of benchmark result records used by `adgr3/leaderboard-pl`.
 
 ## Contents
 
-- `data/results.parquet` and `data/results.jsonl` — flattened records from `wyniki/*.json`
+English summary: benchmark results for Polish and open language models. Every row keeps its source link, checksum and known deviations.
+
+- `data/results.parquet` and `data/results.jsonl` — flattened records from `wyniki/*.json`; `data/results.csv` holds the same rows as CSV
 - `data/benchmarks.jsonl` — benchmark descriptions from `opisy/benchmarki.yaml`
 - Each row keeps provenance: source repo/path/commit/SHA256/URL, deviations, comparability, status.
 
@@ -169,6 +203,7 @@ Public dataset of benchmark result records used by `adgr3/leaderboard-pl`.
 - `model`, `family`, `benchmark`, `benchmark_display_pl`, `benchmark_family`
 - `metric`, `direction`, `score`, `score_display`, `stderr`, `n`
 - `status`, `null_reason`, `measured_by`, `date`
+- `submitted_by`, `verification` — only for community submissions (`unverified` or `reproduced`)
 - `deviations`, `comparable`, `comparable_reason`
 - `source_repo`, `source_path`, `source_commit`, `source_sha256`, `source_url`, `file`
 
@@ -186,6 +221,7 @@ Public dataset of benchmark result records used by `adgr3/leaderboard-pl`.
 - Code: MIT.
 - Our measurements (`measured_by=adgr3`): CC-BY-4.0.
 - Bench team results (`measured_by=bench-team`): owned by their authors in `slayerlabs/benchmarks-fabryka-ai` (repo without a license file), cited with links to sources; not covered by this dataset's license.
+- Community submissions (`measured_by=community`): CC-BY-4.0, credited to `submitted_by`.
 - Model-card values: as stated on model cards.
 
 Bench team results come from the open slayerlabs/benchmarks-fabryka-ai repository; please refer to the sources.

@@ -28,7 +28,9 @@
     "source_sha256": "7bf6360614fc338d7aa4da992a58f088a286f409ba819fada566c07c4699f539",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/aa-lcr/results/bielik-11b-v3.1.json",
     "status": "null",
-    "stderr": null
+    "stderr": null,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "AA-LCR",
@@ -59,7 +61,9 @@
     "source_sha256": "05f9feccaca384eb00fc4d9cb4972172f125b6a4659fcb84c4abad7edf0214c5",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/aa-lcr/results/slayer1b-1.09-k70000.json",
     "status": "null",
-    "stderr": null
+    "stderr": null,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "AA-Omniscience (public)",
@@ -90,7 +94,9 @@
     "source_sha256": "d0c0fa0c290bdbd016c394597404965db6fe50aee683947bdb0e8e383a2e2624",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/aa-omniscience/results/bielik-11b-v3.1-vllm.json",
     "status": "measured",
-    "stderr": 2.58
+    "stderr": 2.58,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "AA-Omniscience (public)",
@@ -121,7 +127,9 @@
     "source_sha256": "696acd91246ad4c4bab3254c041d6eb2afbedd3276612fb658d971e6559ad4b5",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/aa-omniscience/results/slayer1b-60000.json",
     "status": "measured",
-    "stderr": 2.14
+    "stderr": 2.14,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "AutomationBench (public)",
@@ -152,7 +160,9 @@
     "source_sha256": "a613fdeab9ce997cceedaf5a840987684dd585c137e1b6dec1b43ef799f7c435",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/automationbench/results/bielik-11b-v3.1-vllm.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "AutomationBench (public)",
@@ -183,7 +193,9 @@
     "source_sha256": "0d636d96e556fb8c5f25909a2ccf2cab84953266d6d98813d2b8f71a57bb4a77",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/automationbench/results/slayer1b-60000.json",
     "status": "null",
-    "stderr": null
+    "stderr": null,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "BFCL V4",
@@ -214,7 +226,9 @@
     "source_sha256": "8ca82eb6859440ce6c09c8005d405cbc83a004eba3d0fcc79dd38a51b15286ec",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/bfcl-v4/results/bielik-11b-v3.1-vllm.json",
     "status": "null",
-    "stderr": null
+    "stderr": null,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "BFCL V4",
@@ -245,7 +259,9 @@
     "source_sha256": "dd9858154df2ffad0807cd7298ec9598bad3116504141469a8d06fbe751181c0",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/bfcl-v4/results/slayer1b-60000.json",
     "status": "null",
-    "stderr": null
+    "stderr": null,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "BeleBele-PL",
@@ -273,7 +289,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "BeleBele-PL",
@@ -301,7 +319,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "BoolQ",
@@ -329,7 +349,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "BoolQ",
@@ -357,7 +379,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "CRUXEval-O",
@@ -385,7 +409,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "CRUXEval-O",
@@ -413,7 +439,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Claw-Eval General (EN)",
@@ -441,7 +469,9 @@
     "source_sha256": "63ef157d747e4fd77376a6eca0d7177bbeb4a2db3c9f5baacfd6afaf5a338e55",
     "source_url": "https://huggingface.co/LiquidAI/LFM3-1.7B",
     "status": "measured",
-    "stderr": null
+    "stderr": null,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Claw-Eval General (EN)",
@@ -472,7 +502,9 @@
     "source_sha256": "57f3dc6dab06906243eda0d98f87ad8c24434ac334b8cf7ddc8306346ea0fc56",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/373",
     "status": "measured",
-    "stderr": 1.6832180075559027
+    "stderr": 1.6832180075559027,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "GPQA Diamond (exploratory, CoT zero-shot)",
@@ -503,7 +535,9 @@
     "source_sha256": "03f707aab91f83d8e7362070e50361aab9108333974549a0093dc4a7842d9620",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/gpqa-diamond/results/bielik-11b-v3.1-2048.json",
     "status": "measured",
-    "stderr": 3.43
+    "stderr": 3.43,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "GPQA Diamond (exploratory, CoT zero-shot)",
@@ -534,7 +568,9 @@
     "source_sha256": "9f933e2d757357eaf7c4cbee2ee6e84889b3670df8d8b528ec926e5ca70f86b8",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/gpqa-diamond/results/bielik-11b-v3.1.json",
     "status": "measured",
-    "stderr": 3.45
+    "stderr": 3.45,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "GPQA Diamond (exploratory, CoT zero-shot)",
@@ -565,7 +601,9 @@
     "source_sha256": "b093cb979ddc226b46aab7f756edfac4cd06f38013ee5b6ec42e06026936f6ff",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/gpqa-diamond/results/lfm3-1.7b-16k.json",
     "status": "measured",
-    "stderr": 3.51
+    "stderr": 3.51,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "GPQA Diamond (exploratory, CoT zero-shot)",
@@ -596,7 +634,9 @@
     "source_sha256": "83f80e5ce49130cbef5c91e3b01e2933cebe0b6f024289e25b4a0131ef676ab9",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/gpqa-diamond/results/lfm3-1.7b-2048.json",
     "status": "measured",
-    "stderr": 3.24
+    "stderr": 3.24,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "GPQA Diamond (exploratory, CoT zero-shot)",
@@ -627,7 +667,9 @@
     "source_sha256": "14e470345de8638ee8a27c0da152864814d7c2a150f058fb5bbfad7d9b29649a",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/gpqa-diamond/results/lfm3-1.7b.json",
     "status": "measured",
-    "stderr": 3.54
+    "stderr": 3.54,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "GPQA Diamond (exploratory, CoT zero-shot)",
@@ -658,7 +700,9 @@
     "source_sha256": "097c3ec96083cd3a60e3e455758ae20068f317e2e18cc58ecc4459102165c971",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/gpqa-diamond/results/lfm3-1.7b-32k.json",
     "status": "measured",
-    "stderr": 3.4
+    "stderr": 3.4,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "GSM8K",
@@ -686,7 +730,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "GSM8K",
@@ -714,7 +760,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Held-out corpus (bytes per token)",
@@ -742,7 +790,9 @@
     "source_sha256": "7281710f1590b5051cb379e91ad7644de07631eb040fb4dd7be55ec45b762179",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/metrics.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Held-out corpus (bytes per token)",
@@ -770,7 +820,9 @@
     "source_sha256": "7281710f1590b5051cb379e91ad7644de07631eb040fb4dd7be55ec45b762179",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/metrics.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Held-out corpus (bytes per token)",
@@ -798,7 +850,9 @@
     "source_sha256": "7281710f1590b5051cb379e91ad7644de07631eb040fb4dd7be55ec45b762179",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/metrics.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Held-out corpus (bytes per token)",
@@ -826,7 +880,9 @@
     "source_sha256": "7281710f1590b5051cb379e91ad7644de07631eb040fb4dd7be55ec45b762179",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/metrics.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Held-out corpus (bytes per token)",
@@ -854,7 +910,9 @@
     "source_sha256": "7281710f1590b5051cb379e91ad7644de07631eb040fb4dd7be55ec45b762179",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/metrics.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Held-out corpus (bytes per token)",
@@ -882,7 +940,9 @@
     "source_sha256": "7281710f1590b5051cb379e91ad7644de07631eb040fb4dd7be55ec45b762179",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/metrics.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Held-out corpus (bytes per token)",
@@ -910,7 +970,9 @@
     "source_sha256": "7281710f1590b5051cb379e91ad7644de07631eb040fb4dd7be55ec45b762179",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/metrics.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "HumanEval",
@@ -938,7 +1000,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "HumanEval",
@@ -966,7 +1030,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "HumanEval+",
@@ -994,7 +1060,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "HumanEval+",
@@ -1022,7 +1090,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Humanity's Last Exam (no tools)",
@@ -1053,7 +1123,9 @@
     "source_sha256": "929bbce1e18ce9660a43ca5a6ddbafa08e4ca2e1316a482624de69a11a4345bc",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358",
     "status": "measured",
-    "stderr": 0.4875
+    "stderr": 0.4875,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Humanity's Last Exam (no tools)",
@@ -1084,7 +1156,9 @@
     "source_sha256": "929bbce1e18ce9660a43ca5a6ddbafa08e4ca2e1316a482624de69a11a4345bc",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/358",
     "status": "null",
-    "stderr": null
+    "stderr": null,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFBench",
@@ -1115,7 +1189,9 @@
     "source_sha256": "00d7a9ccc9fe5edc584a3019503c94a82f5c15a894ef85c7328e0acb4fe0b130",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifbench/results/bielik-11b-v3.1-vllm.json",
     "status": "measured",
-    "stderr": 2.23
+    "stderr": 2.23,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFBench",
@@ -1146,7 +1222,9 @@
     "source_sha256": "e59a064be36503f667fd786d1eaa332abd31f07b41d9f1822119526b5602ce5a",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifbench/results/slayer1b-60000.json",
     "status": "measured",
-    "stderr": 1.6
+    "stderr": 1.6,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFBench (Bielik IF-PL local)",
@@ -1174,7 +1252,9 @@
     "source_sha256": "2d83d5b19c7aa7b7b81996ba36a532fd0323ba3c98e3c17bf8aeb5d69f36c765",
     "source_url": "local://bielik-if-pl/wyniki/ifbench.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFBench (Bielik IF-PL local)",
@@ -1202,7 +1282,9 @@
     "source_sha256": "2d83d5b19c7aa7b7b81996ba36a532fd0323ba3c98e3c17bf8aeb5d69f36c765",
     "source_url": "local://bielik-if-pl/wyniki/ifbench.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFBench (Bielik IF-PL local)",
@@ -1230,7 +1312,9 @@
     "source_sha256": "2d83d5b19c7aa7b7b81996ba36a532fd0323ba3c98e3c17bf8aeb5d69f36c765",
     "source_url": "local://bielik-if-pl/wyniki/ifbench.json",
     "status": "measured",
-    "stderr": null
+    "stderr": null,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFBench (Bielik IF-PL local)",
@@ -1258,7 +1342,9 @@
     "source_sha256": "2d83d5b19c7aa7b7b81996ba36a532fd0323ba3c98e3c17bf8aeb5d69f36c765",
     "source_url": "local://bielik-if-pl/wyniki/ifbench.json",
     "status": "measured",
-    "stderr": null
+    "stderr": null,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFEval",
@@ -1289,7 +1375,9 @@
     "source_sha256": "fb2940dd18a6b68a651907cf55141744c4718b08d93dbdd59b3a438e58b9a05b",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/bielik-11b-v3.1.json",
     "status": "measured",
-    "stderr": 2.14
+    "stderr": 2.14,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFEval",
@@ -1320,7 +1408,9 @@
     "source_sha256": "abadead658e8da5ffbc713cbd9ddb27f8b4ce37526edabcd226b68a4d7d2dfc8",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/bielik-11b-v3.1-vllm.json",
     "status": "measured",
-    "stderr": 2.1
+    "stderr": 2.1,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFEval",
@@ -1351,7 +1441,9 @@
     "source_sha256": "5aff2e6b81ae526a6c633a7bd0b5e37420cc3508e8b32192ff7cb6b106a303e3",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/bielik-11b-v3.1-vllm-no-provider.json",
     "status": "measured",
-    "stderr": 2.13
+    "stderr": 2.13,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFEval",
@@ -1382,7 +1474,9 @@
     "source_sha256": "d32ed5750d854c859ce7a7faba2b8616c51963a0aee52e3e056b201d86f7be88",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/lfm3-1.7b.json",
     "status": "measured",
-    "stderr": 0.97
+    "stderr": 0.97,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFEval",
@@ -1413,7 +1507,9 @@
     "source_sha256": "22ca8227b8d7b741ddf969038669e6bdc27467bfcc99777e8c89667a3e5aa6dc",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/slayer1b-1.08.json",
     "status": "measured",
-    "stderr": 1.66
+    "stderr": 1.66,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFEval",
@@ -1444,7 +1540,9 @@
     "source_sha256": "0ecdd26b603ee9a4b28af3d5f480b57aa852108d776012fa675c82a13c07d959",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/slayer1b-1.08-modal.json",
     "status": "measured",
-    "stderr": 1.61
+    "stderr": 1.61,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFEval (Bielik IF-PL local)",
@@ -1472,7 +1570,9 @@
     "source_sha256": "b6b7db6ac016279e09177b6735dc63339e702db0bde25a42150d6075cd54b2d6",
     "source_url": "local://bielik-if-pl/wyniki/ifeval.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFEval (Bielik IF-PL local)",
@@ -1500,7 +1600,9 @@
     "source_sha256": "b6b7db6ac016279e09177b6735dc63339e702db0bde25a42150d6075cd54b2d6",
     "source_url": "local://bielik-if-pl/wyniki/ifeval.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFEval (Bielik IF-PL local)",
@@ -1528,7 +1630,9 @@
     "source_sha256": "b6b7db6ac016279e09177b6735dc63339e702db0bde25a42150d6075cd54b2d6",
     "source_url": "local://bielik-if-pl/wyniki/ifeval.json",
     "status": "measured",
-    "stderr": null
+    "stderr": null,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFEval (Bielik IF-PL local)",
@@ -1556,7 +1660,9 @@
     "source_sha256": "b6b7db6ac016279e09177b6735dc63339e702db0bde25a42150d6075cd54b2d6",
     "source_url": "local://bielik-if-pl/wyniki/ifeval.json",
     "status": "measured",
-    "stderr": null
+    "stderr": null,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFStruct",
@@ -1587,7 +1693,9 @@
     "source_sha256": "f822b7338e4928ac3310d40b51e4eaf5083fb62850cd5b8290b4c08dfb7a5b4f",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifstruct/results/bielik-11b-v3.1-vllm.json",
     "status": "measured",
-    "stderr": 1.03
+    "stderr": 1.03,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "IFStruct",
@@ -1618,7 +1726,9 @@
     "source_sha256": "3704d51359d18bd787b839be9e5e0651804927d8af9b8a7809694293dc54560b",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifstruct/results/slayer1b-60000.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "LiveCodeBench Pro 25Q2 (quater_2025_4_6)",
@@ -1649,7 +1759,9 @@
     "source_sha256": "484dc385d153039a056c132e1bdb508afaa2e5ccc87bf7dee7ae42bc031b79ea",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-pro-25q2/results/bielik-11b-v3.1.json",
     "status": "measured",
-    "stderr": 1.03
+    "stderr": 1.03,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "LiveCodeBench Pro 25Q2 (quater_2025_4_6)",
@@ -1680,7 +1792,9 @@
     "source_sha256": "541399467976dd8be407bc8a002ffdd66cfafde05a9d5657171a03b68fbddf0d",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-pro-25q2/results/lfm3-1.7b.json",
     "status": "measured",
-    "stderr": 3.62
+    "stderr": 3.62,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "LiveCodeBench Pro 25Q2 (quater_2025_4_6)",
@@ -1711,7 +1825,9 @@
     "source_sha256": "d7283ed28f562617726a2ee1673d143a60a7b1b97387c774ff8c92e87629b7a5",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-pro-25q2/results/lfm3-1.7b-nothink.json",
     "status": "measured",
-    "stderr": 3.5
+    "stderr": 3.5,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "LiveCodeBench Pro 25Q2 (quater_2025_4_6)",
@@ -1742,7 +1858,9 @@
     "source_sha256": "b5556e74208bfb7d98becf2e0e59d9055270849d5e86c8ce3d1aae1e7a9fb7d5",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-pro-25q2/results/slayer1b-1.09-k70000.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "LiveCodeBench v6 (code generation, release_v6)",
@@ -1773,7 +1891,9 @@
     "source_sha256": "a09096e16dd39643004e4a163abbdedc53ac2f5f1e4e2eb6313bbc6b00a1ea33",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-v6/results/bielik-11b-v3.1.json",
     "status": "measured",
-    "stderr": 1.15
+    "stderr": 1.15,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "LiveCodeBench v6 (code generation, release_v6)",
@@ -1804,7 +1924,9 @@
     "source_sha256": "978b5c3c0c8c18c30f219d02aec58745bc856fa2eba15ec0cda0892f0f269578",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-v6/results/lfm3-1.7b.json",
     "status": "measured",
-    "stderr": 1.38
+    "stderr": 1.38,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "LiveCodeBench v6 (code generation, release_v6)",
@@ -1835,7 +1957,9 @@
     "source_sha256": "2955b6354c1a2552afae7bfee39cb783b64b8ea155707922c80258a170eed4ef",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/livecodebench-v6/results/lfm3-1.7b-cardsampling.json",
     "status": "measured",
-    "stderr": 1.37
+    "stderr": 1.37,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "LogiQA",
@@ -1866,7 +1990,9 @@
     "source_sha256": "80f2ce9fe68beae22e255d2a5d47337c622ce93642d0f7f508b838a27eb35bbb",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/benchmarks/logiqa/results/logiqa.json",
     "status": "measured",
-    "stderr": 0.031093957143700307
+    "stderr": 0.031093957143700307,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "LogiQA",
@@ -1897,7 +2023,9 @@
     "source_sha256": "80f2ce9fe68beae22e255d2a5d47337c622ce93642d0f7f508b838a27eb35bbb",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/benchmarks/logiqa/results/logiqa.json",
     "status": "measured",
-    "stderr": 0.017357858622410197
+    "stderr": 0.017357858622410197,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "MBPP",
@@ -1925,7 +2053,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "MBPP",
@@ -1953,7 +2083,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "MBPP+",
@@ -1981,7 +2113,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "MBPP+",
@@ -2009,7 +2143,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "MMLU-PL",
@@ -2037,7 +2173,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "MMLU-PL",
@@ -2065,7 +2203,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "MMLU-PL",
@@ -2093,7 +2233,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "MMLU-PL",
@@ -2121,7 +2263,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Multi-IF",
@@ -2152,7 +2296,9 @@
     "source_sha256": "0b16e50003fc72828f6e5f30851c7111fa709e957c5e924b9333a32e6c93522a",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/multi-if/results/bielik-11b-v3.1-vllm.json",
     "status": "measured",
-    "stderr": 0.44
+    "stderr": 0.44,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Multi-IF",
@@ -2183,7 +2329,9 @@
     "source_sha256": "8ae3c9774187def0d1f26d218c90de8a2ffc202f10a63fde64a125ff1a9f1eaf",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/multi-if/results/slayer1b-60000.json",
     "status": "null",
-    "stderr": null
+    "stderr": null,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "RULER",
@@ -2214,7 +2362,9 @@
     "source_sha256": "0f85c4fe93d56c823fb7712b5dfdc2bac99fa66d804228a88b4af2f3318038a3",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ruler-128k/results/bielik-11b-v3.1.json",
     "status": "null",
-    "stderr": null
+    "stderr": null,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "RULER",
@@ -2245,7 +2395,9 @@
     "source_sha256": "316fb5963465cc7a0de0ec521f72dd1c83fb162980b54ccb70882e3c991bdca3",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ruler-128k/results/lfm3-1.7b.json",
     "status": "measured",
-    "stderr": 0.93
+    "stderr": 0.93,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "RULER",
@@ -2276,7 +2428,9 @@
     "source_sha256": "e7cefa0a5aca6e95e902b2b3d5bcfe3c0d336c729a9e8c31b61fc7c48d8e0ea2",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ruler-128k/results/slayer1b-1.09-k70000.json",
     "status": "null",
-    "stderr": null
+    "stderr": null,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "SciCode",
@@ -2307,7 +2461,9 @@
     "source_sha256": "e7ee60c5a7a43d4ee153029a57f58a13b59ef9ca452ec84b7d06972fd4a9a8fb",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/scicode/results/bielik-11b-v3.1.json",
     "status": "measured",
-    "stderr": 0.91
+    "stderr": 0.91,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "SciCode",
@@ -2338,7 +2494,9 @@
     "source_sha256": "c1f31cbd457127ab7935ad9c0dca247d3281765b3d484661a97caf7a6c52e9b6",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/scicode/results/lfm3-1.7b.json",
     "status": "measured",
-    "stderr": 2.76
+    "stderr": 2.76,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "SciCode",
@@ -2369,7 +2527,9 @@
     "source_sha256": "030c94624d0aa11d7b164f5e36e443fdb8e771ad4d2dc9b4099b6eae3d68d749",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/scicode/results/lfm3-1.7b-nothink.json",
     "status": "measured",
-    "stderr": 2.54
+    "stderr": 2.54,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "SciCode",
@@ -2400,7 +2560,9 @@
     "source_sha256": "9e7a7a2ce9f4723e1e037074b9dac11ca4512e9d7a7df73eec5a759435f068f8",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/scicode/results/slayer1b-1.09-k70000.json",
     "status": "null",
-    "stderr": null
+    "stderr": null,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Terminal-Bench 2.1",
@@ -2431,7 +2593,9 @@
     "source_sha256": "7eb780542e63ca827f161ccbadc0cdb7cbe6dd831a6ddd0e788e9a736a148a90",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/terminal-bench-2-1/results/lfm3-1.7b.json",
     "status": "measured",
-    "stderr": 2.69
+    "stderr": 2.69,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Terminal-Bench 2.1",
@@ -2462,7 +2626,9 @@
     "source_sha256": "c5922c4d18abe7bdf789f8525bb139700076e4f7aff386db63117b0168107bae",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/terminal-bench-2-1/results/slayer1b-1.09-k70000.json",
     "status": "null",
-    "stderr": null
+    "stderr": null,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2490,7 +2656,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2518,7 +2686,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2546,7 +2716,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2574,7 +2746,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2602,7 +2776,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2630,7 +2806,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2658,7 +2836,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2686,7 +2866,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2714,7 +2896,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2742,7 +2926,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2770,7 +2956,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2798,7 +2986,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2826,7 +3016,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2854,7 +3046,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2882,7 +3076,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2910,7 +3106,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2938,7 +3136,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2966,7 +3166,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -2994,7 +3196,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "Token fertility (tokens per word, 7 Polish domains)",
@@ -3022,7 +3226,9 @@
     "source_sha256": "b2ec92b05c78abcccf984cb1370fd0e65bda95cdf1265f6f6aad5f9ec2007149",
     "source_url": "https://github.com/adgr3/tokenizatorex/blob/4afe4f85548e510b5ab43ec5aa61aafc4fd8c3e2/results/benchmark.json",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3053,7 +3259,9 @@
     "source_sha256": "0edd8c08b7250cb47ec00d381a52ec09d30026be4b662f501640c2e1ad201c40",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/bielik-1.5b-v3/results.json",
     "status": "measured",
-    "stderr": 0.014034761386175525
+    "stderr": 0.014034761386175525,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3084,7 +3292,9 @@
     "source_sha256": "ab350a28ac0492ec8f5f089270f6a99b2e1c726abd8047586612cb2aca260451",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/bielik-11b-v3-instruct/results.json",
     "status": "measured",
-    "stderr": 0.01441810695363902
+    "stderr": 0.01441810695363902,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3115,7 +3325,9 @@
     "source_sha256": "dcc88c9480a4c5114be5e753152e14725d715955928a46ea18d164fbb00de429",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/eurollm-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.014144193471893432
+    "stderr": 0.014144193471893432,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3146,7 +3358,9 @@
     "source_sha256": "1fd0d94c5d5e0c480b834dec2c8d622f6c3813215f0b701860cb18760d804666",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/lfm2.5-1.2b-base/results.json",
     "status": "measured",
-    "stderr": 0.012682496334042913
+    "stderr": 0.012682496334042913,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3177,7 +3391,9 @@
     "source_sha256": "1e15c3ea0f2742bce539d993620386e55e0eb3c0543e6eb6ae7e7b4c886cde36",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/lfm3-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.012862523175351397
+    "stderr": 0.012862523175351397,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3208,7 +3424,9 @@
     "source_sha256": "877f6d78f71e0936fd9d1bce7486b0c3f39ab9fe1b5cd5da024967dddd0c18d3",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/lfm3-1.7b-base/results.json",
     "status": "measured",
-    "stderr": 0.014464085894870677
+    "stderr": 0.014464085894870677,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3239,7 +3457,9 @@
     "source_sha256": "0b9995a87131639bc1988b3b65fa6cafe73b5670e5375b493aa7e25fe82e7713",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/pythia-1b-v0/results.json",
     "status": "measured",
-    "stderr": 0.013044617212771208
+    "stderr": 0.013044617212771208,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3270,7 +3490,9 @@
     "source_sha256": "2bded0cfc9210fb7f01a35111ca30d71193a45b5af4d4c92431852b933e13dba",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/qwen3.5-0.8b-base/results.json",
     "status": "measured",
-    "stderr": 0.014342036483436283
+    "stderr": 0.014342036483436283,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3301,7 +3523,9 @@
     "source_sha256": "fa5f69eb1b0a7cae3ee2259f6488113a12f7ab09510eba37e7fb371140b615b8",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/slayer1b-1.00/results.json",
     "status": "measured",
-    "stderr": 0.012057262020972428
+    "stderr": 0.012057262020972428,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3332,7 +3556,9 @@
     "source_sha256": "9aef2ebc21d211aa1f21a2d679b97d41c33399dccaf7c1ac217346ce2ec7678c",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/slayer1b-1.01/results.json",
     "status": "measured",
-    "stderr": 0.012506564839739448
+    "stderr": 0.012506564839739448,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3363,7 +3589,9 @@
     "source_sha256": "a9bed742bc74690dfa643012e4e6dd8d30d39b8f41e9e979791a7ae1e123ab4b",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/slayer1b-1.02/results.json",
     "status": "measured",
-    "stderr": 0.012595726268789992
+    "stderr": 0.012595726268789992,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3394,7 +3622,9 @@
     "source_sha256": "17f3c5ad9684353377e409128910fe8a29f62c3914e8a9a7588026ffcda97bde",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/slayer1b-1.03/results.json",
     "status": "measured",
-    "stderr": 0.012753013241244613
+    "stderr": 0.012753013241244613,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3425,7 +3655,9 @@
     "source_sha256": "d0f4c28b2af59e13e28454291ce0ceebf5c7bcae28051eec470fbb43d4d380d6",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/slayer1b-1.04/results.json",
     "status": "measured",
-    "stderr": 0.01273903869520204
+    "stderr": 0.01273903869520204,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3456,7 +3688,9 @@
     "source_sha256": "4aa69e0fc0426fd40e0722c63499d8d1f26eae758768536457b4af0aae8e72ca",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/slayer1b-1.05/results.json",
     "status": "measured",
-    "stderr": 0.012821930225112672
+    "stderr": 0.012821930225112672,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3487,7 +3721,9 @@
     "source_sha256": "55862df7e5766d1a4cb259d68032a9dfe9728fd45df030f6610358267691e6ee",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/slayer1b-1.06/results.json",
     "status": "measured",
-    "stderr": 0.012780770562768334
+    "stderr": 0.012780770562768334,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3518,7 +3754,9 @@
     "source_sha256": "8bd4fa87c00c994aaf77ba83080f5c1c0bc8a323d27add46461a3da5976cbdd7",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/slayer1b-1.07-hf/results.json",
     "status": "measured",
-    "stderr": 0.01301933276263586
+    "stderr": 0.01301933276263586,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3549,7 +3787,9 @@
     "source_sha256": "46ff3e0c50de8c52540a22df6b4b667fedc77d66bc096070d9852bffe4be335c",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/slayer1b-1.08/results.json",
     "status": "measured",
-    "stderr": 0.013395909309957122
+    "stderr": 0.013395909309957122,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3580,7 +3820,9 @@
     "source_sha256": "0fa643fe7dd1a11340512f51a9d4dbb7d74c6db66e90c36064543281a646c64e",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/slayer1b-1.09-k40000/results.json",
     "status": "measured",
-    "stderr": 0.013936809212158266
+    "stderr": 0.013936809212158266,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3611,7 +3853,9 @@
     "source_sha256": "15c58c0ba4814ac6558270e4ad977006a3b9e8db3c08d403a42e7df3d109aae9",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-challenge/slayer1b-1.09-k70000/results.json",
     "status": "measured",
-    "stderr": 0.013975454122756538
+    "stderr": 0.013975454122756538,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3639,7 +3883,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-challenge",
@@ -3667,7 +3913,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -3698,7 +3946,9 @@
     "source_sha256": "01e4034856d4347886de33598f9ef2c516275b4ba89d119cb4019c9683892395",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/bielik-1.5b-v3/results.json",
     "status": "measured",
-    "stderr": 0.010216507710243992
+    "stderr": 0.010216507710243992,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -3729,7 +3979,9 @@
     "source_sha256": "644d773815e8094f410199d4fb1a504d153f02df782c66220551ce7328cee55e",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/bielik-11b-v3-instruct/results.json",
     "status": "measured",
-    "stderr": 0.007907153952801772
+    "stderr": 0.007907153952801772,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -3760,7 +4012,9 @@
     "source_sha256": "192644282650f5e0d8d89c09c8c2f8a9cc6cca46fb1b1602fe5cac21f80e15dd",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/eurollm-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.009530150430975505
+    "stderr": 0.009530150430975505,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -3791,7 +4045,9 @@
     "source_sha256": "fc3c495c64075f0f3e18418cc9d07f4533aceb72b641a5d947bfa6dd1a06d89f",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/lfm2.5-1.2b-base/results.json",
     "status": "measured",
-    "stderr": 0.01015544065290014
+    "stderr": 0.01015544065290014,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -3822,7 +4078,9 @@
     "source_sha256": "b30861d3ea2327bfc3566a24428ceda18015612f45528639bb42b9819eb796b3",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/lfm3-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.010065668576794674
+    "stderr": 0.010065668576794674,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -3853,7 +4111,9 @@
     "source_sha256": "85b5f62e4b2039b6ef28e6fe27cde508749efada2a0795b40cc9a064407dfcb9",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/lfm3-1.7b-base/results.json",
     "status": "measured",
-    "stderr": 0.009241472775328165
+    "stderr": 0.009241472775328165,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -3884,7 +4144,9 @@
     "source_sha256": "e14380875fd3d9ad28764760c1375a377ea81889bb5abcfea61bf6ababfdad30",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/pythia-1b-v0/results.json",
     "status": "measured",
-    "stderr": 0.010189314382749861
+    "stderr": 0.010189314382749861,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -3915,7 +4177,9 @@
     "source_sha256": "01449f0c1643523d4406d3bbe0a9ce8b5318366e7ee9ae35f5ac4aee9d3539aa",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/qwen3.5-0.8b-base/results.json",
     "status": "measured",
-    "stderr": 0.009354224395837284
+    "stderr": 0.009354224395837284,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -3946,7 +4210,9 @@
     "source_sha256": "785331a010383c1dd0227f8fe2b947d111b3325c0ed75f7a7a76de28bd7172d6",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/slayer1b-1.00/results.json",
     "status": "measured",
-    "stderr": 0.01014133365495849
+    "stderr": 0.01014133365495849,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -3977,7 +4243,9 @@
     "source_sha256": "dd5c0d88d00a4b40e6f6d76c0eb5a5ee971d5693d7aba229b865e62ddea16a38",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/slayer1b-1.01/results.json",
     "status": "measured",
-    "stderr": 0.010245347015573841
+    "stderr": 0.010245347015573841,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -4008,7 +4276,9 @@
     "source_sha256": "d7d3e92535da41fb83d988f88b2be992f297be2faa822ebc2a9570aa4503f7fc",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/slayer1b-1.02/results.json",
     "status": "measured",
-    "stderr": 0.010254253565929275
+    "stderr": 0.010254253565929275,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -4039,7 +4309,9 @@
     "source_sha256": "2f4de843fb80eef3eb5fd6b0b06de129e275fee44e2acd5aa97b686d07b2766f",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/slayer1b-1.03/results.json",
     "status": "measured",
-    "stderr": 0.01025916922861511
+    "stderr": 0.01025916922861511,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -4070,7 +4342,9 @@
     "source_sha256": "12c1b337895ae979061ecce8aa8935713e9ed769cc4afa6b99ad828a1a51d794",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/slayer1b-1.04/results.json",
     "status": "measured",
-    "stderr": 0.010255329977562138
+    "stderr": 0.010255329977562138,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -4101,7 +4375,9 @@
     "source_sha256": "feef235ec9e25f6d8edddfb43fbeb308da0dab2431f747c4ddc2431025132c5b",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/slayer1b-1.05/results.json",
     "status": "measured",
-    "stderr": 0.0102393176031995
+    "stderr": 0.0102393176031995,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -4132,7 +4408,9 @@
     "source_sha256": "6919349d059bd0bfba712c8fdf9a5013888e07f7d269983a38671e42e1723eba",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/slayer1b-1.06/results.json",
     "status": "measured",
-    "stderr": 0.010245801990240033
+    "stderr": 0.010245801990240033,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -4163,7 +4441,9 @@
     "source_sha256": "5a93a3193b9b563715cd8d11b0350f84a94f16c7adf246a317713366599331cf",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/slayer1b-1.07-hf/results.json",
     "status": "measured",
-    "stderr": 0.010060521220920564
+    "stderr": 0.010060521220920564,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -4194,7 +4474,9 @@
     "source_sha256": "2f432970d8782b214a0916df6d0cd220785b0c7dd035ad3f0236d07791c1d949",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/slayer1b-1.08/results.json",
     "status": "measured",
-    "stderr": 0.010114819404500796
+    "stderr": 0.010114819404500796,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -4225,7 +4507,9 @@
     "source_sha256": "8c98d1f994e93a0687f9ea36f5be534d4fd0f8689c21ec12a8630daddd2969dc",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/slayer1b-1.09-k40000/results.json",
     "status": "measured",
-    "stderr": 0.009676065683575515
+    "stderr": 0.009676065683575515,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "arc-easy",
@@ -4256,7 +4540,9 @@
     "source_sha256": "9982d2d4ec9d6c0008a9a3519ea40f4d771b2fc0d7ea41ea490570b5868cb07d",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/arc-easy/slayer1b-1.09-k70000/results.json",
     "status": "measured",
-    "stderr": 0.009706080538632695
+    "stderr": 0.009706080538632695,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4287,7 +4573,9 @@
     "source_sha256": "82bc693c310ec91a777dc7ecc648d715d1386a18ace2a122cefd1a9dddd7a175",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/bielik-1.5b-v3/results.json",
     "status": "measured",
-    "stderr": 0.020094103965325655
+    "stderr": 0.020094103965325655,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4318,7 +4606,9 @@
     "source_sha256": "a2b82126604268f26cbe02cfc5b7d6d67a3d064a8caa3e8030f47cd7673870e8",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/bielik-11b-v3-instruct/results.json",
     "status": "measured",
-    "stderr": 0.0178165210124951
+    "stderr": 0.0178165210124951,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4349,7 +4639,9 @@
     "source_sha256": "ef51a14795209cc412529efdfe4909d7b88e9f4cb38e6dfdf240e406dd92095c",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/eurollm-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.018161386212378554
+    "stderr": 0.018161386212378554,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4380,7 +4672,9 @@
     "source_sha256": "fc909d925ea24390772aaaf14993dba8954b19f7d2c4eaf75bd825ad105b825a",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/lfm2.5-1.2b-base/results.json",
     "status": "measured",
-    "stderr": 0.02058441709270839
+    "stderr": 0.02058441709270839,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4411,7 +4705,9 @@
     "source_sha256": "f2b156ef007454c8b6c7fec36931a3f4ec1544edf9140db3e9650cfa46b98921",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/lfm3-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.02385985799486181
+    "stderr": 0.02385985799486181,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4442,7 +4738,9 @@
     "source_sha256": "0c743a45ccc8b1db97e4e5d85967db2d1b4476e8c2c997df83918a4b38e612ed",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/lfm3-1.7b-base/results.json",
     "status": "measured",
-    "stderr": 0.023026521689299022
+    "stderr": 0.023026521689299022,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4473,7 +4771,9 @@
     "source_sha256": "a61d337d4c9fdba5287bd865193a9c3bacb778d15438c22872539400508d7d38",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/pythia-1b-v0/results.json",
     "status": "measured",
-    "stderr": 0.020845254357487446
+    "stderr": 0.020845254357487446,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4504,7 +4804,9 @@
     "source_sha256": "673ec8b6ce14de7387c83c681c03858aedbff70b8c009ea4a9bf942e21fd0712",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/qwen3.5-0.8b-base/results.json",
     "status": "measured",
-    "stderr": 0.022323818732565247
+    "stderr": 0.022323818732565247,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4535,7 +4837,9 @@
     "source_sha256": "63a542231a125dfa34adf720456bda7250c07e94f21066a0ac446464e8eb9325",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/slayer1b-1.00/results.json",
     "status": "measured",
-    "stderr": 0.02558979186644441
+    "stderr": 0.02558979186644441,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4566,7 +4870,9 @@
     "source_sha256": "2207583112cb17748313d946cb625f7a7397b2fb69402de84cee9d5d72dd7acb",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/slayer1b-1.01/results.json",
     "status": "measured",
-    "stderr": 0.023112879568358547
+    "stderr": 0.023112879568358547,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4597,7 +4903,9 @@
     "source_sha256": "3dda738a818ecbea6d9ea34e4b3a594afbe8aa170dd4c69164a3dc24f88d56d4",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/slayer1b-1.02/results.json",
     "status": "measured",
-    "stderr": 0.023103324814022202
+    "stderr": 0.023103324814022202,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4628,7 +4936,9 @@
     "source_sha256": "4724e38d1533821dc43ba691add74c2feb1a04f83f4795cbed3914b55ec51711",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/slayer1b-1.03/results.json",
     "status": "measured",
-    "stderr": 0.02204275896893417
+    "stderr": 0.02204275896893417,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4659,7 +4969,9 @@
     "source_sha256": "d44762ad13877431f129e5ab844cc312a071f5b59ac21ec445c667fa664c8977",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/slayer1b-1.04/results.json",
     "status": "measured",
-    "stderr": 0.02253254357796489
+    "stderr": 0.02253254357796489,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4690,7 +5002,9 @@
     "source_sha256": "d258f66deb1a7f8753182889f2e172ae204fe73484b5112bc0ebc27a884bce8e",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/slayer1b-1.05/results.json",
     "status": "measured",
-    "stderr": 0.021249379251943434
+    "stderr": 0.021249379251943434,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4721,7 +5035,9 @@
     "source_sha256": "3c342d76ba7f3e019b2a574142d97ac627a4893ec2649b991eb9a776f67045f4",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/slayer1b-1.06/results.json",
     "status": "measured",
-    "stderr": 0.019725729989226674
+    "stderr": 0.019725729989226674,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4752,7 +5068,9 @@
     "source_sha256": "6c51b8d0a09dc7fe974c052b15f9a167ca8229b622f98dac8ed117420394ca31",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/slayer1b-1.07-hf/results.json",
     "status": "measured",
-    "stderr": 0.021243093654040993
+    "stderr": 0.021243093654040993,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4783,7 +5101,9 @@
     "source_sha256": "98d959e9da888019e44dda2b349017e18cadf17d6315ae081d367b25440aea71",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/slayer1b-1.08/results.json",
     "status": "measured",
-    "stderr": 0.02126792305145138
+    "stderr": 0.02126792305145138,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4814,7 +5134,9 @@
     "source_sha256": "e69c4da2c4a092ac2e9e54b03b627e738fa913210eea547a1192ca5996daaa07",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/slayer1b-1.09-k40000/results.json",
     "status": "measured",
-    "stderr": 0.021425596636462426
+    "stderr": 0.021425596636462426,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "blimp",
@@ -4845,7 +5167,9 @@
     "source_sha256": "40a766f2b38c828f1ebabe250026103795b245660c1ef16754001534cf5ab60c",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/blimp/slayer1b-1.09-k70000/results.json",
     "status": "measured",
-    "stderr": 0.020778952158498596
+    "stderr": 0.020778952158498596,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -4876,7 +5200,9 @@
     "source_sha256": "79faa653c00ba51cdfea2eee948d3f0626512ecac62353151add567cdc764816",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/bielik-1.5b-v3/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.007977201216810245
+    "stderr": 0.007977201216810245,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -4907,7 +5233,9 @@
     "source_sha256": "f02b9b2db325700767d30a2a1f470684ed1edf68e7a093a9eb1816dfd4edc5e4",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/eurollm-1.7b/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.007969330981725625
+    "stderr": 0.007969330981725625,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -4938,7 +5266,9 @@
     "source_sha256": "94f493b05caf2dab781651beccd487e589f41cc5ab00efe9efa6c555e134b26f",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/lfm2.5-1.2b-base/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.0067688618724364834
+    "stderr": 0.0067688618724364834,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -4969,7 +5299,9 @@
     "source_sha256": "e6bd4a1c73df3c6c96bcb000d3f88702c51311aea0ee18d5435402256ed82bc0",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/lfm3-1.7b/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.00720832139054145
+    "stderr": 0.00720832139054145,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -5000,7 +5332,9 @@
     "source_sha256": "dbe2d0aa70a5f632e1e2b5e8cb8968584739a10b25333fd76b7e2b8e546672a4",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/lfm3-1.7b-base/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.007666918354600936
+    "stderr": 0.007666918354600936,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -5031,7 +5365,9 @@
     "source_sha256": "8d4eb4b53ca4f07e20a752f9b9622ee913d103f76e1051f2697f249556284490",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/pythia-1b-v0/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.00797264030293568
+    "stderr": 0.00797264030293568,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -5062,7 +5398,9 @@
     "source_sha256": "b2bda56c39e117ed009a4ce13980ef949cc8019759610bb72b27bf35c7dc6a61",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/qwen3.5-0.8b-base/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.008255731614844584
+    "stderr": 0.008255731614844584,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -5093,7 +5431,9 @@
     "source_sha256": "29f4fe7fd472c5ab2cdbb1b6d8bb346a30e2fea4aafac01a648f1d9e221d3029",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/slayer1b-1.00/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.007637771871460707
+    "stderr": 0.007637771871460707,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -5124,7 +5464,9 @@
     "source_sha256": "3fde551de22105546779cd095d772881211e153cd25c2f685c358f9d5f1dcfe9",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/slayer1b-1.01/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.0077093837716248805
+    "stderr": 0.0077093837716248805,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -5155,7 +5497,9 @@
     "source_sha256": "6b540beaae1be6230544a250795855a474214f90cd538537cc4e8c3f99b1fa9a",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/slayer1b-1.02/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.007714857564391715
+    "stderr": 0.007714857564391715,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -5186,7 +5530,9 @@
     "source_sha256": "d4ed4df2c405beef5f197c043c65f4c7ca5b88581427bb69fd3ca0663f84c48f",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/slayer1b-1.03/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.007546583916852552
+    "stderr": 0.007546583916852552,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -5217,7 +5563,9 @@
     "source_sha256": "72c53b40ec4ae1e0a4d0f7f8666c1a51665b9a90e846fadc8e864701e8adb065",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/slayer1b-1.04/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.007136508222117784
+    "stderr": 0.007136508222117784,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -5248,7 +5596,9 @@
     "source_sha256": "5041c250e2505b0817eeb672d08e75c6410233e8b8a8c96ae5aa02a44487d33f",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/slayer1b-1.05/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.007204525106929162
+    "stderr": 0.007204525106929162,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -5279,7 +5629,9 @@
     "source_sha256": "a882e6135fdafa519854af7f177a0d33839a5f1b2a4b07e8b4ce6de7726e2812",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/slayer1b-1.06/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.007076551436830688
+    "stderr": 0.007076551436830688,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -5310,7 +5662,9 @@
     "source_sha256": "67f513c9e56af4e8fce040ee65e71e897818c5a1a9501596f5a477221b917338",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/slayer1b-1.07-hf/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.007399255034069436
+    "stderr": 0.007399255034069436,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -5341,7 +5695,9 @@
     "source_sha256": "53b8fc810a8dce0506a4558539dae4004124fb9cd5cc56a5b9f524da5afc85f4",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/slayer1b-1.08/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.007483609277870822
+    "stderr": 0.007483609277870822,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -5372,7 +5728,9 @@
     "source_sha256": "98247f1ffb06922a3a8181022cac586fed47f74f2fb0d6df781b7a63117d7e40",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/slayer1b-1.09-k40000/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.00804341485977821
+    "stderr": 0.00804341485977821,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "ewok",
@@ -5403,7 +5761,9 @@
     "source_sha256": "4456be9d46de5a6fc3097e6b114836ea8d43f68f6d06e8e27e63ab90ab8f7da2",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/ewok/slayer1b-1.09-k70000/results_rozszerzone.json",
     "status": "measured",
-    "stderr": 0.007079427924988339
+    "stderr": 0.007079427924988339,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5434,7 +5794,9 @@
     "source_sha256": "cc16077eb255b8b476c40b49499fa0668d7e0f71050ed4faa6071b8ecb980dda",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/bielik-1.5b-v3/results.json",
     "status": "measured",
-    "stderr": 0.004798184463156153
+    "stderr": 0.004798184463156153,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5465,7 +5827,9 @@
     "source_sha256": "610bde35c7dc03994f30bab7a560ca9af78efda960d08b6ddd92ae4971f7143e",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/bielik-11b-v3-instruct/results.json",
     "status": "measured",
-    "stderr": 0.004036290602786182
+    "stderr": 0.004036290602786182,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5496,7 +5860,9 @@
     "source_sha256": "d14c902ef6dc66c871082b7ea6be6b02bf09be408669dcf418d04b3c796acd0b",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/eurollm-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.004903254264177805
+    "stderr": 0.004903254264177805,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5527,7 +5893,9 @@
     "source_sha256": "1617b3f35e6fbe592b359ba8b7f0a20417ea80c5a643c44126d50b4a62b38839",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/lfm2.5-1.2b-base/results.json",
     "status": "measured",
-    "stderr": 0.004796763521045352
+    "stderr": 0.004796763521045352,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5558,7 +5926,9 @@
     "source_sha256": "f29d1febb993b1b6d578447113344ea0951976e32d245635b9fabf1f64be1572",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/lfm3-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.004976067726432279
+    "stderr": 0.004976067726432279,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5589,7 +5959,9 @@
     "source_sha256": "ac80382aeac5672d2992b1b8e0cd95034aa864c319611b8efaa095106d44776d",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/lfm3-1.7b-base/results.json",
     "status": "measured",
-    "stderr": 0.004909870006388747
+    "stderr": 0.004909870006388747,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5620,7 +5992,9 @@
     "source_sha256": "0a3b687a5b233a47113d21f6d747e614b5dd8441ebfd87c3b1f19290a0ab22d9",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/pythia-1b-v0/results.json",
     "status": "measured",
-    "stderr": 0.004979510001776502
+    "stderr": 0.004979510001776502,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5651,7 +6025,9 @@
     "source_sha256": "1d0dae29c285008045bcc130b7a0f23fc6f61acd429392376f9a2db704c9cb25",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/qwen3.5-0.8b-base/results.json",
     "status": "measured",
-    "stderr": 0.004966544724452015
+    "stderr": 0.004966544724452015,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5682,7 +6058,9 @@
     "source_sha256": "b40c4caac4538bd886ed09edb57394420743501bb28c49a45666ef5bb436c9f5",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/slayer1b-1.00/results.json",
     "status": "measured",
-    "stderr": 0.004503037601847246
+    "stderr": 0.004503037601847246,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5713,7 +6091,9 @@
     "source_sha256": "058dddad3a6381bf3fea38234445c5c24da40895790d18fc9ad29b457a37f922",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/slayer1b-1.01/results.json",
     "status": "measured",
-    "stderr": 0.0046060157731256214
+    "stderr": 0.0046060157731256214,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5744,7 +6124,9 @@
     "source_sha256": "c852de0035695e231f55697c216d30b2f20bce40c61474f09aac833e93ba6155",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/slayer1b-1.02/results.json",
     "status": "measured",
-    "stderr": 0.0047266405325623395
+    "stderr": 0.0047266405325623395,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5775,7 +6157,9 @@
     "source_sha256": "c9cea652f1b6c0ff0381f50312afe2640aec8c9940b1e97d52123724f0872581",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/slayer1b-1.03/results.json",
     "status": "measured",
-    "stderr": 0.004762223492435551
+    "stderr": 0.004762223492435551,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5806,7 +6190,9 @@
     "source_sha256": "89ef03af5a492635cfa60555dc122229a5f29d1a4ae379f50dec73e96b3e76bc",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/slayer1b-1.04/results.json",
     "status": "measured",
-    "stderr": 0.004810996652324815
+    "stderr": 0.004810996652324815,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5837,7 +6223,9 @@
     "source_sha256": "f6812ae9aae52d7724893f25fb686433802d9f648832b4263f3754e88da04f23",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/slayer1b-1.05/results.json",
     "status": "measured",
-    "stderr": 0.004849547819134308
+    "stderr": 0.004849547819134308,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5868,7 +6256,9 @@
     "source_sha256": "181c89e6f554032f6f7ae31dc6b0b7f2a18cd7469c5877fa13f6cc53d1a380a5",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/slayer1b-1.06/results.json",
     "status": "measured",
-    "stderr": 0.004874511466836482
+    "stderr": 0.004874511466836482,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5899,7 +6289,9 @@
     "source_sha256": "6e1dbae55c77604f2ac01b7ef2bfa14472b8ca22fd58169a3f6401e86537f7a6",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/slayer1b-1.07-hf/results.json",
     "status": "measured",
-    "stderr": 0.004945691164809836
+    "stderr": 0.004945691164809836,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5930,7 +6322,9 @@
     "source_sha256": "e03156151e451021d5a136b1404b15ecee246b3f208c5df33789be9e29f5e35b",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/slayer1b-1.08/results.json",
     "status": "measured",
-    "stderr": 0.004946221512145409
+    "stderr": 0.004946221512145409,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5961,7 +6355,9 @@
     "source_sha256": "8af2a0ea351eefec56c0187f942c1312f3e3a434cde591f524ca06b3d911395a",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/slayer1b-1.09-k40000/results.json",
     "status": "measured",
-    "stderr": 0.0049819610975912355
+    "stderr": 0.0049819610975912355,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -5992,7 +6388,9 @@
     "source_sha256": "f61f7f0f36cb15f9be54ff771a427f0526f19cd334331ba1a775c78b46a0a254",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/hellaswag/slayer1b-1.09-k70000/results.json",
     "status": "measured",
-    "stderr": 0.00496158757427561
+    "stderr": 0.00496158757427561,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -6020,7 +6418,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "hellaswag",
@@ -6048,7 +6448,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6079,7 +6481,9 @@
     "source_sha256": "d142a757ffb6e968e735e7b27fdf6a00a600da5c365da0a038374c7bf3e6d7b6",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/bielik-1.5b-v3/results.json",
     "status": "measured",
-    "stderr": 0.006793064936946375
+    "stderr": 0.006793064936946375,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6110,7 +6514,9 @@
     "source_sha256": "71c85644897db0f20e04119ab79cb9133bdb965ee7cca74daf30183ae15c116e",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/bielik-11b-v3-instruct/results.json",
     "status": "measured",
-    "stderr": 0.006296012274528258
+    "stderr": 0.006296012274528258,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6141,7 +6547,9 @@
     "source_sha256": "534898d87aa68d27dffeb0b437d86dc2e5a45a95c3f07bda0534c5a0a4266090",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/eurollm-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.006953279269093869
+    "stderr": 0.006953279269093869,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6172,7 +6580,9 @@
     "source_sha256": "679aa676c1cd89ec4e3df4f8fc4574449c02cf0e3589fde3b34a93000094db67",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/lfm2.5-1.2b-base/results.json",
     "status": "measured",
-    "stderr": 0.004688664056066453
+    "stderr": 0.004688664056066453,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6203,7 +6613,9 @@
     "source_sha256": "07b9a8619adb378c92274cee006143f36f453c32f705f06ae273ff35af858e84",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/lfm3-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.006840668923305331
+    "stderr": 0.006840668923305331,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6234,7 +6646,9 @@
     "source_sha256": "f01f317f653ae86bdba04a8963f7167062f10307912469d6b312b320a93fc30f",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/lfm3-1.7b-base/results.json",
     "status": "measured",
-    "stderr": 0.006965316401980898
+    "stderr": 0.006965316401980898,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6265,7 +6679,9 @@
     "source_sha256": "47ffc12e9705ecf1732b29ba5c6591ad594bb115e056806742b17608d385b514",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/pythia-1b-v0/results.json",
     "status": "measured",
-    "stderr": 0.006905597334082764
+    "stderr": 0.006905597334082764,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6296,7 +6712,9 @@
     "source_sha256": "c682ed27d25bcfff7704e845c7127b7d33c903896579aec1485a2cba354bbbd9",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/qwen3.5-0.8b-base/results.json",
     "status": "measured",
-    "stderr": 0.006963992915954168
+    "stderr": 0.006963992915954168,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6327,7 +6745,9 @@
     "source_sha256": "02016872e0b7ebf70ec1349f791b4d23e7463d95e5add80b8c2238188627fb6f",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/slayer1b-1.00/results.json",
     "status": "measured",
-    "stderr": 0.005647205438650474
+    "stderr": 0.005647205438650474,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6358,7 +6778,9 @@
     "source_sha256": "78bf6db2dfe153a31191daebf810a460fd7991a30227c83a47e2397638288459",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/slayer1b-1.01/results.json",
     "status": "measured",
-    "stderr": 0.006240986948481948
+    "stderr": 0.006240986948481948,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6389,7 +6811,9 @@
     "source_sha256": "c8fcdfa7b80b2880dc67f62ff21a4db2e1f08d9716d994b16ad81a62248e0180",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/slayer1b-1.02/results.json",
     "status": "measured",
-    "stderr": 0.006493734392265227
+    "stderr": 0.006493734392265227,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6420,7 +6844,9 @@
     "source_sha256": "a9c3df3bc4a247859e0a10d2e6c0ff8abc958d6efcba7e5ba307d8e5cd822cf6",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/slayer1b-1.03/results.json",
     "status": "measured",
-    "stderr": 0.006554405748731749
+    "stderr": 0.006554405748731749,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6451,7 +6877,9 @@
     "source_sha256": "c25435dd7475a6d5505505d0e5c0101722ea7cd577d468448fd2bb46729a9e9d",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/slayer1b-1.04/results.json",
     "status": "measured",
-    "stderr": 0.0066589427516419355
+    "stderr": 0.0066589427516419355,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6482,7 +6910,9 @@
     "source_sha256": "e5d1033cd8b5cd683131157868b0a25ddba2eb411e7e4d61605447a23a2f2ed7",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/slayer1b-1.05/results.json",
     "status": "measured",
-    "stderr": 0.00669820068448867
+    "stderr": 0.00669820068448867,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6513,7 +6943,9 @@
     "source_sha256": "c18d72a00e2eb50a0f660ff60595587295cea2e19ca911a918b6d1853995b9f9",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/slayer1b-1.06/results.json",
     "status": "measured",
-    "stderr": 0.006705101809137274
+    "stderr": 0.006705101809137274,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6544,7 +6976,9 @@
     "source_sha256": "51d367cdc4fe97a159de45e6731f37bc2c10f7c95866a535dc90e252a61690df",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/slayer1b-1.07-hf/results.json",
     "status": "measured",
-    "stderr": 0.006857705382640853
+    "stderr": 0.006857705382640853,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6575,7 +7009,9 @@
     "source_sha256": "4ab805458b36986e695158f00dce25cc77d38236a1c7b123175333ebb8652996",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/slayer1b-1.08/results.json",
     "status": "measured",
-    "stderr": 0.006828963347262634
+    "stderr": 0.006828963347262634,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6606,7 +7042,9 @@
     "source_sha256": "788585d9f1e18c6b7397107e8b4373efe3ea6b1c53e739413c332ac2574ed35f",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/slayer1b-1.09-k40000/results.json",
     "status": "measured",
-    "stderr": 0.006936068656935626
+    "stderr": 0.006936068656935626,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "lambada",
@@ -6637,7 +7075,9 @@
     "source_sha256": "cc3ced373b68b7ae0c17f318073ca160f92ac558267c3b742515a1ab46fea3d8",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/lambada/slayer1b-1.09-k70000/results.json",
     "status": "measured",
-    "stderr": 0.006941341313928234
+    "stderr": 0.006941341313928234,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -6668,7 +7108,9 @@
     "source_sha256": "7ff59c9a690a9a8bb425f0acd7adef78442b77e284d5703854ed4dae3281f8dd",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/bielik-1.5b-v3/results.json",
     "status": "measured",
-    "stderr": 0.008567025766962895
+    "stderr": 0.008567025766962895,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -6699,7 +7141,9 @@
     "source_sha256": "c075141b8ff05c540f3f3ad69f1c0e092bd5139c39ff545c41e1a5f9d7bf8f4f",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/bielik-11b-v3-instruct/results.json",
     "status": "measured",
-    "stderr": 0.009148895950338964
+    "stderr": 0.009148895950338964,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -6730,7 +7174,9 @@
     "source_sha256": "4b643f8c86af64ff1273fad31e2181222c0c98da539bc6167503af6e8fe3a76b",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/eurollm-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.007842810183505128
+    "stderr": 0.007842810183505128,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -6761,7 +7207,9 @@
     "source_sha256": "944f6e803c3c3633610a404757388ba702452bf817de931d6675feca13b69f18",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/lfm2.5-1.2b-base/results.json",
     "status": "measured",
-    "stderr": 0.007850177523946669
+    "stderr": 0.007850177523946669,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -6792,7 +7240,9 @@
     "source_sha256": "07b04e46fc4c05575931ab956a1fc2f9e7bbc6ffea16427552772007c337c523",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/lfm3-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.007853851419309265
+    "stderr": 0.007853851419309265,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -6823,7 +7273,9 @@
     "source_sha256": "82962864c6c0c6ff3bec3b6f91660f7c63a14ba6f2ed01500f0947d9a9d48016",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/lfm3-1.7b-base/results.json",
     "status": "measured",
-    "stderr": 0.008931448119756333
+    "stderr": 0.008931448119756333,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -6854,7 +7306,9 @@
     "source_sha256": "7e808286db22a1ca0d17553e1c82bd93d93c69473282c03c0821281d44460a09",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/pythia-1b-v0/results.json",
     "status": "measured",
-    "stderr": 0.007763861277694846
+    "stderr": 0.007763861277694846,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -6885,7 +7339,9 @@
     "source_sha256": "02f0626c22ba0c0300d150df2ecfcdedd0cb378c8c31c7e1646e28a3196c82d2",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/qwen3.5-0.8b-base/results.json",
     "status": "measured",
-    "stderr": 0.00863183869322614
+    "stderr": 0.00863183869322614,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -6916,7 +7372,9 @@
     "source_sha256": "d5b499b8f15ce838b71fc6a820778c3ed27431a9b27607238f42ff498b6a8402",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/slayer1b-1.00/results.json",
     "status": "measured",
-    "stderr": 0.007461323469015164
+    "stderr": 0.007461323469015164,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -6947,7 +7405,9 @@
     "source_sha256": "54331020bc1ecefdfcec5d6cf0ed50d5c2ba76fe3416038303d7487d070fc9d8",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/slayer1b-1.01/results.json",
     "status": "measured",
-    "stderr": 0.00753008529640327
+    "stderr": 0.00753008529640327,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -6978,7 +7438,9 @@
     "source_sha256": "d1c7026cad0ebd506e65452c051e8decb070769b97e6ac3a7b11ace1a8038ae6",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/slayer1b-1.02/results.json",
     "status": "measured",
-    "stderr": 0.007546978526071792
+    "stderr": 0.007546978526071792,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -7009,7 +7471,9 @@
     "source_sha256": "60f3af9dabc3ea3cd620e10751be272f427a8102854d2d2fe59691ff6cb1b4f1",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/slayer1b-1.03/results.json",
     "status": "measured",
-    "stderr": 0.007525843570103294
+    "stderr": 0.007525843570103294,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -7040,7 +7504,9 @@
     "source_sha256": "3497c55e951f2ef843f1d30b69ec5e5fb105bc1d9c7e2b069297696bbfdf9007",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/slayer1b-1.04/results.json",
     "status": "measured",
-    "stderr": 0.0074394396508747716
+    "stderr": 0.0074394396508747716,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -7071,7 +7537,9 @@
     "source_sha256": "59c2f04848894144cf090bf4cef6b06c4d5289acda05af9caab3058b974d2bcb",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/slayer1b-1.05/results.json",
     "status": "measured",
-    "stderr": 0.0075343196427390124
+    "stderr": 0.0075343196427390124,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -7102,7 +7570,9 @@
     "source_sha256": "84b0fee547c6116d7784eeb2ed336d29c38577b5195bc44571e77b7574103839",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/slayer1b-1.06/results.json",
     "status": "measured",
-    "stderr": 0.007567930216682508
+    "stderr": 0.007567930216682508,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -7133,7 +7603,9 @@
     "source_sha256": "95b42a74563b25bbdf34d8b8d408d8d96840ffbf1b9d4835a5d52ada9978b326",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/slayer1b-1.07-hf/results.json",
     "status": "measured",
-    "stderr": 0.00775618889424368
+    "stderr": 0.00775618889424368,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -7164,7 +7636,9 @@
     "source_sha256": "4c28627142df29c17051aa36605243eb9549225ac563a2e2a064f613dc54580b",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/slayer1b-1.08/results.json",
     "status": "measured",
-    "stderr": 0.007681942435552314
+    "stderr": 0.007681942435552314,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -7195,7 +7669,9 @@
     "source_sha256": "023700c164767b40d2a688eb09746062e9cef7f97d289e31bbea0b2e920eaca4",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/slayer1b-1.09-k40000/results.json",
     "status": "measured",
-    "stderr": 0.007645901662342614
+    "stderr": 0.007645901662342614,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "mathqa",
@@ -7226,7 +7702,9 @@
     "source_sha256": "ca90bd8eef2ec4dd2dcc16e5703f7ab2cd042379beed41b007da19427ff7c78b",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/mathqa/slayer1b-1.09-k70000/results.json",
     "status": "measured",
-    "stderr": 0.007588700159871077
+    "stderr": 0.007588700159871077,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7257,7 +7735,9 @@
     "source_sha256": "d874bc840e3e5bf845cf78c54d79bb17e36814657b756f638f1d47a0e52dc486",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/bielik-1.5b-v3/results.json",
     "status": "measured",
-    "stderr": 0.007546988019050117
+    "stderr": 0.007546988019050117,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7288,7 +7768,9 @@
     "source_sha256": "9b5aaff13624922ba2356028f6a4ba819229bbca98c0c403d3e331b6288eb23a",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/bielik-11b-v3-instruct/results.json",
     "status": "measured",
-    "stderr": 0.007711975873535478
+    "stderr": 0.007711975873535478,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7319,7 +7801,9 @@
     "source_sha256": "bf8429b793ecbecd691aae8fa4a29590a0775435686bf88c97c99044c50be8d1",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/eurollm-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.006767416200749882
+    "stderr": 0.006767416200749882,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7350,7 +7834,9 @@
     "source_sha256": "5840e817d97696b52f5a9f7008afa9fc8ee25ee04ff827b98f5e9ef434cb0a7e",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/lfm2.5-1.2b-base/results.json",
     "status": "measured",
-    "stderr": 0.006791738294034637
+    "stderr": 0.006791738294034637,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7381,7 +7867,9 @@
     "source_sha256": "7c52eda4ffbd57f1654f3d9b3634cb68a102382f1b272ad776e06c4b83a14f18",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/lfm3-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.007066906587305764
+    "stderr": 0.007066906587305764,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7412,7 +7900,9 @@
     "source_sha256": "ed5ad47c1f1b77dc41e0fff1d97b361b822d76017b1e676bcbb92af542922460",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/lfm3-1.7b-base/results.json",
     "status": "measured",
-    "stderr": 0.007498830495378539
+    "stderr": 0.007498830495378539,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7443,7 +7933,9 @@
     "source_sha256": "9eb749bc70adce65dde1c7ba9fbe9c9112d77b07713a7a8d32a5f06a3e613e8b",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/pythia-1b-v0/results.json",
     "status": "measured",
-    "stderr": 0.006951691583489522
+    "stderr": 0.006951691583489522,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7474,7 +7966,9 @@
     "source_sha256": "30c153081247883205fcb2230074317777981e337604b96ad6b518d3426aa993",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/qwen3.5-0.8b-base/results.json",
     "status": "measured",
-    "stderr": 0.007583580354091698
+    "stderr": 0.007583580354091698,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7505,7 +7999,9 @@
     "source_sha256": "51068cb090aff6d5ae4da327d1d83098bf33c9f6e602e5ab445062a8822ca418",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/slayer1b-1.00/results.json",
     "status": "measured",
-    "stderr": 0.007201066598710159
+    "stderr": 0.007201066598710159,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7536,7 +8032,9 @@
     "source_sha256": "88ffecb491c4f7efb5602ada545a8366ff91c166d2fd66e8417fa692dcf6f053",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/slayer1b-1.01/results.json",
     "status": "measured",
-    "stderr": 0.007171724237526775
+    "stderr": 0.007171724237526775,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7567,7 +8065,9 @@
     "source_sha256": "b189e312f0fbca11cc8f2562554ea740c4a8280bb9aedbaaa82a9fa06d3e6de6",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/slayer1b-1.02/results.json",
     "status": "measured",
-    "stderr": 0.007198171918739933
+    "stderr": 0.007198171918739933,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7598,7 +8098,9 @@
     "source_sha256": "719fc4f9f97a4b05f4ca9393dfb8bf5ab3047355153e6a2be08d386b6513e68d",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/slayer1b-1.03/results.json",
     "status": "measured",
-    "stderr": 0.007216831192193588
+    "stderr": 0.007216831192193588,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7629,7 +8131,9 @@
     "source_sha256": "dc62af97c820e465c17d18bae191167f8cf9c8aee74ba5f0b7215570f0a4f67f",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/slayer1b-1.04/results.json",
     "status": "measured",
-    "stderr": 0.007156721521775661
+    "stderr": 0.007156721521775661,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7660,7 +8164,9 @@
     "source_sha256": "0a45cb0abdb57bb60de131b54886e189f000ebf3c8bf1c6dcd9e5a7ff791fc7d",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/slayer1b-1.05/results.json",
     "status": "measured",
-    "stderr": 0.007185037278848327
+    "stderr": 0.007185037278848327,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7691,7 +8197,9 @@
     "source_sha256": "f1cc9f11a099a0eb49af73953d38d746b2e095ea3a10b484a8bd5b0902151c68",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/slayer1b-1.06/results.json",
     "status": "measured",
-    "stderr": 0.0071894352659677314
+    "stderr": 0.0071894352659677314,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7722,7 +8230,9 @@
     "source_sha256": "c75de222acf8242248179ee4fd6826585ef049dfa75ff92c1054a23328c544f8",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/slayer1b-1.07-hf/results.json",
     "status": "measured",
-    "stderr": 0.007079959265880551
+    "stderr": 0.007079959265880551,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7753,7 +8263,9 @@
     "source_sha256": "892348c392495e40ef9408e26870f8c777a45bf6a9ae9b3c5983435a7a3653b0",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/slayer1b-1.08/results.json",
     "status": "measured",
-    "stderr": 0.007165749806034923
+    "stderr": 0.007165749806034923,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7784,7 +8296,9 @@
     "source_sha256": "0c30b78739499a9fe49a422a1727b4d61724ebaf136763adba86c91372a99ffb",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/slayer1b-1.09-k40000/results.json",
     "status": "measured",
-    "stderr": 0.007089652046133705
+    "stderr": 0.007089652046133705,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "medmcqa",
@@ -7815,7 +8329,9 @@
     "source_sha256": "dbb20282f5739f9a976c9b9b79f15c1462673f3c4bdef110a16ec169919e8f80",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/medmcqa/slayer1b-1.09-k70000/results.json",
     "status": "measured",
-    "stderr": 0.006931746975222334
+    "stderr": 0.006931746975222334,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -7846,7 +8362,9 @@
     "source_sha256": "473ca68a9b479d624289620b5633ab48d2d1fd60bc80a8c1a42d02a077cc44a7",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/bielik-1.5b-v3/results.json",
     "status": "measured",
-    "stderr": 0.39970098904292245
+    "stderr": 0.39970098904292245,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -7877,7 +8395,9 @@
     "source_sha256": "0dac91b66e48e5eb9179a194d594c381e75beea3273c04278f41ea47b1563132",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/bielik-11b-v3-instruct/results.json",
     "status": "measured",
-    "stderr": 0.11412636653544093
+    "stderr": 0.11412636653544093,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -7908,7 +8428,9 @@
     "source_sha256": "c18e09c868e91ca76534e7e0c8e9848724b9196f923f437b93ce2b588b3e2a34",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/eurollm-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.4198405379886435
+    "stderr": 0.4198405379886435,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -7939,7 +8461,9 @@
     "source_sha256": "def831a7fa20883b1894d4d20e05504bf7a4ef3b18d1a61b3a96376251c39049",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/lfm2.5-1.2b-base/results.json",
     "status": "measured",
-    "stderr": 0.6576100686725467
+    "stderr": 0.6576100686725467,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -7970,7 +8494,9 @@
     "source_sha256": "153870f531904e3f808fbfacc174f2ff3a6d993bb12069c42dc19d3bce4bcc44",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/lfm3-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.694779846642234
+    "stderr": 0.694779846642234,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -8001,7 +8527,9 @@
     "source_sha256": "4dfedd891300ec6eefb0e038d661b1899db8566dfc32a78b5894d59caff21cfb",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/lfm3-1.7b-base/results.json",
     "status": "measured",
-    "stderr": 0.543787003852777
+    "stderr": 0.543787003852777,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -8032,7 +8560,9 @@
     "source_sha256": "47bdd8fdfb4aa73650d7d2845b83e0ae1a98f3d6f9dbd9a9d6cac17a2bd7cc75",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/pythia-1b-v0/results.json",
     "status": "measured",
-    "stderr": 0.6976208547081472
+    "stderr": 0.6976208547081472,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -8063,7 +8593,9 @@
     "source_sha256": "e30064900c3f8b6b89a6554e02214db2e3e5cab70ec51bd848f421369bb290af",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/qwen3.5-0.8b-base/results.json",
     "status": "measured",
-    "stderr": 0.6327002126501067
+    "stderr": 0.6327002126501067,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -8094,7 +8626,9 @@
     "source_sha256": "ee276caf3d2503aa0068efe7a0dc0ba05d3ded473aa36a366bea7d433e69ab48",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/slayer1b-1.00/results.json",
     "status": "measured",
-    "stderr": 0.24581034690930953
+    "stderr": 0.24581034690930953,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -8125,7 +8659,9 @@
     "source_sha256": "335b8c60a55b6eee9aadd2a5bfb8f69ab0c0fbb35da2b5bafd01b9c8acd6cc95",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/slayer1b-1.01/results.json",
     "status": "measured",
-    "stderr": 0.21236093347841659
+    "stderr": 0.21236093347841659,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -8156,7 +8692,9 @@
     "source_sha256": "3742521af65d1852fdae7c8525e002bfd804dbe5e8d95fcd5c484480095affa7",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/slayer1b-1.02/results.json",
     "status": "measured",
-    "stderr": 0.1991199081350098
+    "stderr": 0.1991199081350098,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -8187,7 +8725,9 @@
     "source_sha256": "1b966541b0af0876ac72ab322e22c2a1deb4bcde4e40e2b4a68edfdee226e146",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/slayer1b-1.03/results.json",
     "status": "measured",
-    "stderr": 0.20804640773972707
+    "stderr": 0.20804640773972707,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -8218,7 +8758,9 @@
     "source_sha256": "f5f65e887c617d2309c30ff5a1bec032985e99259a83158a5b47de12622d7f2c",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/slayer1b-1.04/results.json",
     "status": "measured",
-    "stderr": 0.1522500982582104
+    "stderr": 0.1522500982582104,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -8249,7 +8791,9 @@
     "source_sha256": "33b195956bb4955a4330bfcb2e7ac63ba4fa8400163ab7b7eca2cdd36d5f0bce",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/slayer1b-1.05/results.json",
     "status": "measured",
-    "stderr": 0.1944942830841165
+    "stderr": 0.1944942830841165,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -8280,7 +8824,9 @@
     "source_sha256": "934033c15bb2cd28564206014dc06034a454b6cbe91b7ad966762b49f55c2121",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/slayer1b-1.06/results.json",
     "status": "measured",
-    "stderr": 0.20585315629128959
+    "stderr": 0.20585315629128959,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -8311,7 +8857,9 @@
     "source_sha256": "94164e7363039e934ab94aeef40d17d1a9943828ac709211e6d5951c66e8f95b",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/slayer1b-1.07-hf/results.json",
     "status": "measured",
-    "stderr": 0.18487766078397147
+    "stderr": 0.18487766078397147,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -8342,7 +8890,9 @@
     "source_sha256": "893148403eeb9d3e2e157d81ee0b53872940cc25db61f26cfa0a3429486fcbde",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/slayer1b-1.08/results.json",
     "status": "measured",
-    "stderr": 0.1944942830841165
+    "stderr": 0.1944942830841165,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -8373,7 +8923,9 @@
     "source_sha256": "f09a114f02d9935d13ee85ba4ebbc53f9c6c931bba95f54b994816cf9a89ac8f",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/slayer1b-1.09-k40000/results.json",
     "status": "measured",
-    "stderr": 0.20804640773972707
+    "stderr": 0.20804640773972707,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "multiblimp-pl",
@@ -8404,7 +8956,9 @@
     "source_sha256": "f79b2e1a2038737befafd5117c5ddd2593d18c16231bb8c42ec1dae89f2ba14c",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/multiblimp-pl/slayer1b-1.09-k70000/results.json",
     "status": "measured",
-    "stderr": 0.23459017888851513
+    "stderr": 0.23459017888851513,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8435,7 +8989,9 @@
     "source_sha256": "f3b759ff3ef1c48c26f96d0c800918942646482d60931e02f7de56d512da7814",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/bielik-1.5b-v3/results.json",
     "status": "measured",
-    "stderr": 0.010490509832327499
+    "stderr": 0.010490509832327499,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8466,7 +9022,9 @@
     "source_sha256": "8f237f7fe1667792ee9020c66e148affa31fe470af868265f04a4867d75351d9",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/bielik-11b-v3-instruct/results.json",
     "status": "measured",
-    "stderr": 0.009521377378734116
+    "stderr": 0.009521377378734116,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8497,7 +9055,9 @@
     "source_sha256": "1968d23f8bd0f105d198562faae50aa3038cae3c913038dad2fd4db845b66c8e",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/eurollm-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.010303308653024442
+    "stderr": 0.010303308653024442,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8528,7 +9088,9 @@
     "source_sha256": "944b2b174eeb1a3f4817ca5069de05853d474ac7a7ded751e36e5818ef221749",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/lfm2.5-1.2b-base/results.json",
     "status": "measured",
-    "stderr": 0.011509380214588165
+    "stderr": 0.011509380214588165,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8559,7 +9121,9 @@
     "source_sha256": "d69e10bfef4e94eefa8952ead2bf157097ad24c7b681e64090d420884917314c",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/lfm3-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.01145968265012375
+    "stderr": 0.01145968265012375,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8590,7 +9154,9 @@
     "source_sha256": "3de0f36a08287a2a9464617e45fd9bdc9714191232cd2f62a8e814190c78be93",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/lfm3-1.7b-base/results.json",
     "status": "measured",
-    "stderr": 0.010833009065106529
+    "stderr": 0.010833009065106529,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8621,7 +9187,9 @@
     "source_sha256": "33a9a136063d6f4462d1727cbda8342ad92f5e0e905e10d0636b9dc6ac213059",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/pythia-1b-v0/results.json",
     "status": "measured",
-    "stderr": 0.010592765034696548
+    "stderr": 0.010592765034696548,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8652,7 +9220,9 @@
     "source_sha256": "5a3004e312e5bc0060dc4e97b82eba0a3b540c232965a227af0a5c7debe472d7",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/qwen3.5-0.8b-base/results.json",
     "status": "measured",
-    "stderr": 0.01055131450310821
+    "stderr": 0.01055131450310821,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8683,7 +9253,9 @@
     "source_sha256": "f93426ea58ad9624704b8b2ddf429a3b2cc4beb6c24f01dbdd15f485bc038b0a",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/slayer1b-1.00/results.json",
     "status": "measured",
-    "stderr": 0.01152966327027615
+    "stderr": 0.01152966327027615,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8714,7 +9286,9 @@
     "source_sha256": "b97fb4b0db88af61deb717b96ca7223ecd8bd999609b648ded707aa60f36530d",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/slayer1b-1.01/results.json",
     "status": "measured",
-    "stderr": 0.011485407152743092
+    "stderr": 0.011485407152743092,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8745,7 +9319,9 @@
     "source_sha256": "0e54832a56736475718b77310549dd8786418e4dd4c7f437a38ef31e53606a2b",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/slayer1b-1.02/results.json",
     "status": "measured",
-    "stderr": 0.01140293110155836
+    "stderr": 0.01140293110155836,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8776,7 +9352,9 @@
     "source_sha256": "4f3b614b04d600951f68c200ece16937f73f990a8346227a6b8ad39efe1c048d",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/slayer1b-1.03/results.json",
     "status": "measured",
-    "stderr": 0.011313980666854472
+    "stderr": 0.011313980666854472,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8807,7 +9385,9 @@
     "source_sha256": "52a6b5c6ba4c001d027715fed06a98b2f6745d8545b353169aa93251ff836fa6",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/slayer1b-1.04/results.json",
     "status": "measured",
-    "stderr": 0.011291276801195115
+    "stderr": 0.011291276801195115,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8838,7 +9418,9 @@
     "source_sha256": "37ba22402369cd9b9d0c3d2c7ce38494c0131bfd8d30b76b78c7ea2a1d54f285",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/slayer1b-1.05/results.json",
     "status": "measured",
-    "stderr": 0.01121139731302058
+    "stderr": 0.01121139731302058,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8869,7 +9451,9 @@
     "source_sha256": "004273e915d5784a875eecbef0d5dcd25ea927c840abbcb7db13d889a2d55cd6",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/slayer1b-1.06/results.json",
     "status": "measured",
-    "stderr": 0.011189212572356472
+    "stderr": 0.011189212572356472,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8900,7 +9484,9 @@
     "source_sha256": "293bd78356ad8154dca384f4a6a62f0d8acb1e62661707148e2ff5b8c49166d2",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/slayer1b-1.07-hf/results.json",
     "status": "measured",
-    "stderr": 0.010972947133006216
+    "stderr": 0.010972947133006216,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8931,7 +9517,9 @@
     "source_sha256": "0f958cb022608681a075ca011e71c8d632d5cdc98024a48fb0bd013d078b24fa",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/slayer1b-1.08/results.json",
     "status": "measured",
-    "stderr": 0.011035474307853663
+    "stderr": 0.011035474307853663,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8962,7 +9550,9 @@
     "source_sha256": "b985c982885cb756e098bb61014e661738fe01ac50ae2dcbc296695add00e444",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/slayer1b-1.09-k40000/results.json",
     "status": "measured",
-    "stderr": 0.010563250383059263
+    "stderr": 0.010563250383059263,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -8993,7 +9583,9 @@
     "source_sha256": "f602980fb60b39fad1d00193410f580ae7f1b06aaeaf15f15bfef67ad606a8b4",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/piqa/slayer1b-1.09-k70000/results.json",
     "status": "measured",
-    "stderr": 0.010389256803295867
+    "stderr": 0.010389256803295867,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -9021,7 +9613,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "piqa",
@@ -9049,7 +9643,9 @@
     "source_sha256": "cdab96a45e439cbae0e8dc1bbaa73be219b0ea76ba1c5fd809b3dc056ace5cb5",
     "source_url": "https://huggingface.co/spaces/SlayerLab/Slayer1B/blob/0472177faddb064d62f3eb0f0616a86a407cc93e/scores-110-panel.csv",
     "status": "measured",
-    "stderr": 0.0
+    "stderr": 0.0,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9080,7 +9676,9 @@
     "source_sha256": "14a8b6fb703ddc0eb0064a49f26d00bec3413ed4a3d50600b6352b5852169c37",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/bielik-1.5b-v3/results.json",
     "status": "measured",
-    "stderr": 0.02168382753928621
+    "stderr": 0.02168382753928621,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9111,7 +9709,9 @@
     "source_sha256": "94b9927d18e9889387cc6f15d9ec4563e2c13faef1fa719ac32b26b280b374e6",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/bielik-11b-v3-instruct/results.json",
     "status": "measured",
-    "stderr": 0.019874354831287473
+    "stderr": 0.019874354831287473,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9142,7 +9742,9 @@
     "source_sha256": "1ea00bee82e11ee5ed3757908d017f7f033467dc923e00a6169c752d0b3bf2b7",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/eurollm-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.022342748192502798
+    "stderr": 0.022342748192502798,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9173,7 +9775,9 @@
     "source_sha256": "b025e4a4a214b0fe3813f43c81f4adea3fb636509c8c63fc90550a362820b884",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/lfm2.5-1.2b-base/results.json",
     "status": "measured",
-    "stderr": 0.022175109265613186
+    "stderr": 0.022175109265613186,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9204,7 +9808,9 @@
     "source_sha256": "c3ea4947477e84c64f8aedfbb2a6d1bac69a1a8b23de0bf3bd8bdbd165915ce2",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/lfm3-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.02148775108972057
+    "stderr": 0.02148775108972057,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9235,7 +9841,9 @@
     "source_sha256": "8fff9c4aaf8e53a8115ad9913a505a93d04d0af210adbb483168a6971e33a0a7",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/lfm3-1.7b-base/results.json",
     "status": "measured",
-    "stderr": 0.021983962090086417
+    "stderr": 0.021983962090086417,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9266,7 +9874,9 @@
     "source_sha256": "a53c752c00ba2c1a9ba7e0fdcfe7b17c22f6b816940ee55f85345fb63b16ec97",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/pythia-1b-v0/results.json",
     "status": "measured",
-    "stderr": 0.02218721580302901
+    "stderr": 0.02218721580302901,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9297,7 +9907,9 @@
     "source_sha256": "3530b78c14382cbd792a7f7e3bdffc563abad8af78060ad98e75184431b8faf5",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/qwen3.5-0.8b-base/results.json",
     "status": "measured",
-    "stderr": 0.020950557312477556
+    "stderr": 0.020950557312477556,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9328,7 +9940,9 @@
     "source_sha256": "fc13f316b0247c530bd2ba1c33c674c98b5c40613bab6b7df2d0cbe1b759b68d",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/slayer1b-1.00/results.json",
     "status": "measured",
-    "stderr": 0.02238289498648358
+    "stderr": 0.02238289498648358,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9359,7 +9973,9 @@
     "source_sha256": "efa39b310e08683f95afe0c67feba6a19a5a8dccbd572725314df149a0273335",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/slayer1b-1.01/results.json",
     "status": "measured",
-    "stderr": 0.02229623834840707
+    "stderr": 0.02229623834840707,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9390,7 +10006,9 @@
     "source_sha256": "fb793c202470fb387aecf2e1a6cc4ebc11ac516ef129e414c862f3207de43d0a",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/slayer1b-1.02/results.json",
     "status": "measured",
-    "stderr": 0.022318338119870523
+    "stderr": 0.022318338119870523,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9421,7 +10039,9 @@
     "source_sha256": "decfe176d1214cda7a76561c0c5ad9be9cc8486c209fd5ac657ae3660dcd6b36",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/slayer1b-1.03/results.json",
     "status": "measured",
-    "stderr": 0.022357273881016475
+    "stderr": 0.022357273881016475,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9452,7 +10072,9 @@
     "source_sha256": "f60d6b3c9a252523a32ef109ac1235ee7128358ccc5acfb6ffb583fdfec1b105",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/slayer1b-1.04/results.json",
     "status": "measured",
-    "stderr": 0.022347949832668024
+    "stderr": 0.022347949832668024,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9483,7 +10105,9 @@
     "source_sha256": "41ae81eb473b82c498f3ce8221584a50978ec01b2f1905945ee6cf0856071f57",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/slayer1b-1.05/results.json",
     "status": "measured",
-    "stderr": 0.022383074051792257
+    "stderr": 0.022383074051792257,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9514,7 +10138,9 @@
     "source_sha256": "a4507f76be160b398d2e6711c88b3f41e23c60834ce1a28343a49883b9f730c5",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/slayer1b-1.06/results.json",
     "status": "measured",
-    "stderr": 0.022357273881016475
+    "stderr": 0.022357273881016475,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9545,7 +10171,9 @@
     "source_sha256": "6c46b5415777c7e4430b9b55272152db1180af4e90d4771d0e660430177eb87d",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/slayer1b-1.07-hf/results.json",
     "status": "measured",
-    "stderr": 0.02232498173838533
+    "stderr": 0.02232498173838533,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9576,7 +10204,9 @@
     "source_sha256": "5f38336ad5b51c97d1957a7571af5e144c0cf14dcc86feb7471bdc585ead2fa3",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/slayer1b-1.08/results.json",
     "status": "measured",
-    "stderr": 0.022187215803029015
+    "stderr": 0.022187215803029015,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9607,7 +10237,9 @@
     "source_sha256": "ee555463cfb6392b3e20b80dcb1666658c4c6d8f3299d193f184cbfa16e1e6d3",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/slayer1b-1.09-k40000/results.json",
     "status": "measured",
-    "stderr": 0.022210326363977382
+    "stderr": 0.022210326363977382,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "pubmedqa",
@@ -9638,7 +10270,9 @@
     "source_sha256": "24d5a027d57bbe2ed8a5293664a64ff1f19a974b0bdd5d7bde7907a0ea487661",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/pubmedqa/slayer1b-1.09-k70000/results.json",
     "status": "measured",
-    "stderr": 0.022261697292270084
+    "stderr": 0.022261697292270084,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -9669,7 +10303,9 @@
     "source_sha256": "54a6244da934b140a12f7bb8000dd232d152275445823a9141ea312cdf8a365a",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/bielik-1.5b-v3/results.json",
     "status": "measured",
-    "stderr": 0.011221086587510792
+    "stderr": 0.011221086587510792,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -9700,7 +10336,9 @@
     "source_sha256": "340a6826e70038fbd6b9e84d5d13c6e62b7375f9b16b463388f4033f7b5e534d",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/bielik-11b-v3-instruct/results.json",
     "status": "measured",
-    "stderr": 0.011311201755613952
+    "stderr": 0.011311201755613952,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -9731,7 +10369,9 @@
     "source_sha256": "fcd3766baa537421547857b7d4c389d6e6136357a73ffeff47e4253bf194ba7a",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/eurollm-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.01114956339673741
+    "stderr": 0.01114956339673741,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -9762,7 +10402,9 @@
     "source_sha256": "4135546a28a556175ddd149140c94d8981655050610d8feeafc1cc8dcacf0707",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/lfm2.5-1.2b-base/results.json",
     "status": "measured",
-    "stderr": 0.010717739912498877
+    "stderr": 0.010717739912498877,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -9793,7 +10435,9 @@
     "source_sha256": "fa231ada1923896b4ddab248b92e7f8a42a521cc64f005a5ae41ca25a080281e",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/lfm3-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.011224050108856505
+    "stderr": 0.011224050108856505,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -9824,7 +10468,9 @@
     "source_sha256": "f5659a19db67aabc98b96ab9f123e284541eed8acd0c4b09984bf6c33ba0febc",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/lfm3-1.7b-base/results.json",
     "status": "measured",
-    "stderr": 0.011267028794185034
+    "stderr": 0.011267028794185034,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -9855,7 +10501,9 @@
     "source_sha256": "9f6b08cec21ae3f706cf413a64d97e04665e296504540183210a7a7435355062",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/pythia-1b-v0/results.json",
     "status": "measured",
-    "stderr": 0.01109575895130819
+    "stderr": 0.01109575895130819,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -9886,7 +10534,9 @@
     "source_sha256": "9cf08431865652e0eaa1de0d4b4c2a68e0fde42adb03b53dff5b28ed7e04ad90",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/qwen3.5-0.8b-base/results.json",
     "status": "measured",
-    "stderr": 0.011163236779234111
+    "stderr": 0.011163236779234111,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -9917,7 +10567,9 @@
     "source_sha256": "4071f36e477aa753a23981d79bbde9f21c5b1c6f6898b71cc15e7249a4dc941c",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/slayer1b-1.00/results.json",
     "status": "measured",
-    "stderr": 0.010846378851128017
+    "stderr": 0.010846378851128017,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -9948,7 +10600,9 @@
     "source_sha256": "f88dff84ded7a82d6885d21c8e234505961223e98db77dd20da6a95898601ff8",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/slayer1b-1.01/results.json",
     "status": "measured",
-    "stderr": 0.01084980935711408
+    "stderr": 0.01084980935711408,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -9979,7 +10633,9 @@
     "source_sha256": "d734fb7aad1561a689b33310041ccd61ce08123ca257d58ed89e13f97791482c",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/slayer1b-1.02/results.json",
     "status": "measured",
-    "stderr": 0.010918764262795597
+    "stderr": 0.010918764262795597,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -10010,7 +10666,9 @@
     "source_sha256": "d7b32d32ef9a6109f8f69922c5421f14d6a2797cf8238223283a681d82218115",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/slayer1b-1.03/results.json",
     "status": "measured",
-    "stderr": 0.010949549114530789
+    "stderr": 0.010949549114530789,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -10041,7 +10699,9 @@
     "source_sha256": "15a139cb8bcd044801b5e11b93e9783e928c1510959ad8548cf0b47128f7b3f5",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/slayer1b-1.04/results.json",
     "status": "measured",
-    "stderr": 0.010981902447137391
+    "stderr": 0.010981902447137391,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -10072,7 +10732,9 @@
     "source_sha256": "c77913e40c6fcda9da362e6ecee4d7d3dab33fe889f8ff70f91166a39bfcd745",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/slayer1b-1.05/results.json",
     "status": "measured",
-    "stderr": 0.011039323714863153
+    "stderr": 0.011039323714863153,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -10103,7 +10765,9 @@
     "source_sha256": "61e38f4bcbf87e5cfbd3ca50005ed94abd0c3381c0a753fad5e4f6736edbfb54",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/slayer1b-1.06/results.json",
     "status": "measured",
-    "stderr": 0.011034098821725876
+    "stderr": 0.011034098821725876,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -10134,7 +10798,9 @@
     "source_sha256": "684416fe56eb3a755aa1c744e4e53f71b42af4d28391d7a10febe3985adeec18",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/slayer1b-1.07-hf/results.json",
     "status": "measured",
-    "stderr": 0.011041917016537773
+    "stderr": 0.011041917016537773,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -10165,7 +10831,9 @@
     "source_sha256": "f91272cd985a3d5e2a01081a64fc2660f5acd47f63e8224338aaf13733b9adc9",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/slayer1b-1.08/results.json",
     "status": "measured",
-    "stderr": 0.011069603691860448
+    "stderr": 0.011069603691860448,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -10196,7 +10864,9 @@
     "source_sha256": "bda881af0a822d6e26552a4fd0c058962f4729f259381f04aa14247d1a165349",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/slayer1b-1.09-k40000/results.json",
     "status": "measured",
-    "stderr": 0.011124710055682972
+    "stderr": 0.011124710055682972,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "social-iqa",
@@ -10227,7 +10897,9 @@
     "source_sha256": "95cc5db5a6ccd198d8956451bee6c89132360bc596c90d4944eff7664916ed98",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/social-iqa/slayer1b-1.09-k70000/results.json",
     "status": "measured",
-    "stderr": 0.011159391894922488
+    "stderr": 0.011159391894922488,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10258,7 +10930,9 @@
     "source_sha256": "76d74983a78edbe8c468f79b584df730b6e06387769713b79956a7565c6727d7",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/bielik-1.5b-v3/results.json",
     "status": "measured",
-    "stderr": 0.010874765617469582
+    "stderr": 0.010874765617469582,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10289,7 +10963,9 @@
     "source_sha256": "966d667fb242dbc871c33b580d96bf5ac2531c058f8c9c5313605f1d5079e0b5",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/bielik-11b-v3-instruct/results.json",
     "status": "measured",
-    "stderr": 0.010966514553470445
+    "stderr": 0.010966514553470445,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10320,7 +10996,9 @@
     "source_sha256": "7ed38de58ecf377db4a22e1089c5d01e2032ee9356aceaa130fcc158b31274a7",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/eurollm-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.013675460834144025
+    "stderr": 0.013675460834144025,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10351,7 +11029,9 @@
     "source_sha256": "dfe8f2ab802152d7786f7141be39bbd8c9dd2b028f33072ff7c9fb54dac3a6e3",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/lfm2.5-1.2b-base/results.json",
     "status": "measured",
-    "stderr": 0.021742176599397128
+    "stderr": 0.021742176599397128,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10382,7 +11062,9 @@
     "source_sha256": "1254147fa560b64e75234a8a2db14a18feddb329f882c9e4c5c2e13fa4801a2c",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/lfm3-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.01515131861301276
+    "stderr": 0.01515131861301276,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10413,7 +11095,9 @@
     "source_sha256": "507b41d976c6936654f4b16cd04e6184344e483d0e28aa9dfe14883f5efcf0bb",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/lfm3-1.7b-base/results.json",
     "status": "measured",
-    "stderr": 0.014210370410695956
+    "stderr": 0.014210370410695956,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10444,7 +11128,9 @@
     "source_sha256": "51530836ffe8a0370e8e69b1528ce0c7ab3591cd00ef54d6f009cd32627c9dc0",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/pythia-1b-v0/results.json",
     "status": "measured",
-    "stderr": 0.013899183224847138
+    "stderr": 0.013899183224847138,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10475,7 +11161,9 @@
     "source_sha256": "e2629e6abcdf6b07e34bbd5c9179fbfa4aeab18501a56b3766fb93ff105f4102",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/qwen3.5-0.8b-base/results.json",
     "status": "measured",
-    "stderr": 0.013005783705040417
+    "stderr": 0.013005783705040417,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10506,7 +11194,9 @@
     "source_sha256": "9b5ae2bfc33b84841b3882fd79b45ef79ff32ccb498616372f0b01919b2f5660",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/slayer1b-1.00/results.json",
     "status": "measured",
-    "stderr": 0.01940607033275314
+    "stderr": 0.01940607033275314,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10537,7 +11227,9 @@
     "source_sha256": "0c551e7ee207d04c5eb19a6ef080e5b04b5e40faefb89d0950f015216305cbf9",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/slayer1b-1.01/results.json",
     "status": "measured",
-    "stderr": 0.01780712748322476
+    "stderr": 0.01780712748322476,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10568,7 +11260,9 @@
     "source_sha256": "f5aa2c50cc35bb2752cc478e1bf71a70f84ab8e10613fede150d7f9734f8da26",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/slayer1b-1.02/results.json",
     "status": "measured",
-    "stderr": 0.016800837150187778
+    "stderr": 0.016800837150187778,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10599,7 +11293,9 @@
     "source_sha256": "b8a3d83e712f798612903e998d9706853af93c2e5e7bc009e194ca650507e77b",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/slayer1b-1.03/results.json",
     "status": "measured",
-    "stderr": 0.016800874985465206
+    "stderr": 0.016800874985465206,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10630,7 +11326,9 @@
     "source_sha256": "7fc0108c7804b8a0598a5d0d4c71a760a30d69d5883537875d68b34530ef07c1",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/slayer1b-1.04/results.json",
     "status": "measured",
-    "stderr": 0.01626809939863422
+    "stderr": 0.01626809939863422,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10661,7 +11359,9 @@
     "source_sha256": "56ad37e810bb6436066ecde3b211b2454ff96c2a01fd36a6f6fae88a9c550c09",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/slayer1b-1.05/results.json",
     "status": "measured",
-    "stderr": 0.01605201762758208
+    "stderr": 0.01605201762758208,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10692,7 +11392,9 @@
     "source_sha256": "29ab54f9907a1f70db7e7f518832e34b277afa0383afb470f78761b27d00c2d1",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/slayer1b-1.06/results.json",
     "status": "measured",
-    "stderr": 0.01619043945617236
+    "stderr": 0.01619043945617236,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10723,7 +11425,9 @@
     "source_sha256": "ab678c57a8547521a1279a6c72c05c502d59a53fefeaedeedba9511a592ed65d",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/slayer1b-1.07-hf/results.json",
     "status": "measured",
-    "stderr": 0.014705540653698657
+    "stderr": 0.014705540653698657,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10754,7 +11458,9 @@
     "source_sha256": "3b8cbcff35e1712460ae772e251ff1ad00088115179901df83788e0cc9c0ec64",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/slayer1b-1.08/results.json",
     "status": "measured",
-    "stderr": 0.01491670759964611
+    "stderr": 0.01491670759964611,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10785,7 +11491,9 @@
     "source_sha256": "e469a730102461030125af9ec89b653627b051c738bb9ffc102f7d1652601b57",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/slayer1b-1.09-k40000/results.json",
     "status": "measured",
-    "stderr": 0.015611197655273919
+    "stderr": 0.015611197655273919,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wikitext-2",
@@ -10816,7 +11524,9 @@
     "source_sha256": "43343072eede07f353ed546453c972f563d2bfec3a65fc439896c0f6fbfcc511",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/slayer1b-1.09-k70000/results.json",
     "status": "measured",
-    "stderr": 0.014710420488791455
+    "stderr": 0.014710420488791455,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -10847,7 +11557,9 @@
     "source_sha256": "962c5493e69781c4444ff5f2b5154c65467612bb4fe9cb9baa0539c31f06fb1a",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/bielik-1.5b-v3/results.json",
     "status": "measured",
-    "stderr": 0.012854954362406855
+    "stderr": 0.012854954362406855,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -10878,7 +11590,9 @@
     "source_sha256": "5217809b214b6af6e048d1155b3ca195934809e7d23c552632d93b697bd81e90",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/bielik-11b-v3-instruct/results.json",
     "status": "measured",
-    "stderr": 0.012362093242230653
+    "stderr": 0.012362093242230653,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -10909,7 +11623,9 @@
     "source_sha256": "f8528039d4ee6136c618c8f1c52ae37d6720cf4c8e8c5fa1777b2133bac22b6c",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/eurollm-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.012690563326248768
+    "stderr": 0.012690563326248768,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -10940,7 +11656,9 @@
     "source_sha256": "df38f82605e83bfb9fc9d40890cf1926037eeee25d47d0ac4181170998712314",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/lfm2.5-1.2b-base/results.json",
     "status": "measured",
-    "stderr": 0.012640714543100937
+    "stderr": 0.012640714543100937,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -10971,7 +11689,9 @@
     "source_sha256": "c00c0da3cda91e06fcbfc0b7930736ba2c0f3f90a5db4c551546577defcb1d33",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/lfm3-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.013126738417375473
+    "stderr": 0.013126738417375473,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -11002,7 +11722,9 @@
     "source_sha256": "05898e59f5a77d2720f4d4f506cfecae61e9756a11908345a5b95a9050c1aaab",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/lfm3-1.7b-base/results.json",
     "status": "measured",
-    "stderr": 0.013217049144626757
+    "stderr": 0.013217049144626757,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -11033,7 +11755,9 @@
     "source_sha256": "0c1103382d0ae15183dc601787383e08b83092abb56fecd6e490ed75faef128c",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/pythia-1b-v0/results.json",
     "status": "measured",
-    "stderr": 0.012547695078394582
+    "stderr": 0.012547695078394582,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -11064,7 +11788,9 @@
     "source_sha256": "31b33e6490c2fa00ecbeb1cb56d5f94115bf98ede65d676172ab248744c2ef7d",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/qwen3.5-0.8b-base/results.json",
     "status": "measured",
-    "stderr": 0.012937231695832475
+    "stderr": 0.012937231695832475,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -11095,7 +11821,9 @@
     "source_sha256": "1abcabd822167959c973dc1e141ed9621fde8274e2b1e1633a8b1ece4472c219",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/slayer1b-1.00/results.json",
     "status": "measured",
-    "stderr": 0.012698386664432135
+    "stderr": 0.012698386664432135,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -11126,7 +11854,9 @@
     "source_sha256": "49709f569c5517af1edf749def7748be16ce33bdd52e46b9c85daea6b32e8ecd",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/slayer1b-1.01/results.json",
     "status": "measured",
-    "stderr": 0.01260659656516715
+    "stderr": 0.01260659656516715,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -11157,7 +11887,9 @@
     "source_sha256": "07edf7c2ee942e78eb2c00698f85b8153bc62598f6c18be89c2200b49a0621bb",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/slayer1b-1.02/results.json",
     "status": "measured",
-    "stderr": 0.012493973237331943
+    "stderr": 0.012493973237331943,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -11188,7 +11920,9 @@
     "source_sha256": "349c64f508aa4b665a559df5d0056c24b0b1727572ce74dcd75953c13a140a6d",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/slayer1b-1.03/results.json",
     "status": "measured",
-    "stderr": 0.012923415314508345
+    "stderr": 0.012923415314508345,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -11219,7 +11953,9 @@
     "source_sha256": "6d6314dd3ece7092ef3b41b30ca9138f945bbdb367a55f038267bb8251ebdcec",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/slayer1b-1.04/results.json",
     "status": "measured",
-    "stderr": 0.012835457761515765
+    "stderr": 0.012835457761515765,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -11250,7 +11986,9 @@
     "source_sha256": "31e0deb8bacb7ffa94737bbd322cc3290af68e192e2f68a01d26e4965ac6d52c",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/slayer1b-1.05/results.json",
     "status": "measured",
-    "stderr": 0.01240134212125807
+    "stderr": 0.01240134212125807,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -11281,7 +12019,9 @@
     "source_sha256": "b110d2c39c85ef144ba9eb13e7ac0b0eac478c273d2330c6f083820ad9883199",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/slayer1b-1.06/results.json",
     "status": "measured",
-    "stderr": 0.012206516266653469
+    "stderr": 0.012206516266653469,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -11312,7 +12052,9 @@
     "source_sha256": "76c72532ff58ee373df9637a1561bc1f9a58c4bea33adc79b65fd9fcb73bbce0",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/slayer1b-1.07-hf/results.json",
     "status": "measured",
-    "stderr": 0.012908027101498526
+    "stderr": 0.012908027101498526,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -11343,7 +12085,9 @@
     "source_sha256": "af21ce8a2a42a3f7bb574fc24d824dbb270235559ecc190518ff59ec46d9bfc2",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/slayer1b-1.08/results.json",
     "status": "measured",
-    "stderr": 0.012674263949893417
+    "stderr": 0.012674263949893417,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -11374,7 +12118,9 @@
     "source_sha256": "00dc2847e609e9f3d155ee216043beb01c5977976a035f0fe7d44897ed865378",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/slayer1b-1.09-k40000/results.json",
     "status": "measured",
-    "stderr": 0.012809845543149456
+    "stderr": 0.012809845543149456,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "winogrande",
@@ -11405,7 +12151,9 @@
     "source_sha256": "44a3d7adb7183c8b6ebbd6ec965fa114788c0b60d9d06d56a63a32e68f0c2646",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/winogrande/slayer1b-1.09-k70000/results.json",
     "status": "measured",
-    "stderr": 0.012876476638838954
+    "stderr": 0.012876476638838954,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11436,7 +12184,9 @@
     "source_sha256": "33043abf13e56578cc4daf8c3fbaff2bf4ec4c2d3ddce71b86cfedfa07283dd1",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/bielik-1.5b-v3/results.json",
     "status": "measured",
-    "stderr": 0.02429355983788547
+    "stderr": 0.02429355983788547,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11467,7 +12217,9 @@
     "source_sha256": "622bc06e860b5cb62fe84627b53b67fa34b14eaf7c658e2efbe1eda1955aa87f",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/bielik-11b-v3-instruct/results.json",
     "status": "measured",
-    "stderr": 0.024403167107009616
+    "stderr": 0.024403167107009616,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11498,7 +12250,9 @@
     "source_sha256": "c7a9a99de72e00f3bdb28675a67c1e81d2c98ff3aa5cf30f9882e59fba716b6c",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/eurollm-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.02626731754276
+    "stderr": 0.02626731754276,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11529,7 +12283,9 @@
     "source_sha256": "9ee8de6ff277a233722e169f24839b9a8393490f9a90aca495539f562600e74b",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/lfm2.5-1.2b-base/results.json",
     "status": "measured",
-    "stderr": 0.01883590509949138
+    "stderr": 0.01883590509949138,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11560,7 +12316,9 @@
     "source_sha256": "6c9243360bdcac81a9f056168a1dbd60c1ca8b11d3d898851bed5b5fdec12a76",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/lfm3-1.7b/results.json",
     "status": "measured",
-    "stderr": 0.025412334545955862
+    "stderr": 0.025412334545955862,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11591,7 +12349,9 @@
     "source_sha256": "795610d486acb1474d156e1e825fbbba745bd4baf897be01651d6094395edb9b",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/lfm3-1.7b-base/results.json",
     "status": "measured",
-    "stderr": 0.024160817767219362
+    "stderr": 0.024160817767219362,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11622,7 +12382,9 @@
     "source_sha256": "68b59f4c070ed988d1edd4202c2c9853eddeee1f6bbd378d10dc16b4ba0341cd",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/pythia-1b-v0/results.json",
     "status": "measured",
-    "stderr": 0.02108219545984936
+    "stderr": 0.02108219545984936,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11653,7 +12415,9 @@
     "source_sha256": "2a82bc9607121eaf7ac416a977f8d8c8a97d548a9aaaf56ef451ecf3bcc8acd8",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/qwen3.5-0.8b-base/results.json",
     "status": "measured",
-    "stderr": 0.023265012999361127
+    "stderr": 0.023265012999361127,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11684,7 +12448,9 @@
     "source_sha256": "007d1dffd7d182ea7769b373f970dffa6ccfc0d34c88cdb46237a6a3ad3151b4",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/slayer1b-1.00/results.json",
     "status": "measured",
-    "stderr": 0.020355105871743953
+    "stderr": 0.020355105871743953,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11715,7 +12481,9 @@
     "source_sha256": "395895e0d0b4db91b3c863f2b65dca1adebeb75fbac750ae9d2f0d58ff169040",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/slayer1b-1.01/results.json",
     "status": "measured",
-    "stderr": 0.021020523190168852
+    "stderr": 0.021020523190168852,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11746,7 +12514,9 @@
     "source_sha256": "e1965e6263702b79a6fd2635afeba07b026061c21ed228057518737fae9420a9",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/slayer1b-1.02/results.json",
     "status": "measured",
-    "stderr": 0.02193446460832191
+    "stderr": 0.02193446460832191,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11777,7 +12547,9 @@
     "source_sha256": "5cccfaa29f375bc844107af594213d50e4dda33d7d945e19a30e7b030cda556d",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/slayer1b-1.03/results.json",
     "status": "measured",
-    "stderr": 0.021786838060812143
+    "stderr": 0.021786838060812143,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11808,7 +12580,9 @@
     "source_sha256": "2e2aa37ecaf98a5b54b6962df4acb997b383ca01f68689df8c15ba1a46554696",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/slayer1b-1.04/results.json",
     "status": "measured",
-    "stderr": 0.02247153285671748
+    "stderr": 0.02247153285671748,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11839,7 +12613,9 @@
     "source_sha256": "433d211e7d0ead396364336b74ac8c575f113352eba7009bb7fef9376cbf8b53",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/slayer1b-1.05/results.json",
     "status": "measured",
-    "stderr": 0.022173499715316413
+    "stderr": 0.022173499715316413,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11870,7 +12646,9 @@
     "source_sha256": "d896d7588e2c6ea781d791f4fdcf12c500d1173adb9a624e51c43553e2bc9cbd",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/slayer1b-1.06/results.json",
     "status": "measured",
-    "stderr": 0.020087888471605465
+    "stderr": 0.020087888471605465,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11901,7 +12679,9 @@
     "source_sha256": "f95a3f05dc3464714c7757788312949f39fe0ec83b9b03ce82711de78e6a98f5",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/slayer1b-1.07-hf/results.json",
     "status": "measured",
-    "stderr": 0.02055064451949619
+    "stderr": 0.02055064451949619,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11932,7 +12712,9 @@
     "source_sha256": "5b837e6dbee777af84cb839e7c91b2fe873ad7384ba6e39b15d98fbad7724e4f",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/slayer1b-1.08/results.json",
     "status": "measured",
-    "stderr": 0.022063502677681406
+    "stderr": 0.022063502677681406,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11963,7 +12745,9 @@
     "source_sha256": "6e1f18f2ab2ab74582f227595d9ac82c6104d088928f8632d7dc7edad1e62bfa",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/slayer1b-1.09-k40000/results.json",
     "status": "measured",
-    "stderr": 0.024114424972370388
+    "stderr": 0.024114424972370388,
+    "submitted_by": "",
+    "verification": ""
   },
   {
     "benchmark": "wsc273",
@@ -11994,6 +12778,8 @@
     "source_sha256": "c78fdf717fd83ff1200423272c9e9ec6d037c9e34c4af8fe84e14443813bae31",
     "source_url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wsc273/slayer1b-1.09-k70000/results.json",
     "status": "measured",
-    "stderr": 0.022587677939685382
+    "stderr": 0.022587677939685382,
+    "submitted_by": "",
+    "verification": ""
   }
 ]
