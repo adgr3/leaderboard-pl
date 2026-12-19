@@ -42,3 +42,22 @@ def test_do_sprawdzenia():
 
 def test_znikniety_jest_tylko_zglaszany():
     assert por([], {"a": wpis()}, ["ifeval|bielik-x"])[2] == ["ifeval|bielik-x"]
+
+
+def test_oczekujacy_pr_zastapiony_po_scaleniu():
+    oczek = wpis(source={"pr_status": "open (czeka na zatwierdzenie w zespole Bench)"})
+    nowe, zmienione, _, _ = por([wiersz()], {"a": oczek})
+    assert not nowe and [f for f, _, _ in zmienione] == ["a"]
+
+
+def test_scalony_pr_zostaje_bez_zmian():
+    assert por([wiersz()], {"a": wpis(source={"pr_status": "merged (#313)"})}) == ([], [], [], [])
+
+
+def test_po_scaleniu_zapis_bez_dubli():
+    oczek = wpis(source={"pr_status": "open (czeka na zatwierdzenie w zespole Bench)"})
+    usun, zapis = sb.zaplanuj_zapis([("a", wiersz(), "IFEval")], [], {"a": oczek})
+    assert usun == ["a"] and len(zapis) == 1 and zapis[0][0] != "a"
+    nazwa = sb.nazwa_pliku(wiersz(), "IFEval")
+    usun, zapis = sb.zaplanuj_zapis([("a", wiersz(), "IFEval")], [], {"a": oczek, nazwa: wpis()})
+    assert usun == ["a"] and not zapis

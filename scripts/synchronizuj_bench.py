@@ -46,6 +46,38 @@ def uwagi(wiersz):
     return wiersz.get("review_notes") or [f"review flag: {wiersz['review_flag']}"]
 
 
+def czy_oczekuje_na_merge(r):
+    """Wpis z otwartego PR zespołu Bench: po scaleniu zastępujemy go oficjalnym."""
+    status = (r.get("source") or {}).get("pr_status") or ""
+    return bool(status) and not status.startswith("merged")
+
+
+def nazwa_pliku(wiersz, benchmark):
+    return "__".join(sanitize(x) for x in (wiersz["model"], benchmark, wiersz["metric"], wiersz.get("variant") or "default")) + ".json"
+
+
+def zaplanuj_zapis(zmienione, nowe, wpisy):
+    """(pliki do usunięcia, (nazwa, wiersz, benchmark) do zapisu) - bez dubli."""
+    usun, zapis = [], []
+    for f, w, b in zmienione:
+        if czy_oczekuje_na_merge(wpisy[f]):
+            usun.append(f)
+            nazwa = nazwa_pliku(w, b)
+            if nazwa in wpisy and nazwa not in usun:
+                continue
+            zapis.append((nazwa, w, b))
+        else:
+            zapis.append((f, w, b))
+    istniejace = set(wpisy) - set(usun)
+    for w, b in nowe:
+        nazwa = nazwa_pliku(w, b)
+        if nazwa in istniejace:
+            raise SystemExit(f"{nazwa} już istnieje, nie nadpisuję")
+        istniejace.add(nazwa)
+        zapis.append((nazwa, w, b))
+    return usun, zapis
+
+
 def wpis_z_wiersza(wiersz, benchmark, commit, pobierz):
     sciezka = urllib.parse.quote(wiersz["source"], safe="/")
     tresc = pobierz(f"https://raw.githubusercontent.com/{REPO}/{commit}/{sciezka}")
@@ -81,6 +113,9 @@ def porownaj(wiersze, wpisy, nazwy, opisane, poprzednie=()):
             continue
         grupa = {f: r for f, r in wpisy.items() if r["benchmark"] == b and r["model"] == w["model"]}
         if any(ten_sam(r, w) for r in grupa.values()):
+            oczekujace = [f for f, r in grupa.items() if czy_oczekuje_na_merge(r)]
+            if oczekujace:
+                zmienione.append((oczekujace[0], w, b))
             continue
         blizniak = [r for r in wpisy.values() if r["benchmark"] == b and r["model"] != w["model"] and ten_sam(r, w)
                     and r.get("n") == w.get("n") and r["family"] == family_for_model(w["model"])]
@@ -116,17 +151,17 @@ def main():
     for w, b in nowe:
         linie.append(f"- nowy: {b} / {w['model']}: {w['value']}")
     for f, w, b in zmienione:
-        linie.append(f"- zmieniony: {b} / {w['model']}: {wpisy[f]['score']} → {w['value']}")
+        if czy_oczekuje_na_merge(wpisy[f]):
+            linie.append(f"- zastąpiony po scaleniu PR: {b} / {w['model']}: {wpisy[f]['score']} → {w['value']}")
+        else:
+            linie.append(f"- zmieniony: {b} / {w['model']}: {wpisy[f]['score']} → {w['value']}")
     linie += [f"- zniknął u zespołu Bench, u nas został: {k.replace('|', ' / ')}" for k in zniknely]
     linie += [f"- do sprawdzenia: {s}" for s in nowe_uwagi]
     if not a.na_sucho:
-        do_zapisu = [(f, w, b) for f, w, b in zmienione]
-        for w, b in nowe:
-            nazwa = "__".join(sanitize(x) for x in (w["model"], b, w["metric"], w.get("variant") or "default")) + ".json"
-            if nazwa in wpisy:
-                raise SystemExit(f"{nazwa} już istnieje, nie nadpisuję")
-            do_zapisu.append((nazwa, w, b))
+        do_usuniecia, do_zapisu = zaplanuj_zapis(zmienione, nowe, wpisy)
         rekordy = [(f, wpis_z_wiersza(w, b, commit, pobierz)) for f, w, b in do_zapisu]  # najpierw wszystko pobierz
+        for f in do_usuniecia:
+            (WYNIKI / f).unlink()
         for f, r in rekordy:
             (WYNIKI / f).write_text(json.dumps(r, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
         nowy_stan = {"wyniki": sorted(klucz(w) for w in wiersze), "znane_uwagi": sorted(sprawdz)}

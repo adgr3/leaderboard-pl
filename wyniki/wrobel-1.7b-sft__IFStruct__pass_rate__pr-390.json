@@ -1,0 +1,62 @@
+{
+  "benchmark": "IFStruct",
+  "benchmark_version": "https://huggingface.co/datasets/LiquidAI/ifstruct-v1.0 @ 2e342ca5f2673fb1287411fdbadcdfde82b35682",
+  "ci95": null,
+  "comparable_to_reference": {
+    "comparable": true,
+    "reason": "measured by Bench Team contributors in slayerlabs/benchmarks-fabryka-ai; reproduced here with link"
+  },
+  "contributors": [
+    {
+      "login": "PiotrStyla",
+      "sha": "9c9921185a2e664fb484895388e0f1a21c4fcf4b"
+    }
+  ],
+  "data_revision": "https://huggingface.co/datasets/LiquidAI/ifstruct-v1.0 @ 2e342ca5f2673fb1287411fdbadcdfde82b35682",
+  "date": "2026-12-19",
+  "deviations": [
+    "see README.md, Deviations"
+  ],
+  "family": "Slayer",
+  "harness": "https://github.com/Liquid4All/ifstruct @ 73e03a6d3a8508357ba430675a106d4887abedf3 (ifstruct-eval)",
+  "judge": null,
+  "measured_by": "bench-team",
+  "metric": "pass_rate",
+  "model": "wrobel-1.7b-sft",
+  "model_revision": "8ad9e71",
+  "n": 2000,
+  "n_empty": null,
+  "n_overflow": null,
+  "null_reason": null,
+  "provenance_extra": {
+    "pr_author": "PiotrStyla",
+    "pr_fork": "PiotrStyla/benchmarks-fabryka-ai",
+    "pr_head_sha": "9c9921185a2e664fb484895388e0f1a21c4fcf4b",
+    "source_type": "bench-pr"
+  },
+  "scale": "percent",
+  "score": 30.6,
+  "settings": {
+    "max_tokens_per_turn": 4096,
+    "max_turns": 1,
+    "repetition_penalty": 1.05,
+    "temperature": 0,
+    "trials": 1,
+    "variant": "PR #390"
+  },
+  "source": {
+    "commit": "9c9921185a2e664fb484895388e0f1a21c4fcf4b",
+    "path": "research/benchmarks/ifstruct/results/wrobel-1.7b-sft.json",
+    "pr": {
+      "number": 390,
+      "url": "https://github.com/slayerlabs/benchmarks-fabryka-ai/pull/390"
+    },
+    "pr_status": "open (czeka na zatwierdzenie w zespole Bench)",
+    "repo": "slayerlabs/benchmarks-fabryka-ai",
+    "sha256": "d1d5809af033639578c7f8430ac975273a0763cfd8df16dd7b8584d0fef0c468",
+    "url": "https://github.com/PiotrStyla/benchmarks-fabryka-ai/blob/9c9921185a2e664fb484895388e0f1a21c4fcf4b/research/benchmarks/ifstruct/results/wrobel-1.7b-sft.json"
+  },
+  "status": "measured",
+  "stderr": 1.03,
+  "subset": null
+}

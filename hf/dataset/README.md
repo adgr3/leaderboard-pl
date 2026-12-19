@@ -30,13 +30,13 @@ Wyniki testów polskich i otwartych modeli językowych w jednej tabeli. Każdy w
 
 | | |
 |---|---:|
-| Wiersze / rows | 401 |
-| Zmierzone / measured | 390 |
+| Wiersze / rows | 404 |
+| Zmierzone / measured | 393 |
 | Jawne braki z powodem / explicit nulls with a reason | 11 |
 | Benchmarki / benchmarks | 46 |
-| Modele, warianty i tokenizery / models, variants and tokenizers | 57 |
+| Modele, warianty i tokenizery / models, variants and tokenizers | 58 |
 
-Najnowszy wynik / latest result: 2026-11-29.
+Najnowszy wynik / latest result: 2026-12-19.
 
 ## Jak użyć / usage
 

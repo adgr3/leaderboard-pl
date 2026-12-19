@@ -44,7 +44,7 @@ def family_for_model(model):
     if "token" in m or "fertility" in m:
         # tokenizer rows handled separately by benchmark, but keep fallback
         pass
-    if m.startswith("slayer"):
+    if m.startswith("slayer") or m.startswith("wrobel"):
         return "Slayer"
     if m.startswith("bielik"):
         return "Bielik"

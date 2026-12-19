@@ -3,8 +3,8 @@
 > **PL:** Publiczny, generowany leaderboard wyników benchmarków modeli.  
 > **EN:** Public, generated leaderboard of model benchmark results.
 
-Modele: **57** · Benchmarki: **46** · Rekordy: **401** (measured: 390, null: 11) · Wyniki liczbowe: **390**  
-Najnowszy rekord: **2026-11-29** · Dane SHA-256: `0bfaac34a41a60bb4ba31457dc5a7c1521da5cfeff107a2d8c7a4aa7c2c2e9bf`
+Modele: **58** · Benchmarki: **46** · Rekordy: **404** (measured: 393, null: 11) · Wyniki liczbowe: **393**  
+Najnowszy rekord: **2026-12-19** · Dane SHA-256: `06bee62049b2c11fd2122ed5dcd72e9e7d81e0ec40b8efd58171de82cd6ef588`
 
 Linki: [Hugging Face Space](https://huggingface.co/spaces/SlayerLab/leaderboard-pl) · [Hugging Face Dataset](https://huggingface.co/datasets/adegier/leaderboard-pl-results) · [Metodologia](METODOLOGIA.md) · [Pełne rekordy](docs/wszystkie_rekordy.md)
 
@@ -196,6 +196,7 @@ Język: en · Metryka: `prompt_level_strict_acc` (↑ wyżej lepiej) · n=300
 | lfm3-1.7b | prompt_level_strict_acc | 72.3% ± 2.6% | 300 |  | own vLLM, card settings | [lfm3-1.7b.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/ifbench/results/lfm3-1.7b.json) | — |
 | bielik-11b-v3.1-vllm | prompt_level_strict_acc | 18.3% ± 2.2% | 300 | † | — | [bielik-11b-v3.1-vllm.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifbench/results/bielik-11b-v3.1-vllm.json) | see README.md, Deviations |
 | bielik-11b-v3.1-vllm-t0.3 | prompt_level_strict_acc | 18.0% ± 2.2% | 300 |  | own vLLM, chat template, own sampling (temperature 0.3) | [bielik-11b-v3.1-vllm-t0.3.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/ifbench/results/bielik-11b-v3.1-vllm-t0.3.json) | — |
+| wrobel-1.7b-sft | prompt_level_strict_acc | 13.7% ± 2.0% | 300 | † | PR #390 | [wrobel-1.7b-sft.json](https://github.com/PiotrStyla/benchmarks-fabryka-ai/blob/9c9921185a2e664fb484895388e0f1a21c4fcf4b/research/benchmarks/ifbench/results/wrobel-1.7b-sft.json) | see README.md, Deviations |
 | slayer1b-60000 | prompt_level_strict_acc | 8.3% ± 1.6% | 300 | † | — | [slayer1b-60000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifbench/results/slayer1b-60000.json) | see README.md, Deviations |
 
 ![IFBench prompt_level_strict_acc](docs/wykresy/IFBench__prompt_level_strict_acc.svg)
@@ -231,6 +232,7 @@ Język: en · Metryka: `prompt_level_strict_acc` (↑ wyżej lepiej) · n=541
 | Model | Metryka | Wynik | n | Flagi | Ustawienia | Źródło | Odstępstwa |
 |---|---|---|---|---|---|---|---|
 | lfm3-1.7b | prompt_level_strict_acc | 94.6% ± 1.0% | 541 | † | own vLLM, card settings, reasoning on | [lfm3-1.7b.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/lfm3-1.7b.json) | see README.md, Deviations |
+| wrobel-1.7b-sft | prompt_level_strict_acc | 66.5% ± 2.0% | 541 | † | PR #390 | [wrobel-1.7b-sft.json](https://github.com/PiotrStyla/benchmarks-fabryka-ai/blob/9c9921185a2e664fb484895388e0f1a21c4fcf4b/research/benchmarks/ifeval/results/wrobel-1.7b-sft.json) | see README.md, Deviations |
 | bielik-11b-v3.1-vllm | prompt_level_strict_acc | 60.6% ± 2.1% | 541 |  | own vLLM, chat template, sampled | [bielik-11b-v3.1-vllm.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/bielik-11b-v3.1-vllm.json) | — |
 | bielik-11b-v3.1-vllm-t0.3 | prompt_level_strict_acc | 60.3% ± 2.1% | 541 |  | own vLLM, chat template, own sampling (temperature 0.3) | [bielik-11b-v3.1-vllm-t0.3.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/ifeval/results/bielik-11b-v3.1-vllm-t0.3.json) | — |
 | bielik-11b-v3.1-vllm-no-provider | prompt_level_strict_acc | 57.3% ± 2.1% | 541 |  | own vLLM, no provider system prompt | [bielik-11b-v3.1-vllm-no-provider.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifeval/results/bielik-11b-v3.1-vllm-no-provider.json) | — |
@@ -273,6 +275,7 @@ Język: en · Metryka: `pass_rate` (↑ wyżej lepiej) · n=2000
 | lfm3-1.7b | pass_rate | 93.8% ± 0.5% | 2000 |  | own vLLM, card settings | [lfm3-1.7b.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/ifstruct/results/lfm3-1.7b.json) | — |
 | bielik-11b-v3.1-vllm-t0.3 | pass_rate | 32.1% ± 1.0% | 2000 |  | own vLLM, chat template, own sampling (temperature 0.3) | [bielik-11b-v3.1-vllm-t0.3.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/3e27f7a089c3738dbaca8ead7bc234436f6c861b/research/benchmarks/ifstruct/results/bielik-11b-v3.1-vllm-t0.3.json) | — |
 | bielik-11b-v3.1-vllm | pass_rate | 30.9% ± 1.0% | 2000 | † | — | [bielik-11b-v3.1-vllm.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifstruct/results/bielik-11b-v3.1-vllm.json) | see README.md, Deviations |
+| wrobel-1.7b-sft | pass_rate | 30.6% ± 1.0% | 2000 | † | PR #390 | [wrobel-1.7b-sft.json](https://github.com/PiotrStyla/benchmarks-fabryka-ai/blob/9c9921185a2e664fb484895388e0f1a21c4fcf4b/research/benchmarks/ifstruct/results/wrobel-1.7b-sft.json) | see README.md, Deviations |
 | slayer1b-60000 | pass_rate | 0.0% | 2000 | † | — | [slayer1b-60000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifstruct/results/slayer1b-60000.json) | see README.md, Deviations |
 
 ![IFStruct pass_rate](docs/wykresy/IFStruct__pass_rate.svg)
@@ -1393,6 +1396,9 @@ Kompresja tokenizera na korpusie held-out: średnia liczba bajtów UTF-8 na toke
 - [bench-team] slayer1b-60000 / IFBench / prompt_level_strict_acc: see README.md, Deviations ([slayer1b-60000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifbench/results/slayer1b-60000.json))
 - [bench-team] slayer1b-60000 / IFStruct / pass_rate: see README.md, Deviations ([slayer1b-60000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/ifstruct/results/slayer1b-60000.json))
 - [bench-team] slayer1b-60000 / Multi-IF / mean over 3 turns of all-languages overall: run stopped after 2 of 3 turns (compute budget); turn 3 ran at about 10 conversations per minute; null: run stopped after 2 of 3 turns (compute budget); turn 3 ran at about 10 conversations per minute ([slayer1b-60000.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/api-benchmarks/multi-if/results/slayer1b-60000.json))
+- [bench-team] wrobel-1.7b-sft / IFBench / prompt_level_strict_acc: see README.md, Deviations ([wrobel-1.7b-sft.json](https://github.com/PiotrStyla/benchmarks-fabryka-ai/blob/9c9921185a2e664fb484895388e0f1a21c4fcf4b/research/benchmarks/ifbench/results/wrobel-1.7b-sft.json))
+- [bench-team] wrobel-1.7b-sft / IFEval / prompt_level_strict_acc: see README.md, Deviations ([wrobel-1.7b-sft.json](https://github.com/PiotrStyla/benchmarks-fabryka-ai/blob/9c9921185a2e664fb484895388e0f1a21c4fcf4b/research/benchmarks/ifeval/results/wrobel-1.7b-sft.json))
+- [bench-team] wrobel-1.7b-sft / IFStruct / pass_rate: see README.md, Deviations ([wrobel-1.7b-sft.json](https://github.com/PiotrStyla/benchmarks-fabryka-ai/blob/9c9921185a2e664fb484895388e0f1a21c4fcf4b/research/benchmarks/ifstruct/results/wrobel-1.7b-sft.json))
 - [model-card] LFM3-1.7B / Claw-Eval General (EN) / pass^3 (percent): Model card value, not measured by this project; Full 161-task general set, official harness/judge (gemini-3-flash), greedy, 3 trials per task; not comparable: value from model card/reference; not measured by this project; full 161-task general set with official judge (gemini-3-flash), different from Bielik 83-task EN subset judged by Claude Sonnet 5.5 ([README.md](https://huggingface.co/LiquidAI/LFM3-1.7B))
 
 ## Metodologia skrótem / Methodology summary
@@ -1413,9 +1419,9 @@ Najprościej: [wypełnij formularz](https://github.com/adgr3/leaderboard-pl/issu
 
 ## Stopka
 
-- Najnowszy rekord: 2026-11-29
-- SHA-256 danych (`wyniki/*.json`): `0bfaac34a41a60bb4ba31457dc5a7c1521da5cfeff107a2d8c7a4aa7c2c2e9bf`
-- Rekordy per measured_by: {'adgr3': 43, 'bench-team': 357, 'model-card': 1} (adgr3: 43)
+- Najnowszy rekord: 2026-12-19
+- SHA-256 danych (`wyniki/*.json`): `06bee62049b2c11fd2122ed5dcd72e9e7d81e0ec40b8efd58171de82cd6ef588`
+- Rekordy per measured_by: {'adgr3': 43, 'bench-team': 360, 'model-card': 1} (adgr3: 43)
 - Modele w rankingu g??wnym (komplet 15/15): 16 / 19
 - Licencja: kod MIT. Nasze pomiary (`measured_by=adgr3`): CC-BY-4.0. Wyniki zespołu Bench (`measured_by=bench-team`): własność ich autorów w `slayerlabs/benchmarks-fabryka-ai` (repo bez pliku licencji), przytoczone z linkami do źródła; nie są objęte licencją tego zbioru. Wartości z kart modeli: według kart. Wyniki zespołu Bench pochodzą z otwartego repo slayerlabs/benchmarks-fabryka-ai; zachęcamy do zajrzenia do źródeł.
 - Pełna lista: [docs/wszystkie_rekordy.md](docs/wszystkie_rekordy.md)
