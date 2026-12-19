@@ -71,6 +71,21 @@ def test_zle_zgloszenia(pole, wartosc):
     assert "poprawek" in z.komentarz(r, bledy)
 
 
+@pytest.mark.parametrize("zmiany", [
+    {"Skala wyniku": "inna liczba", "Wynik": "1000000000000000000"},
+    {"Błąd standardowy": "150"},
+    {"Skala wyniku": "ułamek (0-1)", "Wynik": "0,5", "Błąd standardowy": "2"},
+])
+def test_liczby_poza_sensownym_zakresem(zmiany):
+    r, bledy = zbuduj(**zmiany)
+    assert r is None and len(bledy) == 1
+
+
+def test_inna_liczba_ujemna_jest_ok():
+    r, bledy = zbuduj(**{"Skala wyniku": "inna liczba", "Wynik": "-5"})
+    assert not bledy and r["score"] == -5
+
+
 @pytest.mark.parametrize("url,repo", [
     ("https://huggingface.co/x/y/blob/main/a.json", "huggingface:x/y"),
     ("https://huggingface.co/datasets/x/y/resolve/main/b/a.json", "huggingface:datasets/x/y"),

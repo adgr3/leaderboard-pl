@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parents[1]
 REPO = "adgr3/leaderboard-pl"
 LIMIT = 50 * 1024 * 1024
 SKALE = {"procent (0-100)": "percent", "ułamek (0-1)": "fraction", "inna liczba": "raw"}
+LIMITY = {"percent": 100, "fraction": 1, "raw": 10**6}
 ZNACZNIK = "### Link do pełnych wyników"
 
 
@@ -161,11 +162,16 @@ def zbuduj(body, login, numer, dzis=None, pobierz=pobierz):
     wez("Odstępstwa od standardowego pomiaru", czysty, False)
     wez("Związek z modelem", lambda t: czysty(t, 120))
     if "Wynik" in w and "Skala wyniku" in w:
-        gora = {"percent": 100, "fraction": 1}.get(w["Skala wyniku"])
-        if gora and not 0 <= w["Wynik"] <= gora:
-            bledy.append(f"Wynik nie mieści się w wybranej skali (od 0 do {gora}).")
-    if w.get("Błąd standardowy", 0) < 0:
-        bledy.append("Błąd standardowy nie może być ujemny.")
+        limit = LIMITY[w["Skala wyniku"]]
+        if w["Skala wyniku"] == "raw" and abs(w["Wynik"]) > limit:
+            bledy.append(f"Wynik spoza sensownego zakresu (od -{limit} do {limit}).")
+        elif w["Skala wyniku"] != "raw" and not 0 <= w["Wynik"] <= limit:
+            bledy.append(f"Wynik nie mieści się w wybranej skali (od 0 do {limit}).")
+    if "Błąd standardowy" in w:
+        if w["Błąd standardowy"] < 0:
+            bledy.append("Błąd standardowy nie może być ujemny.")
+        elif "Skala wyniku" in w and w["Błąd standardowy"] > LIMITY[w["Skala wyniku"]]:
+            bledy.append("Błąd standardowy nie pasuje do wybranej skali wyniku.")
     zgody = p.get("Zgody", "")
     if len(re.findall(r"^- \[[xX]\]", zgody, flags=re.M)) < 2 or re.search(r"^- \[ \]", zgody, flags=re.M):
         bledy.append("Zaznacz obie zgody na końcu formularza.")
