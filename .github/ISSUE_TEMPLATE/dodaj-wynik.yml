@@ -1,0 +1,173 @@
+name: Dodaj wynik / Add a result
+description: Zgłoś wynik modelu w jednym z testów z tabeli.
+title: '[Wynik] '
+body:
+- type: markdown
+  attributes:
+    value: 'Potrzebny jest **publiczny plik z pełnymi wynikami** na GitHubie albo Hugging Face. Zrzut ekranu nie wystarczy. Po wysłaniu program sprawdzi zgłoszenie i odpowie w komentarzu.
+
+
+      *A public file with full results on GitHub or Hugging Face is required. You can write in English.*
+
+
+      Nie podawaj kluczy, haseł ani prywatnych danych: zgłoszenie jest publiczne.'
+- type: input
+  id: model
+  attributes:
+    label: Nazwa modelu
+    description: Dokładna nazwa, razem z wersją. / Exact model name with version.
+    placeholder: np. Bielik-11B-v2.3
+  validations:
+    required: true
+- type: input
+  id: model_url
+  attributes:
+    label: Link do modelu
+    description: Strona modelu. / Model page.
+    placeholder: https://huggingface.co/...
+  validations:
+    required: true
+- type: dropdown
+  id: benchmark
+  attributes:
+    label: Benchmark
+    description: Nie ma go na liście? Użyj formularza „Zaproponuj nowy test”. / Not listed? Use the other form.
+    options:
+    - AA-LCR
+    - AA-Omniscience (public)
+    - AutomationBench (public)
+    - BFCL V4
+    - BeleBele-PL
+    - BoolQ
+    - CRUXEval-O
+    - Claw-Eval General (EN)
+    - GPQA Diamond (exploratory, CoT zero-shot)
+    - GSM8K
+    - Held-out corpus (bytes per token)
+    - HumanEval
+    - HumanEval+
+    - Humanity's Last Exam (no tools)
+    - IFBench
+    - IFBench (Bielik IF-PL local)
+    - IFEval
+    - IFEval (Bielik IF-PL local)
+    - IFStruct
+    - LiveCodeBench Pro 25Q2 (quater_2025_4_6)
+    - LiveCodeBench v6 (code generation, release_v6)
+    - LogiQA
+    - MBPP
+    - MBPP+
+    - MMLU-PL
+    - Multi-IF
+    - RULER
+    - SciCode
+    - Terminal-Bench 2.1
+    - Token fertility (tokens per word, 7 Polish domains)
+    - arc-challenge
+    - arc-easy
+    - blimp
+    - ewok
+    - hellaswag
+    - lambada
+    - mathqa
+    - medmcqa
+    - multiblimp-pl
+    - piqa
+    - pubmedqa
+    - social-iqa
+    - wikitext-2
+    - winogrande
+    - wsc273
+  validations:
+    required: true
+- type: input
+  id: score
+  attributes:
+    label: Wynik
+    description: Jedna liczba. / A single number.
+    placeholder: np. 71,4
+  validations:
+    required: true
+- type: dropdown
+  id: scale
+  attributes:
+    label: Skala wyniku
+    description: procent = percent, ułamek = fraction, inna liczba = other number
+    options:
+    - procent (0-100)
+    - ułamek (0-1)
+    - inna liczba
+  validations:
+    required: true
+- type: input
+  id: n
+  attributes:
+    label: Liczba pytań
+    description: Na ilu pytaniach lub zadaniach policzono wynik. / Number of items.
+    placeholder: np. 1172
+  validations:
+    required: true
+- type: input
+  id: stderr
+  attributes:
+    label: Błąd standardowy
+    description: Jeśli go znasz, w tej samej skali co wynik. / Standard error, if known.
+  validations:
+    required: false
+- type: input
+  id: harness
+  attributes:
+    label: Program pomiarowy
+    description: Nazwa i wersja. / Evaluation tool and version.
+    placeholder: np. lm-evaluation-harness 0.4.9
+  validations:
+    required: true
+- type: textarea
+  id: settings
+  attributes:
+    label: Ustawienia
+    description: Liczba przykładów, szablon czatu, temperatura, precyzja, polecenie uruchomienia. / Shots, chat template, temperature, precision, command.
+  validations:
+    required: true
+- type: input
+  id: source
+  attributes:
+    label: Link do pełnych wyników
+    description: Konkretny plik na GitHubie albo Hugging Face, dostępny bez logowania. / Direct link to a public file.
+    placeholder: https://github.com/.../blob/.../results.json
+  validations:
+    required: true
+- type: input
+  id: date
+  attributes:
+    label: Data pomiaru
+    description: RRRR-MM-DD / YYYY-MM-DD
+    placeholder: '2026-12-19'
+  validations:
+    required: true
+- type: input
+  id: deviations
+  attributes:
+    label: Odstępstwa od standardowego pomiaru
+    description: Na przykład część pytań zamiast wszystkich. Zostaw puste, jeśli ich nie było. / Deviations, if any.
+  validations:
+    required: false
+- type: dropdown
+  id: relation
+  attributes:
+    label: Związek z modelem
+    description: Nie wyklucza zgłoszenia, ale czytelnicy powinni to wiedzieć. / Your relation to the model.
+    options:
+    - Nie mam związku z modelem / none
+    - Współtworzę ten model / I work on this model
+  validations:
+    required: true
+- type: checkboxes
+  id: consent
+  attributes:
+    label: Zgody
+    options:
+    - label: Wynik pochodzi z prawdziwego pomiaru, a plik zawiera jego pełny zapis. / This is a real measurement.
+      required: true
+    - label: Zgadzam się na publikację wyniku i mojej nazwy z GitHuba na licencji CC-BY-4.0. / I agree to publication under CC-BY-4.0 with my GitHub name.
+      required: true

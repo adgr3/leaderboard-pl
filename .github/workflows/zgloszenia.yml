@@ -1,0 +1,35 @@
+name: Sprawdz zgloszenie
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: zgloszenie-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    if: contains(github.event.issue.body, '### Link do pełnych wyników')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # Tresc zgloszenia jest obca: trafia do programu tylko przez zmienne srodowiskowe.
+      - name: Check submission
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_LOGIN: ${{ github.event.issue.user.login }}
+        run: python scripts/zgloszenie.py --z-env --komentarz odpowiedz.md
+      - name: Reply
+        run: gh issue comment "$ISSUE_NUMBER" -R "$GITHUB_REPOSITORY" --body-file odpowiedz.md --edit-last --create-if-none

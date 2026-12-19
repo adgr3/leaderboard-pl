@@ -254,6 +254,8 @@ def flag(r):
         f.append("∅")
     if r.get("measured_by") == "model-card":
         f.append("ⓡ")
+    if (r.get("submission") or {}).get("verification") == "unverified":
+        f.append("◇")
     return "".join(f)
 
 
@@ -551,13 +553,14 @@ def compute_main_ranking(records):
         if r.get('benchmark') not in LM_EVAL_15: continue
         if not is_comparable(r): continue
         rows.append(r)
-    # pick one per model/benchmark: prefer adgr3? no, include all authors but comparable; prefer measured and stable
+    # one result per model/benchmark, whoever measured it: more items first, then the newer one
     by_mb=defaultdict(list)
     for r in rows:
         by_mb[(r['model'],r['benchmark'])].append(r)
     chosen={}
     for k,rs in by_mb.items():
-        rs.sort(key=lambda r:(0 if r.get('measured_by')=='adgr3' else 1, r.get('_file','')))
+        rs.sort(key=lambda r:r.get('_file',''))
+        rs.sort(key=lambda r:(r.get('n') or 0, r.get('date') or ''), reverse=True)
         chosen[k]=rs[0]
     models=sorted({m for m,_ in chosen.keys()}, key=sort_key_model)
     benchmarks=list(LM_EVAL_15)
@@ -846,7 +849,7 @@ def build():
     lines.append("")
     lines.append("## Jak czytać / How to read")
     lines.append("")
-    lines.append("- `★` pomiar tego projektu (`adgr3`), `†` odstępstwo/protokół nieporównywalny, `∅` null z powodem, `ⓡ` karta modelu.")
+    lines.append("- `★` pomiar tego projektu (`adgr3`), `†` odstępstwo/protokół nieporównywalny, `∅` null z powodem, `ⓡ` karta modelu, `◇` zgłoszony, niepowtórzony.")
     lines.append("- Porównuj tylko ten sam benchmark, metrykę i porównywalne ustawienia. Wiersze z `†` nie wchodzą do rankingów/średnich.")
     lines.append("- `—` = brak błędu standardowego/CI w źródle. SE pokazujemy jako `±` gdy jest w danych.")
     lines.append("- Wyniki accuracy/pass są w % gdy metryka tego wymaga; BPB/perplexity/fertility/bytes/token zostają w skali oryginalnej.")
@@ -921,6 +924,8 @@ def build():
     lines.append("")
 
     lines.append("## Jak dodać wynik / How to add a result")
+    lines.append("")
+    lines.append("Najprościej: [wypełnij formularz](https://github.com/adgr3/leaderboard-pl/issues/new?template=dodaj-wynik.yml). Zasady: [docs/ZGLASZANIE.md](docs/ZGLASZANIE.md). Ręcznie, przez pull request:")
     lines.append("")
     lines.append("1. Dodaj JSON do `wyniki/` zgodny ze schematem i z pełnym `source`.")
     lines.append("2. Ustaw `measured_by`, `status`, `deviations`, `comparable_to_reference` uczciwie.")

@@ -1,0 +1,60 @@
+name: Zaproponuj nowy test / Propose a benchmark
+description: Zaproponuj test, którego nie ma jeszcze w tabeli.
+title: '[Nowy test] '
+body:
+- type: markdown
+  attributes:
+    value: 'Nowy test dodajemy, gdy ma publiczne dane, jasną metrykę i da się go powtórzyć.
+
+
+      *A new benchmark needs public data, a clear metric and repeatable steps.*'
+- type: input
+  id: name
+  attributes:
+    label: Nazwa testu
+    description: / Benchmark name
+  validations:
+    required: true
+- type: textarea
+  id: what
+  attributes:
+    label: Co mierzy
+    description: Dwa, trzy proste zdania. / What it measures.
+  validations:
+    required: true
+- type: textarea
+  id: data
+  attributes:
+    label: Dane i licencja
+    description: Link do danych i ich licencja. / Link to data and its licence.
+  validations:
+    required: true
+- type: input
+  id: metric
+  attributes:
+    label: Metryka
+    description: Jak liczy się wynik i czy więcej znaczy lepiej. / Metric and direction.
+  validations:
+    required: true
+- type: input
+  id: size
+  attributes:
+    label: Liczba pytań i język
+    description: / Number of items and language
+    placeholder: np. 500, polski
+  validations:
+    required: true
+- type: textarea
+  id: run
+  attributes:
+    label: Jak uruchomić
+    description: Kod albo polecenie. / Code or command.
+  validations:
+    required: true
+- type: textarea
+  id: results
+  attributes:
+    label: Pierwsze wyniki
+    description: Link, jeśli już są. / Link to first results, if any.
+  validations:
+    required: false
