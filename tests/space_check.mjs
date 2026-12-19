@@ -84,6 +84,16 @@ const zAreny=modele.filter(m=>m.spoza);
 assert.ok(zAreny.length>0);
 assert.ok(html.body.includes('zgłoszone przez autora'));
 
+// 6a. Nazwy dla ludzi, link do areny opisany, przyklejona pierwsza kolumna, karty na telefonie.
+assert.equal(modele.find(m=>m.id==='slayer1b-1.08').name,'Slayer 1B 1.08');
+assert.ok(html.body.includes('źródło: arena autora'),'link areny nie jest opisany „źródło: arena autora”');
+assert.ok(strona.includes('position:sticky;left:0'),'pierwsza kolumna nie jest przyklejona przy przewijaniu w bok');
+assert.ok(html.cards.includes('LFM3-1.7B Instruct')&&html.cards.includes('IFEval:'),'karty na telefon bez nazwy lub listy testów');
+assert.ok(strona.includes('.instr-cards{display:grid'),'karty nie pokazują się na telefonie');
+assert.ok(strona.includes("['Wyniki',state.rows.length]")&&strona.includes("['Zmierzone',measured]"),'liczniki: brak Wyniki/Zmierzone');
+assert.ok(!strona.includes("'Measured'")&&!strona.includes("'Rekordy'"),'liczniki wciąż po angielsku');
+assert.ok(strona.includes('.cards{grid-template-columns:repeat(2,1fr)}'),'liczniki nie są 2x2 na telefonie');
+
 // 7. Cała strona uruchamia się bez błędu w stubie DOM i renderuje zakładkę.
 const els={};
 const el=()=>({innerHTML:'',textContent:'',value:'',style:{},dataset:{},classList:{add(){},remove(){},toggle(){}},appendChild(){},addEventListener(){},querySelectorAll:()=>[],setAttribute(){},getAttribute:()=>'light',getBoundingClientRect:()=>({left:0,top:0,bottom:0,right:0}),offsetWidth:0,offsetHeight:0});

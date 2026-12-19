@@ -53,6 +53,19 @@
     .legenda{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0;font-size:.8rem;align-items:center}
     .legenda>span{white-space:nowrap}
     .znak{cursor:help}
+    table.instr th:first-child,table.instr td.model{position:sticky;left:0;z-index:2;background:var(--bg)}
+    table.instr th:first-child{background:var(--card);z-index:3}
+    table.instr td.model{box-shadow:1px 0 0 var(--border)}
+    .instr-cards{display:none}
+    .icard{border:1px solid var(--border);border-radius:10px;padding:10px 12px;background:var(--card)}
+    .icard .nm{font-weight:600}
+    .icard ul{margin:6px 0 0;padding-left:18px}
+    .icard .lk{color:var(--muted)}
+    @media (max-width:700px){
+      .cards{grid-template-columns:repeat(2,1fr)}
+      #panel-instruct .table-wrap{display:none}
+      .instr-cards{display:grid;gap:10px}
+    }
     table.instr td.model{min-width:160px}
     @media (max-width:700px){main{padding:14px} header{padding:0 14px 12px;position:static} .baner{padding:20px 14px} .baner h1{font-size:1.5rem} th,td{font-size:.8rem;padding:6px 4px}}
   </style>
@@ -97,6 +110,7 @@
       <span><span class="pill oczek">O</span> oczekuje na zatwierdzenie w zespole Bench</span>
     </div>
     <div class="table-wrap"><table class="instr"><thead><tr id="instr-head"></tr></thead><tbody id="instr-body"></tbody></table></div>
+    <div id="instr-cards" class="instr-cards"></div>
     <div class="muted" id="instr-bez" style="display:none;margin-top:8px">Modele bazowe bez wyników w testach instruktowych: <span id="instr-bez-nazwy"></span>. Zobacz <button class="tab-link" data-tab="ranking">zakładkę Ranking</button>.</div>
   </section>
 
@@ -161,7 +175,7 @@ function flags(r){ let f=''; if(r.measured_by==='adgr3') f+='★'; if((r.deviati
 const chartName=r=>r.model+(r.verification==='unverified'?' ◇':'');
 function srcCell(r){ const u=r.source_url, p=r.source_path||'źródło'; const label=p.split('/').pop(); return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(label)}</a>`:esc(label); }
 function setCards(){ const models=new Set(state.rows.map(r=>r.model)); const benches=new Set(state.rows.map(r=>r.benchmark)); const measured=state.rows.filter(r=>r.status==='measured').length; $('cards').innerHTML=[
-  ['Modele',models.size],['Benchmarki',benches.size],['Rekordy',state.rows.length],['Measured',measured]
+  ['Modele',models.size],['Benchmarki',benches.size],['Wyniki',state.rows.length],['Zmierzone',measured]
  ].map(([l,v])=>`<div class="card"><div class="v">${v}</div><div class="l">${l}</div></div>`).join(''); }
 function fillSel(id, vals){ const s=$(id); vals.forEach(v=>{const o=document.createElement('option'); o.value=v; o.textContent=v; s.appendChild(o);}); }
 function filtered(){ const m=$('f-model').value.toLowerCase(); const b=$('f-bench').value; const fam=$('f-family').value; const a=$('f-author').value; const c=$('f-comp').value; const st=$('f-status').value; return state.rows.filter(r=> (!m||String(r.model).toLowerCase().includes(m)) && (!b||r.benchmark===b) && (!fam||r.benchmark_family===fam) && (!a||r.measured_by===a) && (!c||LB.isComparable(r)) && (!st||r.status===st)); }
@@ -252,7 +266,7 @@ function renderAbout(){ $('bench-list').innerHTML=Object.values(state.bench).sor
 function pokazZakladke(tab){ document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab)); document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active')); const p=$('panel-'+tab); if(p) p.classList.add('active'); setTimeout(onResize,50); setTimeout(onResize,250); }
 function wire(){ document.querySelectorAll('.tab').forEach(btn=>btn.onclick=()=>pokazZakladke(btn.dataset.tab)); document.querySelectorAll('.tab-link').forEach(btn=>btn.onclick=()=>pokazZakladke(btn.dataset.tab)); ['f-model','f-bench','f-family','f-author','f-comp','f-status'].forEach(id=>$(id).addEventListener('input',renderTable)); $('instr-search').addEventListener('input',renderInstruct); $('themeBtn').onclick=()=>{const html=document.documentElement; const dark=html.getAttribute('data-theme')==='dark'; html.setAttribute('data-theme', dark?'light':'dark'); $('themeBtn').textContent='Motyw: '+(dark?'jasny':'ciemny'); renderRanking(); drawFamily(); renderPolish(); renderSlayer(); renderTok(); setTimeout(onResize,50);}; wireTips(); }
 function renderRanking(){ state.rankData=LB.computeRanking(state.rows, state.bench); renderRankingTable(); buildMainChart(); }
-function renderInstruct(){ if(!window.INSTR) return; const r=INSTR.renderInstruct(state.instrModele,{sort:state.instrSort,search:$('instr-search').value}); $('instr-head').innerHTML=r.head; $('instr-head').querySelectorAll('th').forEach(th=>th.onclick=()=>{ const k=th.dataset.k; if(state.instrSort.k===k) state.instrSort.dir*=-1; else { state.instrSort.k=k; state.instrSort.dir=(k==='model'?1:-1); } renderInstruct(); }); $('instr-body').innerHTML=r.body; $('instr-count').textContent=`Modeli: ${r.count}`; $('instr-bez-nazwy').textContent=r.bez.join(', '); $('instr-bez').style.display=r.bez.length?'':'none'; }
+function renderInstruct(){ if(!window.INSTR) return; const r=INSTR.renderInstruct(state.instrModele,{sort:state.instrSort,search:$('instr-search').value}); $('instr-head').innerHTML=r.head; $('instr-head').querySelectorAll('th').forEach(th=>th.onclick=()=>{ const k=th.dataset.k; if(state.instrSort.k===k) state.instrSort.dir*=-1; else { state.instrSort.k=k; state.instrSort.dir=(k==='model'?1:-1); } renderInstruct(); }); $('instr-body').innerHTML=r.body; $('instr-cards').innerHTML=r.cards; $('instr-count').textContent=`Modeli: ${r.count}`; $('instr-bez-nazwy').textContent=r.bez.join(', '); $('instr-bez').style.display=r.bez.length?'':'none'; }
 function wireTips(){
   const tip=$('tip'); let pinned=null;
   const pokaz=(el)=>{ const src=el.parentElement.querySelector('.tip-src'); const opis=el.getAttribute?el.getAttribute('data-opis'):null; if(!src&&!opis) return; tip.innerHTML=(opis?`<div><b>${esc(el.textContent)}</b> - ${esc(opis)}</div>`:'')+(src?src.innerHTML:''); tip.hidden=false; const r=el.getBoundingClientRect(); const w=tip.offsetWidth, h=tip.offsetHeight; let left=Math.min(window.innerWidth-w-10, Math.max(8,r.left)); let top=r.bottom+6; if(top+h>window.innerHeight-8) top=Math.max(8,r.top-h-6); tip.style.left=left+'px'; tip.style.top=top+'px'; };

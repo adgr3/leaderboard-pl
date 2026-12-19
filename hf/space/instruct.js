@@ -23,6 +23,8 @@ const MODEL_NAZWY={
   'lfm3-1.7b-base':{name:'LFM3-1.7B Base', alias:['base']},
   'wrobel-1.7b-sft':{name:'Wróbel 1.7B SFT', alias:['wrobel','slayer']},
   'bielik-11b-v3.1':{name:'Bielik 11B v3.1 Instruct'},
+  'slayer1b-1.08':{name:'Slayer 1B 1.08', alias:['slayer']},
+  'slayer1b-60000':{name:'Slayer 1B (60000)'},
 };
 
 /* modele z areny, które już mamy w leaderboardzie (dopasowanie po ręcznej liście) */
@@ -241,6 +243,21 @@ function renderWiersz(m){
   return `<tr><td class="model"><div class="nm">${escI(m.name)}${znacznik}</div><div class="mid muted">${escI(m.id)}</div></td>${cells}</tr>`;
 }
 
+/* Karta modelu na telefon: nazwa i lista zmierzonych testów (zamiast szerokiej tabeli). */
+function renderKarta(m){
+  const pozycje=INSTRUCT_COLUMNS.map(k=>{
+    const c=m.cells[k.key];
+    if(!c) return '';
+    let w='', zn='';
+    if(c.primary){ w=fmtWartosc(c.primary.score_display??c.primary.score); zn=flagiRekordu(c.primary); }
+    else if(c.arena){ w=fmtWartosc(c.arena.value); zn=znak('arena','A','zgłoszone przez autora - arena autora Wróbla'); }
+    if(!w) return '';
+    return `<li><span class="lk">${escI(k.label)}:</span> <b>${escI(w)}</b> ${zn}</li>`;
+  }).join('');
+  const znacznik=m.spoza?znak('arena','A','zgłoszone przez autora - arena autora Wróbla'):(m.arena?`<a class="arena-link" href="${escI(ARENA_URL)}" target="_blank" rel="noopener">źródło: arena autora</a>`:'');
+  return `<div class="icard"><div class="nm">${escI(m.name)} ${znacznik}</div><div class="mid muted">${escI(m.id)}</div><ul>${pozycje}</ul></div>`;
+}
+
 function renderInstruct(models, opts){
   const o=opts||{};
   const sort=o.sort||{k:'ifeval',dir:-1};
@@ -272,7 +289,7 @@ function renderInstruct(models, opts){
   } else {
     body=zPomiarami.map(renderWiersz).join('');
   }
-  return {head, body, count:zPomiarami.length, bez:bezPomiarow};
+  return {head, body, cards:zPomiarami.map(renderKarta).join(''), count:zPomiarami.length, bez:bezPomiarow};
 }
 
 const INSTR={INSTRUCT_COLUMNS,MODEL_NAZWY,ARENA_DO_NAS,ARENA_URL,WARIANTY,bezAkcentow,rozlozModel,nazwaModelu,fmtWartosc,oczekujeNaPrScalenie,czyZlozony,porownajRekordy,buildInstruct,renderInstruct};
