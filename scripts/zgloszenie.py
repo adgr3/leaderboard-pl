@@ -34,6 +34,7 @@ def pola(body):
     czesci = re.split(r"^### (.+?)[ \t]*$", (body or "").replace("\r\n", "\n"), flags=re.M)
     for nazwa, tekst in zip(czesci[1::2], czesci[2::2]):
         tekst, nazwa = tekst.strip(), nazwa.strip()
+        nazwa = nazwa.split(" / ")[0]  # etykiety formularza są dwujęzyczne: "Wynik / Score"
         if nazwa in out:  # ktoś wpisał nagłówek pola w treść innego pola
             raise Blad(f"Pole „{nazwa}” występuje więcej niż raz. Usuń z odpowiedzi wiersze zaczynające się od ###.")
         out[nazwa] = "" if tekst == "_No response_" else tekst

@@ -1,5 +1,5 @@
 name: Dodaj wynik / Add a result
-description: Zgłoś wynik modelu w jednym z testów z tabeli.
+description: Zgłoś wynik modelu w jednym z testów z tabeli. / Submit a model result for one of the benchmarks in the table.
 title: '[Wynik] '
 body:
 - type: markdown
@@ -14,7 +14,7 @@ body:
 - type: input
   id: model
   attributes:
-    label: Nazwa modelu
+    label: Nazwa modelu / Model name
     description: Dokładna nazwa, razem z wersją. / Exact model name with version.
     placeholder: np. Bielik-11B-v2.3
   validations:
@@ -22,7 +22,7 @@ body:
 - type: input
   id: model_url
   attributes:
-    label: Link do modelu
+    label: Link do modelu / Model link
     description: Strona modelu. / Model page.
     placeholder: https://huggingface.co/...
   validations:
@@ -84,7 +84,7 @@ body:
 - type: input
   id: metric
   attributes:
-    label: Metryka
+    label: Metryka / Metric
     description: Puste = metryka kanoniczna testu. Wpisz własną, jeśli mierzyłeś inaczej (np. acc zamiast acc_norm). / Leave empty for the benchmark's canonical metric; enter yours if different.
     placeholder: np. acc_norm
   validations:
@@ -92,7 +92,7 @@ body:
 - type: input
   id: score
   attributes:
-    label: Wynik
+    label: Wynik / Score
     description: Jedna liczba. / A single number.
     placeholder: np. 71,4
   validations:
@@ -100,7 +100,7 @@ body:
 - type: dropdown
   id: scale
   attributes:
-    label: Skala wyniku
+    label: Skala wyniku / Score scale
     description: procent = percent, ułamek = fraction, inna liczba = other number
     options:
     - procent (0-100)
@@ -111,7 +111,7 @@ body:
 - type: input
   id: n
   attributes:
-    label: Liczba pytań
+    label: Liczba pytań / Number of items
     description: Na ilu pytaniach lub zadaniach policzono wynik. / Number of items.
     placeholder: np. 1172
   validations:
@@ -119,14 +119,14 @@ body:
 - type: input
   id: stderr
   attributes:
-    label: Błąd standardowy
+    label: Błąd standardowy / Standard error
     description: Jeśli go znasz, w tej samej skali co wynik. / Standard error, if known.
   validations:
     required: false
 - type: input
   id: harness
   attributes:
-    label: Program pomiarowy
+    label: Program pomiarowy / Evaluation tool
     description: Nazwa i wersja. / Evaluation tool and version.
     placeholder: np. lm-evaluation-harness 0.4.9
   validations:
@@ -134,14 +134,14 @@ body:
 - type: textarea
   id: settings
   attributes:
-    label: Ustawienia
+    label: Ustawienia / Settings
     description: Liczba przykładów, szablon czatu, temperatura, precyzja, polecenie uruchomienia. / Shots, chat template, temperature, precision, command.
   validations:
     required: true
 - type: input
   id: source
   attributes:
-    label: Link do pełnych wyników
+    label: Link do pełnych wyników / Link to full results
     description: Konkretny plik na GitHubie albo Hugging Face, dostępny bez logowania. / Direct link to a public file.
     placeholder: https://github.com/.../blob/.../results.json
   validations:
@@ -149,7 +149,7 @@ body:
 - type: input
   id: date
   attributes:
-    label: Data pomiaru
+    label: Data pomiaru / Measurement date
     description: RRRR-MM-DD / YYYY-MM-DD
     placeholder: '2026-12-19'
   validations:
@@ -157,14 +157,14 @@ body:
 - type: input
   id: deviations
   attributes:
-    label: Odstępstwa od standardowego pomiaru
+    label: Odstępstwa od standardowego pomiaru / Deviations from the standard measurement
     description: Na przykład część pytań zamiast wszystkich. Zostaw puste, jeśli ich nie było. / Deviations, if any.
   validations:
     required: false
 - type: dropdown
   id: relation
   attributes:
-    label: Związek z modelem
+    label: Związek z modelem / Relation to the model
     description: Nie wyklucza zgłoszenia, ale czytelnicy powinni to wiedzieć. / Your relation to the model.
     options:
     - Nie mam związku z modelem / none
@@ -174,7 +174,7 @@ body:
 - type: checkboxes
   id: consent
   attributes:
-    label: Zgody
+    label: Zgody / Consents
     options:
     - label: Wynik pochodzi z prawdziwego pomiaru, a plik zawiera jego pełny zapis. / This is a real measurement.
       required: true

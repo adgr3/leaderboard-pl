@@ -38,11 +38,18 @@ def zbuduj(**zmiany):
 
 
 def test_formularz_ma_wszystkie_pola_i_aktualna_liste():
-    etykiety = {b["attributes"]["label"]: b for b in FORM["body"] if b["type"] != "markdown"}
+    def po_polsku(etykieta):
+        return etykieta.split(" / ")[0]
+    etykiety = {po_polsku(b["attributes"]["label"]): b for b in FORM["body"] if b["type"] != "markdown"}
     assert set(etykiety) == set(DOBRE)
     assert etykiety["Benchmark"]["attributes"]["options"] == list(z.benchmarki())
     assert etykiety["Skala wyniku"]["attributes"]["options"] == list(z.SKALE)
     assert z.ZNACZNIK in (ROOT / ".github/workflows/zgloszenia.yml").read_text(encoding="utf-8")
+
+
+def test_etykiety_dwujezyczne_sa_rozumiane():
+    assert z.pola("### Wynik / Score\n\n71,4\n\n### Zgody / Consents\n\n- [X] a\n- [X] b") == {
+        "Wynik": "71,4", "Zgody": "- [X] a\n- [X] b"}
 
 
 def test_dobre_zgloszenie():

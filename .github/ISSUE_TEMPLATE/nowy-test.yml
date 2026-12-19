@@ -1,5 +1,5 @@
 name: Zaproponuj nowy test / Propose a benchmark
-description: Zaproponuj test, którego nie ma jeszcze w tabeli.
+description: Zaproponuj test, którego nie ma jeszcze w tabeli. / Propose a benchmark that is not in the table yet.
 title: '[Nowy test] '
 body:
 - type: markdown
@@ -11,35 +11,35 @@ body:
 - type: input
   id: name
   attributes:
-    label: Nazwa testu
+    label: Nazwa testu / Benchmark name
     description: / Benchmark name
   validations:
     required: true
 - type: textarea
   id: what
   attributes:
-    label: Co mierzy
+    label: Co mierzy / What it measures
     description: Dwa, trzy proste zdania. / What it measures.
   validations:
     required: true
 - type: textarea
   id: data
   attributes:
-    label: Dane i licencja
+    label: Dane i licencja / Data and licence
     description: Link do danych i ich licencja. / Link to data and its licence.
   validations:
     required: true
 - type: input
   id: metric
   attributes:
-    label: Metryka
+    label: Metryka / Metric
     description: Jak liczy się wynik i czy więcej znaczy lepiej. / Metric and direction.
   validations:
     required: true
 - type: input
   id: size
   attributes:
-    label: Liczba pytań i język
+    label: Liczba pytań i język / Number of items and language
     description: / Number of items and language
     placeholder: np. 500, polski
   validations:
@@ -47,14 +47,14 @@ body:
 - type: textarea
   id: run
   attributes:
-    label: Jak uruchomić
+    label: Jak uruchomić / How to run
     description: Kod albo polecenie. / Code or command.
   validations:
     required: true
 - type: textarea
   id: results
   attributes:
-    label: Pierwsze wyniki
+    label: Pierwsze wyniki / First results
     description: Link, jeśli już są. / Link to first results, if any.
   validations:
     required: false
