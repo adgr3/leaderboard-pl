@@ -205,7 +205,7 @@ function renderWiersz(m){
 
 function renderInstruct(models, opts){
   const o=opts||{};
-  const sort=o.sort||{k:'model',dir:1};
+  const sort=o.sort||{k:'ifeval',dir:-1};
   const fraza=bezAkcentow(o.search||'');
   const widoczne=models.filter(m=>!fraza||bezAkcentow([m.name,m.id,(m.alias||[]).join(' ')].join(' ')).includes(fraza));
   const wartosc=(m,k)=>{

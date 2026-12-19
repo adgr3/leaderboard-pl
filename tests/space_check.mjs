@@ -33,6 +33,14 @@ for(const q of ['lfm','instruct','wrobel','wróbel']){
   assert.ok(r.count>0,'szukanie nie znajduje: '+q);
 }
 
+// 3a. Domyślne sortowanie: IFEval malejąco; LFM3 Instruct i Wróbel w pierwszych dwóch wierszach.
+assert.ok(/instrSort:\{k:'ifeval',dir:-1\}/.test(czytaj('index.html')),'index.html nie sortuje domyślnie IFEval malejąco');
+const domyslne=instr.renderInstruct(modele,{});
+assert.ok(domyslne.head.includes('IFEval ▼'),'nagłówek nie pokazuje sortowania IFEval malejąco');
+const pierwszeWiersze=domyslne.body.split('<tr>').slice(1,3).join('');
+assert.ok(pierwszeWiersze.includes('LFM3-1.7B Instruct'),'LFM3-1.7B Instruct nie jest na górze');
+assert.ok(pierwszeWiersze.includes('Wróbel 1.7B SFT'),'Wróbel 1.7B SFT nie jest na górze');
+
 // 4. Wróbel: liczby z PR #390 zespołu Bench i etykieta oczekiwania.
 const wrobel=modele.find(m=>m.id==='wrobel-1.7b-sft');
 assert.equal(wrobel.cells.ifeval.primary.score,66.54);
