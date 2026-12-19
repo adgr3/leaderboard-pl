@@ -94,7 +94,7 @@ def write_jsonl(path, rows):
 def write_csv(path, rows, fieldnames):
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=fieldnames)
+        w = csv.DictWriter(f, fieldnames=fieldnames, lineterminator='\n')
         w.writeheader()
         for r in rows:
             w.writerow({k: r.get(k) for k in fieldnames})
