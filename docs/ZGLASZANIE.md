@@ -6,6 +6,7 @@
 2. Wypełnij [formularz „Dodaj wynik”](https://github.com/adgr3/leaderboard-pl/issues/new?template=dodaj-wynik.yml). Wystarczy darmowe konto na GitHubie.
 3. Program sprawdzi zgłoszenie i odpowie w komentarzu. Jeśli czegoś brakuje, popraw treść zgłoszenia, a sprawdzi je ponownie.
 4. Opiekun ogląda zgłoszenie i decyduje o przyjęciu.
+5. Powtórzyłeś wynik z tabeli? Napisz to w polu „Ustawienia” i podaj link do swojego pliku z wynikami - opiekun dopisze powtórzenie (`reproduced_by`) do oryginalnego wpisu. Powtórzenie musi zrobić inna osoba niż zgłaszający.
 
 Testu nie ma na liście? [Zaproponuj nowy test](https://github.com/adgr3/leaderboard-pl/issues/new?template=nowy-test.yml).
 
@@ -29,4 +30,4 @@ Po powtórzeniu pomiaru przez inną osobę ustaw w `submission`: `verification` 
 
 ## English summary
 
-Put your full results in a public file on GitHub or Hugging Face, then fill in the [form](https://github.com/adgr3/leaderboard-pl/issues/new?template=dodaj-wynik.yml). A script checks the submission and replies in a comment; a maintainer makes the decision. Accepted results are shown with `◇` (submitted, not reproduced) and enter the ranking only after someone else reproduces them with comparable settings. Submissions are published under CC-BY-4.0 with your GitHub name.
+Put your full results in a public file on GitHub or Hugging Face, then fill in the [form](https://github.com/adgr3/leaderboard-pl/issues/new?template=dodaj-wynik.yml). A script checks the submission and replies in a comment; a maintainer makes the decision. Accepted results are shown with `◇` (submitted, not reproduced) and enter the ranking only after someone else reproduces them with comparable settings. When a benchmark has several comparable results, the one with more items wins, then the newer one - who measured it does not matter. Reproduced someone's result? Say so in the form and link your results; the maintainer records it on the original entry. Submissions are published under CC-BY-4.0 with your GitHub name.
