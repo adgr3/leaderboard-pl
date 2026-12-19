@@ -36,6 +36,14 @@ def test_stderr_review_cases():
         assert buduj.fmt_score(load_record(name)) == expected, name
 
 
+def test_aliasy_normalizowane_tak_samo_w_eksporcie(tmp_path, monkeypatch):
+    import eksport_hf
+    rec = {"model": "M", "benchmark": "ifeval", "metric": "acc", "score": 1, "status": "measured"}
+    (tmp_path / "x.json").write_text(json.dumps(rec), encoding="utf-8")
+    monkeypatch.setattr(eksport_hf, "WYNIKI", tmp_path)
+    assert eksport_hf.load_records()[0]["benchmark"] == buduj.norm_bench("ifeval") == "IFEval"
+
+
 def test_unverified_nie_jest_porownywalny():
     r = {"model": "M", "benchmark": "piqa", "metric": "acc_norm", "status": "measured", "deviations": [],
          "comparable_to_reference": {"comparable": True}, "submission": {"verification": "unverified"}}

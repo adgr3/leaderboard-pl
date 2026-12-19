@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 from buduj import is_percent
+from common import normalize_benchmark
 ROOT = Path(__file__).resolve().parents[1]
 WYNIKI = ROOT / "wyniki"
 OPISY = ROOT / "opisy" / "benchmarki.yaml"
@@ -22,6 +23,7 @@ def load_records():
     recs = []
     for p in sorted(WYNIKI.glob("*.json"), key=lambda p: p.name):
         d = json.loads(p.read_text(encoding="utf-8"))
+        d["benchmark"] = normalize_benchmark(d.get("benchmark"))
         d["_file"] = p.name
         recs.append(d)
     recs.sort(key=lambda r: (r.get("benchmark",""), r.get("model",""), r.get("metric",""), r.get("measured_by",""), r.get("_file","")))
