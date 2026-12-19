@@ -36,6 +36,14 @@ def test_stderr_review_cases():
         assert buduj.fmt_score(load_record(name)) == expected, name
 
 
+def test_unverified_nie_jest_porownywalny():
+    r = {"model": "M", "benchmark": "piqa", "metric": "acc_norm", "status": "measured", "deviations": [],
+         "comparable_to_reference": {"comparable": True}, "submission": {"verification": "unverified"}}
+    assert not buduj.is_comparable(r)
+    r["submission"]["verification"] = "reproduced"
+    assert buduj.is_comparable(r)
+
+
 def test_displayed_stderr_below_score():
     for p in sorted(WYNIKI.glob("*.json")):
         r = load_record(p.name)

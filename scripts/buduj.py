@@ -337,6 +337,8 @@ def is_comparable(r):
         return False
     if r.get("deviations"):
         return False
+    if (r.get("submission") or {}).get("verification") == "unverified":
+        return False
     comp = r.get("comparable_to_reference")
     if isinstance(comp, dict) and comp.get("comparable") is False:
         return False

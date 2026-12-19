@@ -123,7 +123,7 @@ function fmt(r){ if(r.status!=='measured'||r.score==null){ const reason=r.null_r
 function flags(r){ let f=''; if(r.measured_by==='adgr3') f+='★'; if((r.deviations||'')!=='') f+='†'; if(r.status==='null') f+='∅'; if(r.measured_by==='model-card') f+='ⓡ'; if(r.verification==='unverified') f+='◇'; return f; }
 const chartName=r=>r.model+(r.verification==='unverified'?' ◇':'');
 const author=r=>r.submitted_by?'@'+r.submitted_by:(r.measured_by||'');
-function isComparable(r){ return r.status==='measured' && !(r.deviations||'') && r.comparable!==false; }
+function isComparable(r){ return r.status==='measured' && !(r.deviations||'') && r.verification!=='unverified' && r.comparable!==false; }
 function srcCell(r){ const u=r.source_url, p=r.source_path||'źródło'; const label=p.split('/').pop(); return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(label)}</a>`:esc(label); }
 function setCards(){ const models=new Set(state.rows.map(r=>r.model)); const benches=new Set(state.rows.map(r=>r.benchmark)); const measured=state.rows.filter(r=>r.status==='measured').length; $('cards').innerHTML=[
   ['Modele',models.size],['Benchmarki',benches.size],['Rekordy',state.rows.length],['Measured',measured]
