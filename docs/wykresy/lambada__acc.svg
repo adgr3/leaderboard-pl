@@ -1,27 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="570" viewBox="0 0 920 570" font-family="Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="618" viewBox="0 0 920 618" font-family="Arial, sans-serif">
 <rect width="100%" height="100%" fill="white"/>
 <text x="20" y="28" font-size="16" font-weight="bold" fill="#111">LAMBADA - acc</text>
 <text x="20" y="46" font-size="11" fill="#444">↑ wyżej lepiej; wąsy = SE gdy dostępne; ★=adgr3, †=odstępstwo</text>
-<line x1="160" y1="54" x2="160" y2="535" stroke="#555"/>
-<line x1="160.0" y1="54" x2="160.0" y2="535" stroke="#ddd"/>
-<text x="160.0" y="552" font-size="10" text-anchor="middle" fill="#444">0.0%</text>
-<line x1="246.8" y1="54" x2="246.8" y2="535" stroke="#ddd"/>
-<text x="246.8" y="552" font-size="10" text-anchor="middle" fill="#444">10.0%</text>
-<line x1="333.7" y1="54" x2="333.7" y2="535" stroke="#ddd"/>
-<text x="333.7" y="552" font-size="10" text-anchor="middle" fill="#444">20.0%</text>
-<line x1="420.5" y1="54" x2="420.5" y2="535" stroke="#ddd"/>
-<text x="420.5" y="552" font-size="10" text-anchor="middle" fill="#444">30.0%</text>
-<line x1="507.4" y1="54" x2="507.4" y2="535" stroke="#ddd"/>
-<text x="507.4" y="552" font-size="10" text-anchor="middle" fill="#444">40.0%</text>
-<line x1="594.2" y1="54" x2="594.2" y2="535" stroke="#ddd"/>
-<text x="594.2" y="552" font-size="10" text-anchor="middle" fill="#444">50.0%</text>
-<line x1="681.0" y1="54" x2="681.0" y2="535" stroke="#ddd"/>
-<text x="681.0" y="552" font-size="10" text-anchor="middle" fill="#444">60.0%</text>
-<line x1="767.9" y1="54" x2="767.9" y2="535" stroke="#ddd"/>
-<text x="767.9" y="552" font-size="10" text-anchor="middle" fill="#444">70.0%</text>
-<line x1="854.7" y1="54" x2="854.7" y2="535" stroke="#ddd"/>
-<text x="854.7" y="552" font-size="10" text-anchor="middle" fill="#444">80.0%</text>
-<text x="470.0" y="566" font-size="11" text-anchor="middle" fill="#444">%</text>
+<line x1="160" y1="54" x2="160" y2="583" stroke="#555"/>
+<line x1="160.0" y1="54" x2="160.0" y2="583" stroke="#ddd"/>
+<text x="160.0" y="600" font-size="10" text-anchor="middle" fill="#444">0.0%</text>
+<line x1="246.8" y1="54" x2="246.8" y2="583" stroke="#ddd"/>
+<text x="246.8" y="600" font-size="10" text-anchor="middle" fill="#444">10.0%</text>
+<line x1="333.7" y1="54" x2="333.7" y2="583" stroke="#ddd"/>
+<text x="333.7" y="600" font-size="10" text-anchor="middle" fill="#444">20.0%</text>
+<line x1="420.5" y1="54" x2="420.5" y2="583" stroke="#ddd"/>
+<text x="420.5" y="600" font-size="10" text-anchor="middle" fill="#444">30.0%</text>
+<line x1="507.4" y1="54" x2="507.4" y2="583" stroke="#ddd"/>
+<text x="507.4" y="600" font-size="10" text-anchor="middle" fill="#444">40.0%</text>
+<line x1="594.2" y1="54" x2="594.2" y2="583" stroke="#ddd"/>
+<text x="594.2" y="600" font-size="10" text-anchor="middle" fill="#444">50.0%</text>
+<line x1="681.0" y1="54" x2="681.0" y2="583" stroke="#ddd"/>
+<text x="681.0" y="600" font-size="10" text-anchor="middle" fill="#444">60.0%</text>
+<line x1="767.9" y1="54" x2="767.9" y2="583" stroke="#ddd"/>
+<text x="767.9" y="600" font-size="10" text-anchor="middle" fill="#444">70.0%</text>
+<line x1="854.7" y1="54" x2="854.7" y2="583" stroke="#ddd"/>
+<text x="854.7" y="600" font-size="10" text-anchor="middle" fill="#444">80.0%</text>
+<text x="470.0" y="614" font-size="11" text-anchor="middle" fill="#444">%</text>
 <text x="16" y="79" font-size="11" fill="#111">bielik-11b-v3-instruct</text>
 <rect x="160" y="67" width="620.00" height="14" fill="#72b7b2" opacity="0.85"/>
 <text x="16" y="103" font-size="11" fill="#111">bielik-1.5b-v3</text>
@@ -34,34 +34,38 @@
 <rect x="160" y="163" width="444.57" height="14" fill="#72b7b2" opacity="0.85"/>
 <text x="16" y="199" font-size="11" fill="#111">lfm3-1.7b-base</text>
 <rect x="160" y="187" width="440.18" height="14" fill="#72b7b2" opacity="0.85"/>
-<text x="16" y="223" font-size="11" fill="#111">slayer1b-1.09-k70000</text>
-<rect x="160" y="211" width="397.72" height="14" fill="#72b7b2" opacity="0.85"/>
-<text x="16" y="247" font-size="11" fill="#111">slayer1b-1.09-k40000</text>
-<rect x="160" y="235" width="394.01" height="14" fill="#72b7b2" opacity="0.85"/>
-<text x="16" y="271" font-size="11" fill="#111">slayer1b-1.07-hf</text>
-<rect x="160" y="259" width="357.95" height="14" fill="#72b7b2" opacity="0.85"/>
-<text x="16" y="295" font-size="11" fill="#111">lfm3-1.7b</text>
-<rect x="160" y="283" width="352.22" height="14" fill="#72b7b2" opacity="0.85"/>
-<text x="16" y="319" font-size="11" fill="#111">slayer1b-1.08</text>
-<rect x="160" y="307" width="348.51" height="14" fill="#72b7b2" opacity="0.85"/>
-<text x="16" y="343" font-size="11" fill="#111">slayer1b-1.06</text>
-<rect x="160" y="331" width="316.49" height="14" fill="#72b7b2" opacity="0.85"/>
-<text x="16" y="367" font-size="11" fill="#111">slayer1b-1.05</text>
-<rect x="160" y="355" width="314.97" height="14" fill="#72b7b2" opacity="0.85"/>
-<text x="16" y="391" font-size="11" fill="#111">slayer1b-1.04</text>
-<rect x="160" y="379" width="306.71" height="14" fill="#72b7b2" opacity="0.85"/>
-<text x="16" y="415" font-size="11" fill="#111">slayer1b-1.03</text>
-<rect x="160" y="403" width="287.16" height="14" fill="#72b7b2" opacity="0.85"/>
-<text x="16" y="439" font-size="11" fill="#111">slayer1b-1.02</text>
-<rect x="160" y="427" width="277.05" height="14" fill="#72b7b2" opacity="0.85"/>
-<text x="16" y="463" font-size="11" fill="#111">slayer1b-1.01</text>
-<rect x="160" y="451" width="241.33" height="14" fill="#72b7b2" opacity="0.85"/>
-<text x="16" y="487" font-size="11" fill="#111">slayer1b-1.00</text>
-<rect x="160" y="475" width="179.98" height="14" fill="#72b7b2" opacity="0.85"/>
-<text x="16" y="511" font-size="11" fill="#111">lfm2.5-1.2b-base</text>
-<rect x="160" y="499" width="113.08" height="14" fill="#72b7b2" opacity="0.85"/>
-<line x1="-134.09" y1="506" x2="680.25" y2="506" stroke="#222"/>
-<line x1="-134.09" y1="502" x2="-134.09" y2="510" stroke="#222"/>
-<line x1="680.25" y1="502" x2="680.25" y2="510" stroke="#222"/>
-<text x="279.08" y="511" font-size="10" fill="#111">13.0% †</text>
+<text x="16" y="223" font-size="11" fill="#111">slayer1b-1.10-k2859</text>
+<rect x="160" y="211" width="412.21" height="14" fill="#4c78a8" opacity="0.85"/>
+<text x="16" y="247" font-size="11" fill="#111">slayer1b-1.09-k70000</text>
+<rect x="160" y="235" width="397.72" height="14" fill="#72b7b2" opacity="0.85"/>
+<text x="16" y="271" font-size="11" fill="#111">slayer1b-1.10-k21450</text>
+<rect x="160" y="259" width="397.38" height="14" fill="#4c78a8" opacity="0.85"/>
+<text x="16" y="295" font-size="11" fill="#111">slayer1b-1.09-k40000</text>
+<rect x="160" y="283" width="394.01" height="14" fill="#72b7b2" opacity="0.85"/>
+<text x="16" y="319" font-size="11" fill="#111">slayer1b-1.07-hf</text>
+<rect x="160" y="307" width="357.95" height="14" fill="#72b7b2" opacity="0.85"/>
+<text x="16" y="343" font-size="11" fill="#111">lfm3-1.7b</text>
+<rect x="160" y="331" width="352.22" height="14" fill="#72b7b2" opacity="0.85"/>
+<text x="16" y="367" font-size="11" fill="#111">slayer1b-1.08</text>
+<rect x="160" y="355" width="348.51" height="14" fill="#72b7b2" opacity="0.85"/>
+<text x="16" y="391" font-size="11" fill="#111">slayer1b-1.06</text>
+<rect x="160" y="379" width="316.49" height="14" fill="#72b7b2" opacity="0.85"/>
+<text x="16" y="415" font-size="11" fill="#111">slayer1b-1.05</text>
+<rect x="160" y="403" width="314.97" height="14" fill="#72b7b2" opacity="0.85"/>
+<text x="16" y="439" font-size="11" fill="#111">slayer1b-1.04</text>
+<rect x="160" y="427" width="306.71" height="14" fill="#72b7b2" opacity="0.85"/>
+<text x="16" y="463" font-size="11" fill="#111">slayer1b-1.03</text>
+<rect x="160" y="451" width="287.16" height="14" fill="#72b7b2" opacity="0.85"/>
+<text x="16" y="487" font-size="11" fill="#111">slayer1b-1.02</text>
+<rect x="160" y="475" width="277.05" height="14" fill="#72b7b2" opacity="0.85"/>
+<text x="16" y="511" font-size="11" fill="#111">slayer1b-1.01</text>
+<rect x="160" y="499" width="241.33" height="14" fill="#72b7b2" opacity="0.85"/>
+<text x="16" y="535" font-size="11" fill="#111">slayer1b-1.00</text>
+<rect x="160" y="523" width="179.98" height="14" fill="#72b7b2" opacity="0.85"/>
+<text x="16" y="559" font-size="11" fill="#111">lfm2.5-1.2b-base</text>
+<rect x="160" y="547" width="113.08" height="14" fill="#72b7b2" opacity="0.85"/>
+<line x1="-134.09" y1="554" x2="680.25" y2="554" stroke="#222"/>
+<line x1="-134.09" y1="550" x2="-134.09" y2="558" stroke="#222"/>
+<line x1="680.25" y1="550" x2="680.25" y2="558" stroke="#222"/>
+<text x="279.08" y="559" font-size="10" fill="#111">13.0% †</text>
 </svg>

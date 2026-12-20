@@ -58,106 +58,116 @@
 <circle cx="720.0" cy="70.0" r="3.5" fill="#1f77b4"><title>arc-challenge: 38.4812</title></circle>
 <rect x="730" y="76" width="12" height="12" fill="#1f77b4"/>
 <text x="748" y="86" font-size="10.5" fill="#111">ARC-Challenge</text>
-<path d="M 70.0,350.0 L 124.2,326.6 L 178.3,294.2 L 232.5,283.1 L 286.7,266.2 L 340.8,251.1 L 395.0,240.1 L 449.2,199.1 L 503.3,198.7 L 557.5,103.7 L 611.7,78.3 L 665.8,88.0 L 720.0,70.0" fill="none" stroke="#ff7f0e" stroke-width="2.2"/>
-<circle cx="70.0" cy="350.0" r="3.5" fill="#ff7f0e"><title>hellaswag: 28.4605</title></circle>
-<circle cx="124.2" cy="326.6" r="3.5" fill="#ff7f0e"><title>hellaswag: 30.7708</title></circle>
-<circle cx="178.3" cy="294.2" r="3.5" fill="#ff7f0e"><title>hellaswag: 33.9773</title></circle>
-<circle cx="232.5" cy="283.1" r="3.5" fill="#ff7f0e"><title>hellaswag: 35.0727</title></circle>
-<circle cx="286.7" cy="266.2" r="3.5" fill="#ff7f0e"><title>hellaswag: 36.7357</title></circle>
-<circle cx="340.8" cy="251.1" r="3.5" fill="#ff7f0e"><title>hellaswag: 38.2294</title></circle>
-<circle cx="395.0" cy="240.1" r="3.5" fill="#ff7f0e"><title>hellaswag: 39.3149</title></circle>
-<circle cx="449.2" cy="199.1" r="3.5" fill="#ff7f0e"><title>hellaswag: 43.3679</title></circle>
-<circle cx="503.3" cy="198.7" r="3.5" fill="#ff7f0e"><title>hellaswag: 43.4077</title></circle>
-<circle cx="557.5" cy="103.7" r="3.5" fill="#ff7f0e"><title>hellaswag: 52.7982</title></circle>
-<circle cx="611.7" cy="78.3" r="3.5" fill="#ff7f0e"><title>hellaswag: 55.3077</title></circle>
-<circle cx="665.8" cy="88.0" r="3.5" fill="#ff7f0e"><title>hellaswag: 54.3418</title></circle>
-<circle cx="720.0" cy="70.0" r="3.5" fill="#ff7f0e"><title>hellaswag: 56.1243</title></circle>
+<path d="M 70.0,350.0 L 124.2,299.3 L 178.3,288.9 L 232.5,277.6 L 286.7,256.8 L 340.8,239.5 L 395.0,245.1 L 449.2,171.0 L 503.3,185.7 L 557.5,100.8 L 611.7,105.1 L 665.8,100.3 L 720.0,70.0" fill="none" stroke="#ff7f0e" stroke-width="2.2"/>
+<circle cx="70.0" cy="350.0" r="3.5" fill="#ff7f0e"><title>arc-easy: 42.4242</title></circle>
+<circle cx="124.2" cy="299.3" r="3.5" fill="#ff7f0e"><title>arc-easy: 47.3485</title></circle>
+<circle cx="178.3" cy="288.9" r="3.5" fill="#ff7f0e"><title>arc-easy: 48.3586</title></circle>
+<circle cx="232.5" cy="277.6" r="3.5" fill="#ff7f0e"><title>arc-easy: 49.4529</title></circle>
+<circle cx="286.7" cy="256.8" r="3.5" fill="#ff7f0e"><title>arc-easy: 51.4731</title></circle>
+<circle cx="340.8" cy="239.5" r="3.5" fill="#ff7f0e"><title>arc-easy: 53.1566</title></circle>
+<circle cx="395.0" cy="245.1" r="3.5" fill="#ff7f0e"><title>arc-easy: 52.6094</title></circle>
+<circle cx="449.2" cy="171.0" r="3.5" fill="#ff7f0e"><title>arc-easy: 59.8064</title></circle>
+<circle cx="503.3" cy="185.7" r="3.5" fill="#ff7f0e"><title>arc-easy: 58.3754</title></circle>
+<circle cx="557.5" cy="100.8" r="3.5" fill="#ff7f0e"><title>arc-easy: 66.6246</title></circle>
+<circle cx="611.7" cy="105.1" r="3.5" fill="#ff7f0e"><title>arc-easy: 66.2037</title></circle>
+<circle cx="665.8" cy="100.3" r="3.5" fill="#ff7f0e"><title>arc-easy: 66.6667</title></circle>
+<circle cx="720.0" cy="70.0" r="3.5" fill="#ff7f0e"><title>arc-easy: 69.6128</title></circle>
 <rect x="730" y="94" width="12" height="12" fill="#ff7f0e"/>
-<text x="748" y="104" font-size="10.5" fill="#111">HellaSwag</text>
-<path d="M 70.0,350.0 L 124.2,328.8 L 178.3,295.6 L 232.5,265.4 L 286.7,258.3 L 340.8,235.2 L 395.0,229.1 L 449.2,176.8 L 503.3,190.9 L 557.5,98.2 L 611.7,70.0 L 665.8,102.2 L 720.0,86.1" fill="none" stroke="#2ca02c" stroke-width="2.2"/>
-<circle cx="70.0" cy="350.0" r="3.5" fill="#2ca02c"><title>piqa: 57.617</title></circle>
-<circle cx="124.2" cy="328.8" r="3.5" fill="#2ca02c"><title>piqa: 58.7595</title></circle>
-<circle cx="178.3" cy="295.6" r="3.5" fill="#2ca02c"><title>piqa: 60.555</title></circle>
-<circle cx="232.5" cy="265.4" r="3.5" fill="#2ca02c"><title>piqa: 62.1872</title></circle>
-<circle cx="286.7" cy="258.3" r="3.5" fill="#2ca02c"><title>piqa: 62.568</title></circle>
-<circle cx="340.8" cy="235.2" r="3.5" fill="#2ca02c"><title>piqa: 63.8194</title></circle>
-<circle cx="395.0" cy="229.1" r="3.5" fill="#2ca02c"><title>piqa: 64.1458</title></circle>
-<circle cx="449.2" cy="176.8" r="3.5" fill="#2ca02c"><title>piqa: 66.975</title></circle>
-<circle cx="503.3" cy="190.9" r="3.5" fill="#2ca02c"><title>piqa: 66.2133</title></circle>
-<circle cx="557.5" cy="98.2" r="3.5" fill="#2ca02c"><title>piqa: 71.2187</title></circle>
-<circle cx="611.7" cy="70.0" r="3.5" fill="#2ca02c"><title>piqa: 72.7421</title></circle>
-<circle cx="665.8" cy="102.2" r="3.5" fill="#2ca02c"><title>piqa: 71.0011</title></circle>
-<circle cx="720.0" cy="86.1" r="3.5" fill="#2ca02c"><title>piqa: 71.8716</title></circle>
+<text x="748" y="104" font-size="10.5" fill="#111">ARC-Easy</text>
+<path d="M 70.0,350.0 L 124.2,264.2 L 178.3,246.4 L 232.5,218.0 L 286.7,231.1 L 340.8,155.1 L 395.0,153.1 L 449.2,130.6 L 503.3,106.8 L 557.5,70.0 L 611.7,70.2 L 665.8,153.8 L 720.0,82.1" fill="none" stroke="#2ca02c" stroke-width="2.2"/>
+<circle cx="70.0" cy="350.0" r="3.5" fill="#2ca02c"><title>blimp: 73.8164</title></circle>
+<circle cx="124.2" cy="264.2" r="3.5" fill="#2ca02c"><title>blimp: 76.1642</title></circle>
+<circle cx="178.3" cy="246.4" r="3.5" fill="#2ca02c"><title>blimp: 76.6522</title></circle>
+<circle cx="232.5" cy="218.0" r="3.5" fill="#2ca02c"><title>blimp: 77.4284</title></circle>
+<circle cx="286.7" cy="231.1" r="3.5" fill="#2ca02c"><title>blimp: 77.0701</title></circle>
+<circle cx="340.8" cy="155.1" r="3.5" fill="#2ca02c"><title>blimp: 79.1522</title></circle>
+<circle cx="395.0" cy="153.1" r="3.5" fill="#2ca02c"><title>blimp: 79.206</title></circle>
+<circle cx="449.2" cy="130.6" r="3.5" fill="#2ca02c"><title>blimp: 79.8224</title></circle>
+<circle cx="503.3" cy="106.8" r="3.5" fill="#2ca02c"><title>blimp: 80.4731</title></circle>
+<circle cx="557.5" cy="70.0" r="3.5" fill="#2ca02c"><title>blimp: 81.4806</title></circle>
+<circle cx="611.7" cy="70.2" r="3.5" fill="#2ca02c"><title>blimp: 81.4761</title></circle>
+<circle cx="665.8" cy="153.8" r="3.5" fill="#2ca02c"><title>blimp: 79.1866</title></circle>
+<circle cx="720.0" cy="82.1" r="3.5" fill="#2ca02c"><title>blimp: 81.1493</title></circle>
 <rect x="730" y="112" width="12" height="12" fill="#2ca02c"/>
-<text x="748" y="122" font-size="10.5" fill="#111">PIQA</text>
-<path d="M 70.0,350.0 L 124.2,293.0 L 178.3,281.3 L 232.5,268.7 L 286.7,245.3 L 340.8,225.8 L 395.0,232.2 L 449.2,148.9 L 503.3,165.4 L 557.5,70.0 L 611.7,74.9" fill="none" stroke="#d62728" stroke-width="2.2"/>
-<circle cx="70.0" cy="350.0" r="3.5" fill="#d62728"><title>arc-easy: 42.4242</title></circle>
-<circle cx="124.2" cy="293.0" r="3.5" fill="#d62728"><title>arc-easy: 47.3485</title></circle>
-<circle cx="178.3" cy="281.3" r="3.5" fill="#d62728"><title>arc-easy: 48.3586</title></circle>
-<circle cx="232.5" cy="268.7" r="3.5" fill="#d62728"><title>arc-easy: 49.4529</title></circle>
-<circle cx="286.7" cy="245.3" r="3.5" fill="#d62728"><title>arc-easy: 51.4731</title></circle>
-<circle cx="340.8" cy="225.8" r="3.5" fill="#d62728"><title>arc-easy: 53.1566</title></circle>
-<circle cx="395.0" cy="232.2" r="3.5" fill="#d62728"><title>arc-easy: 52.6094</title></circle>
-<circle cx="449.2" cy="148.9" r="3.5" fill="#d62728"><title>arc-easy: 59.8064</title></circle>
-<circle cx="503.3" cy="165.4" r="3.5" fill="#d62728"><title>arc-easy: 58.3754</title></circle>
-<circle cx="557.5" cy="70.0" r="3.5" fill="#d62728"><title>arc-easy: 66.6246</title></circle>
-<circle cx="611.7" cy="74.9" r="3.5" fill="#d62728"><title>arc-easy: 66.2037</title></circle>
+<text x="748" y="122" font-size="10.5" fill="#111">BLiMP</text>
+<path d="M 70.0,350.0 L 124.2,326.6 L 178.3,294.2 L 232.5,283.1 L 286.7,266.2 L 340.8,251.1 L 395.0,240.1 L 449.2,199.1 L 503.3,198.7 L 557.5,103.7 L 611.7,78.3 L 665.8,88.0 L 720.0,70.0" fill="none" stroke="#d62728" stroke-width="2.2"/>
+<circle cx="70.0" cy="350.0" r="3.5" fill="#d62728"><title>hellaswag: 28.4605</title></circle>
+<circle cx="124.2" cy="326.6" r="3.5" fill="#d62728"><title>hellaswag: 30.7708</title></circle>
+<circle cx="178.3" cy="294.2" r="3.5" fill="#d62728"><title>hellaswag: 33.9773</title></circle>
+<circle cx="232.5" cy="283.1" r="3.5" fill="#d62728"><title>hellaswag: 35.0727</title></circle>
+<circle cx="286.7" cy="266.2" r="3.5" fill="#d62728"><title>hellaswag: 36.7357</title></circle>
+<circle cx="340.8" cy="251.1" r="3.5" fill="#d62728"><title>hellaswag: 38.2294</title></circle>
+<circle cx="395.0" cy="240.1" r="3.5" fill="#d62728"><title>hellaswag: 39.3149</title></circle>
+<circle cx="449.2" cy="199.1" r="3.5" fill="#d62728"><title>hellaswag: 43.3679</title></circle>
+<circle cx="503.3" cy="198.7" r="3.5" fill="#d62728"><title>hellaswag: 43.4077</title></circle>
+<circle cx="557.5" cy="103.7" r="3.5" fill="#d62728"><title>hellaswag: 52.7982</title></circle>
+<circle cx="611.7" cy="78.3" r="3.5" fill="#d62728"><title>hellaswag: 55.3077</title></circle>
+<circle cx="665.8" cy="88.0" r="3.5" fill="#d62728"><title>hellaswag: 54.3418</title></circle>
+<circle cx="720.0" cy="70.0" r="3.5" fill="#d62728"><title>hellaswag: 56.1243</title></circle>
 <rect x="730" y="130" width="12" height="12" fill="#d62728"/>
-<text x="748" y="140" font-size="10.5" fill="#111">ARC-Easy</text>
-<path d="M 70.0,350.0 L 124.2,264.2 L 178.3,246.4 L 232.5,218.0 L 286.7,231.1 L 340.8,155.1 L 395.0,153.1 L 449.2,130.6 L 503.3,106.8 L 557.5,70.0 L 611.7,70.2" fill="none" stroke="#9467bd" stroke-width="2.2"/>
-<circle cx="70.0" cy="350.0" r="3.5" fill="#9467bd"><title>blimp: 73.8164</title></circle>
-<circle cx="124.2" cy="264.2" r="3.5" fill="#9467bd"><title>blimp: 76.1642</title></circle>
-<circle cx="178.3" cy="246.4" r="3.5" fill="#9467bd"><title>blimp: 76.6522</title></circle>
-<circle cx="232.5" cy="218.0" r="3.5" fill="#9467bd"><title>blimp: 77.4284</title></circle>
-<circle cx="286.7" cy="231.1" r="3.5" fill="#9467bd"><title>blimp: 77.0701</title></circle>
-<circle cx="340.8" cy="155.1" r="3.5" fill="#9467bd"><title>blimp: 79.1522</title></circle>
-<circle cx="395.0" cy="153.1" r="3.5" fill="#9467bd"><title>blimp: 79.206</title></circle>
-<circle cx="449.2" cy="130.6" r="3.5" fill="#9467bd"><title>blimp: 79.8224</title></circle>
-<circle cx="503.3" cy="106.8" r="3.5" fill="#9467bd"><title>blimp: 80.4731</title></circle>
-<circle cx="557.5" cy="70.0" r="3.5" fill="#9467bd"><title>blimp: 81.4806</title></circle>
-<circle cx="611.7" cy="70.2" r="3.5" fill="#9467bd"><title>blimp: 81.4761</title></circle>
+<text x="748" y="140" font-size="10.5" fill="#111">HellaSwag</text>
+<path d="M 70.0,350.0 L 124.2,276.0 L 178.3,233.0 L 232.5,220.8 L 286.7,197.2 L 340.8,187.2 L 395.0,185.4 L 449.2,135.4 L 503.3,146.8 L 557.5,91.9 L 611.7,87.5 L 665.8,87.9 L 720.0,70.0" fill="none" stroke="#9467bd" stroke-width="2.2"/>
+<circle cx="70.0" cy="350.0" r="3.5" fill="#9467bd"><title>lambada: 20.7258</title></circle>
+<circle cx="124.2" cy="276.0" r="3.5" fill="#9467bd"><title>lambada: 27.7896</title></circle>
+<circle cx="178.3" cy="233.0" r="3.5" fill="#9467bd"><title>lambada: 31.9037</title></circle>
+<circle cx="232.5" cy="220.8" r="3.5" fill="#9467bd"><title>lambada: 33.0681</title></circle>
+<circle cx="286.7" cy="197.2" r="3.5" fill="#9467bd"><title>lambada: 35.3192</title></circle>
+<circle cx="340.8" cy="187.2" r="3.5" fill="#9467bd"><title>lambada: 36.2701</title></circle>
+<circle cx="395.0" cy="185.4" r="3.5" fill="#9467bd"><title>lambada: 36.4448</title></circle>
+<circle cx="449.2" cy="135.4" r="3.5" fill="#9467bd"><title>lambada: 41.2187</title></circle>
+<circle cx="503.3" cy="146.8" r="3.5" fill="#9467bd"><title>lambada: 40.132</title></circle>
+<circle cx="557.5" cy="91.9" r="3.5" fill="#9467bd"><title>lambada: 45.3716</title></circle>
+<circle cx="611.7" cy="87.5" r="3.5" fill="#9467bd"><title>lambada: 45.7986</title></circle>
+<circle cx="665.8" cy="87.9" r="3.5" fill="#9467bd"><title>lambada: 45.7598</title></circle>
+<circle cx="720.0" cy="70.0" r="3.5" fill="#9467bd"><title>lambada: 47.4675</title></circle>
 <rect x="730" y="148" width="12" height="12" fill="#9467bd"/>
-<text x="748" y="158" font-size="10.5" fill="#111">BLiMP</text>
-<path d="M 70.0,350.0 L 124.2,287.6 L 178.3,267.5 L 232.5,257.6 L 286.7,237.2 L 340.8,211.0 L 395.0,196.7 L 449.2,147.8 L 503.3,173.1 L 557.5,99.7 L 611.7,70.0" fill="none" stroke="#8c564b" stroke-width="2.2"/>
-<circle cx="70.0" cy="350.0" r="3.5" fill="#8c564b"><title>ewok: 52.9607</title></circle>
-<circle cx="124.2" cy="287.6" r="3.5" fill="#8c564b"><title>ewok: 55.407</title></circle>
-<circle cx="178.3" cy="267.5" r="3.5" fill="#8c564b"><title>ewok: 56.1957</title></circle>
-<circle cx="232.5" cy="257.6" r="3.5" fill="#8c564b"><title>ewok: 56.5844</title></circle>
-<circle cx="286.7" cy="237.2" r="3.5" fill="#8c564b"><title>ewok: 57.3845</title></circle>
-<circle cx="340.8" cy="211.0" r="3.5" fill="#8c564b"><title>ewok: 58.4134</title></circle>
-<circle cx="395.0" cy="196.7" r="3.5" fill="#8c564b"><title>ewok: 58.9735</title></circle>
-<circle cx="449.2" cy="147.8" r="3.5" fill="#8c564b"><title>ewok: 60.8939</title></circle>
-<circle cx="503.3" cy="173.1" r="3.5" fill="#8c564b"><title>ewok: 59.8994</title></circle>
-<circle cx="557.5" cy="99.7" r="3.5" fill="#8c564b"><title>ewok: 62.7801</title></circle>
-<circle cx="611.7" cy="70.0" r="3.5" fill="#8c564b"><title>ewok: 63.946</title></circle>
+<text x="748" y="158" font-size="10.5" fill="#111">LAMBADA</text>
+<path d="M 70.0,339.9 L 124.2,307.7 L 178.3,299.6 L 232.5,309.7 L 286.7,350.0 L 340.8,305.7 L 395.0,289.6 L 449.2,194.9 L 503.3,233.2 L 557.5,251.3 L 611.7,279.5 L 665.8,70.0 L 720.0,152.6" fill="none" stroke="#8c564b" stroke-width="2.2"/>
+<circle cx="70.0" cy="339.9" r="3.5" fill="#8c564b"><title>mathqa: 21.0385</title></circle>
+<circle cx="124.2" cy="307.7" r="3.5" fill="#8c564b"><title>mathqa: 21.5745</title></circle>
+<circle cx="178.3" cy="299.6" r="3.5" fill="#8c564b"><title>mathqa: 21.7085</title></circle>
+<circle cx="232.5" cy="309.7" r="3.5" fill="#8c564b"><title>mathqa: 21.541</title></circle>
+<circle cx="286.7" cy="350.0" r="3.5" fill="#8c564b"><title>mathqa: 20.871</title></circle>
+<circle cx="340.8" cy="305.7" r="3.5" fill="#8c564b"><title>mathqa: 21.608</title></circle>
+<circle cx="395.0" cy="289.6" r="3.5" fill="#8c564b"><title>mathqa: 21.876</title></circle>
+<circle cx="449.2" cy="194.9" r="3.5" fill="#8c564b"><title>mathqa: 23.4506</title></circle>
+<circle cx="503.3" cy="233.2" r="3.5" fill="#8c564b"><title>mathqa: 22.8141</title></circle>
+<circle cx="557.5" cy="251.3" r="3.5" fill="#8c564b"><title>mathqa: 22.5126</title></circle>
+<circle cx="611.7" cy="279.5" r="3.5" fill="#8c564b"><title>mathqa: 22.0436</title></circle>
+<circle cx="665.8" cy="70.0" r="3.5" fill="#8c564b"><title>mathqa: 25.5276</title></circle>
+<circle cx="720.0" cy="152.6" r="3.5" fill="#8c564b"><title>mathqa: 24.1541</title></circle>
 <rect x="730" y="166" width="12" height="12" fill="#8c564b"/>
-<text x="748" y="176" font-size="10.5" fill="#111">EWoK</text>
-<path d="M 70.0,350.0 L 124.2,271.1 L 178.3,225.2 L 232.5,212.2 L 286.7,187.0 L 340.8,176.4 L 395.0,174.5 L 449.2,121.1 L 503.3,133.3 L 557.5,74.8 L 611.7,70.0" fill="none" stroke="#e377c2" stroke-width="2.2"/>
-<circle cx="70.0" cy="350.0" r="3.5" fill="#e377c2"><title>lambada: 20.7258</title></circle>
-<circle cx="124.2" cy="271.1" r="3.5" fill="#e377c2"><title>lambada: 27.7896</title></circle>
-<circle cx="178.3" cy="225.2" r="3.5" fill="#e377c2"><title>lambada: 31.9037</title></circle>
-<circle cx="232.5" cy="212.2" r="3.5" fill="#e377c2"><title>lambada: 33.0681</title></circle>
-<circle cx="286.7" cy="187.0" r="3.5" fill="#e377c2"><title>lambada: 35.3192</title></circle>
-<circle cx="340.8" cy="176.4" r="3.5" fill="#e377c2"><title>lambada: 36.2701</title></circle>
-<circle cx="395.0" cy="174.5" r="3.5" fill="#e377c2"><title>lambada: 36.4448</title></circle>
-<circle cx="449.2" cy="121.1" r="3.5" fill="#e377c2"><title>lambada: 41.2187</title></circle>
-<circle cx="503.3" cy="133.3" r="3.5" fill="#e377c2"><title>lambada: 40.132</title></circle>
-<circle cx="557.5" cy="74.8" r="3.5" fill="#e377c2"><title>lambada: 45.3716</title></circle>
-<circle cx="611.7" cy="70.0" r="3.5" fill="#e377c2"><title>lambada: 45.7986</title></circle>
+<text x="748" y="176" font-size="10.5" fill="#111">MathQA</text>
+<path d="M 70.0,77.7 L 124.2,91.7 L 178.3,79.1 L 232.5,70.0 L 286.7,98.7 L 340.8,85.4 L 395.0,83.3 L 449.2,133.0 L 503.3,94.5 L 557.5,128.8 L 611.7,193.2 L 665.8,350.0 L 720.0,240.8" fill="none" stroke="#e377c2" stroke-width="2.2"/>
+<circle cx="70.0" cy="77.7" r="3.5" fill="#e377c2"><title>medmcqa: 31.7954</title></circle>
+<circle cx="124.2" cy="91.7" r="3.5" fill="#e377c2"><title>medmcqa: 31.3172</title></circle>
+<circle cx="178.3" cy="79.1" r="3.5" fill="#e377c2"><title>medmcqa: 31.7475</title></circle>
+<circle cx="232.5" cy="70.0" r="3.5" fill="#e377c2"><title>medmcqa: 32.0583</title></circle>
+<circle cx="286.7" cy="98.7" r="3.5" fill="#e377c2"><title>medmcqa: 31.0782</title></circle>
+<circle cx="340.8" cy="85.4" r="3.5" fill="#e377c2"><title>medmcqa: 31.5324</title></circle>
+<circle cx="395.0" cy="83.3" r="3.5" fill="#e377c2"><title>medmcqa: 31.6041</title></circle>
+<circle cx="449.2" cy="133.0" r="3.5" fill="#e377c2"><title>medmcqa: 29.9068</title></circle>
+<circle cx="503.3" cy="94.5" r="3.5" fill="#e377c2"><title>medmcqa: 31.2216</title></circle>
+<circle cx="557.5" cy="128.8" r="3.5" fill="#e377c2"><title>medmcqa: 30.0502</title></circle>
+<circle cx="611.7" cy="193.2" r="3.5" fill="#e377c2"><title>medmcqa: 27.8508</title></circle>
+<circle cx="665.8" cy="350.0" r="3.5" fill="#e377c2"><title>medmcqa: 22.4958</title></circle>
+<circle cx="720.0" cy="240.8" r="3.5" fill="#e377c2"><title>medmcqa: 26.2252</title></circle>
 <rect x="730" y="184" width="12" height="12" fill="#e377c2"/>
-<text x="748" y="194" font-size="10.5" fill="#111">LAMBADA</text>
-<path d="M 70.0,331.8 L 124.2,273.6 L 178.3,259.1 L 232.5,277.3 L 286.7,350.0 L 340.8,270.0 L 395.0,240.9 L 449.2,70.0 L 503.3,139.1 L 557.5,171.8 L 611.7,222.7" fill="none" stroke="#17becf" stroke-width="2.2"/>
-<circle cx="70.0" cy="331.8" r="3.5" fill="#17becf"><title>mathqa: 21.0385</title></circle>
-<circle cx="124.2" cy="273.6" r="3.5" fill="#17becf"><title>mathqa: 21.5745</title></circle>
-<circle cx="178.3" cy="259.1" r="3.5" fill="#17becf"><title>mathqa: 21.7085</title></circle>
-<circle cx="232.5" cy="277.3" r="3.5" fill="#17becf"><title>mathqa: 21.541</title></circle>
-<circle cx="286.7" cy="350.0" r="3.5" fill="#17becf"><title>mathqa: 20.871</title></circle>
-<circle cx="340.8" cy="270.0" r="3.5" fill="#17becf"><title>mathqa: 21.608</title></circle>
-<circle cx="395.0" cy="240.9" r="3.5" fill="#17becf"><title>mathqa: 21.876</title></circle>
-<circle cx="449.2" cy="70.0" r="3.5" fill="#17becf"><title>mathqa: 23.4506</title></circle>
-<circle cx="503.3" cy="139.1" r="3.5" fill="#17becf"><title>mathqa: 22.8141</title></circle>
-<circle cx="557.5" cy="171.8" r="3.5" fill="#17becf"><title>mathqa: 22.5126</title></circle>
-<circle cx="611.7" cy="222.7" r="3.5" fill="#17becf"><title>mathqa: 22.0436</title></circle>
+<text x="748" y="194" font-size="10.5" fill="#111">MedMCQA</text>
+<path d="M 70.0,350.0 L 124.2,233.9 L 178.3,192.9 L 232.5,220.2 L 286.7,70.0 L 340.8,179.3 L 395.0,213.4 L 449.2,152.0 L 503.3,179.3 L 557.5,220.2 L 611.7,309.0 L 665.8,179.3 L 720.0,247.6" fill="none" stroke="#17becf" stroke-width="2.2"/>
+<circle cx="70.0" cy="350.0" r="3.5" fill="#17becf"><title>multiblimp-pl: 97.9829</title></circle>
+<circle cx="124.2" cy="233.9" r="3.5" fill="#17becf"><title>multiblimp-pl: 98.5024</title></circle>
+<circle cx="178.3" cy="192.9" r="3.5" fill="#17becf"><title>multiblimp-pl: 98.6858</title></circle>
+<circle cx="232.5" cy="220.2" r="3.5" fill="#17becf"><title>multiblimp-pl: 98.5636</title></circle>
+<circle cx="286.7" cy="70.0" r="3.5" fill="#17becf"><title>multiblimp-pl: 99.2359</title></circle>
+<circle cx="340.8" cy="179.3" r="3.5" fill="#17becf"><title>multiblimp-pl: 98.7469</title></circle>
+<circle cx="395.0" cy="213.4" r="3.5" fill="#17becf"><title>multiblimp-pl: 98.5941</title></circle>
+<circle cx="449.2" cy="152.0" r="3.5" fill="#17becf"><title>multiblimp-pl: 98.8692</title></circle>
+<circle cx="503.3" cy="179.3" r="3.5" fill="#17becf"><title>multiblimp-pl: 98.7469</title></circle>
+<circle cx="557.5" cy="220.2" r="3.5" fill="#17becf"><title>multiblimp-pl: 98.5636</title></circle>
+<circle cx="611.7" cy="309.0" r="3.5" fill="#17becf"><title>multiblimp-pl: 98.1663</title></circle>
+<circle cx="665.8" cy="179.3" r="3.5" fill="#17becf"><title>multiblimp-pl: 98.7469</title></circle>
+<circle cx="720.0" cy="247.6" r="3.5" fill="#17becf"><title>multiblimp-pl: 98.4413</title></circle>
 <rect x="730" y="202" width="12" height="12" fill="#17becf"/>
-<text x="748" y="212" font-size="10.5" fill="#111">MathQA</text>
+<text x="748" y="212" font-size="10.5" fill="#111">MultiBLiMP PL</text>
 </svg>
