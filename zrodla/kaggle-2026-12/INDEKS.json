@@ -1,0 +1,194 @@
+{
+ "opis": "Publiczne wersje surowych wierszy sesji Kaggle 2026-12 (kernel leaderboard-kaggle-braki). Oczyszczenie: korzen katalogu pracy -> PRACA, korzen katalogu wynikow Kaggle -> KAGGLE, nazwa konta -> KONTO. Wartosci liczbowe (score, n) bez zmian; SHA-256 wersji pierwotnej to wartosc, ktora wczesniej nioslo pole source.sha256.",
+ "pozycje": [
+  {
+   "wynik": "slayer1b-1.10-k21450__arc-easy__acc__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k21450",
+   "test": "T51",
+   "surowy": "slayer1b-1.10-k21450__T51.json",
+   "sha256_pierwotny": "7cc8ac6a1c5bd52aceecd5090bb31db7c9dbe7197c82739b24432ace69b86ddd",
+   "sha256_publiczny": "ff07772d83686a9e25df3b6de5f66a79c59ad8c344f58c25ffe72547f287690b",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k21450__blimp__acc__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k21450",
+   "test": "T01",
+   "surowy": "slayer1b-1.10-k21450__T01.json",
+   "sha256_pierwotny": "a47492b61f6e72d4b0116a5d9b12af3b2792ebf87e81d9de6373493aa03c7959",
+   "sha256_publiczny": "a5d60b68afbe9cb5b1782af35f2345c7b840b9265ee6b460f4f1973c2024d384",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k21450__lambada__acc__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k21450",
+   "test": "T17",
+   "surowy": "slayer1b-1.10-k21450__T17.json",
+   "sha256_pierwotny": "c12b1e7f1dfcb9491926149044ecfc376e48782c5bc2a8fd2480644b535dad2c",
+   "sha256_publiczny": "b9d442bbe5420c0ba97b47800469154413ffcbacc59927b794e9d3fdff727288",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k21450__mathqa__acc_norm__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k21450",
+   "test": "T19",
+   "surowy": "slayer1b-1.10-k21450__T19.json",
+   "sha256_pierwotny": "c2d5a473c68d04a8d5b07caf5661b7b42e5c86f49b2126152d47ead7d31e9df9",
+   "sha256_publiczny": "03d88469a5ddfb2946520353eb5055dc2fa59e8986e7c78cc6f478f35de23743",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k21450__medmcqa__acc__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k21450",
+   "test": "T45",
+   "surowy": "slayer1b-1.10-k21450__T45.json",
+   "sha256_pierwotny": "b1a15f5ae8fda1ddf8d9b25d883058d63e63f4f866e2753feaccf000f6f707be",
+   "sha256_publiczny": "e9c5f8521f0b515baf84e48f33cf880cd8a55e420ac53d3f90ce184f9d32adc0",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k21450__multiblimp-pl__accuracy__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k21450",
+   "test": "T04",
+   "surowy": "slayer1b-1.10-k21450__T04.json",
+   "sha256_pierwotny": "90e3a275963e8bd75ce7b70b911e7030e4e5d6fedae0366a5633016326cd4e5b",
+   "sha256_publiczny": "e703d91a747096698a277ae3289428cc5eb14e66ba008dd1ee2bc5ae8e4d21d5",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k21450__pubmedqa__acc__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k21450",
+   "test": "T44",
+   "surowy": "slayer1b-1.10-k21450__T44.json",
+   "sha256_pierwotny": "2ea78a72944a65e160c1a8dfe9b71c00f419fed6bc60247f324464a77124af27",
+   "sha256_publiczny": "6c4802da3df1e2ce1a0100806de2aad31a6df68868a40918244b74e568ad0a09",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k21450__social-iqa__acc__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k21450",
+   "test": "T46",
+   "surowy": "slayer1b-1.10-k21450__T46.json",
+   "sha256_pierwotny": "7f1967dbb85cf4aac71f7165913392aa806244ccb19507ef41aa1bbcf97112a7",
+   "sha256_publiczny": "e0a3425a290f6a4a7ce3765d5f0f4e29b1b177b6bcdea95b5c454bf7efe59b27",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k21450__winogrande__acc__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k21450",
+   "test": "T07",
+   "surowy": "slayer1b-1.10-k21450__T07.json",
+   "sha256_pierwotny": "ec7adbad497c9b29a4d4ffd5b5c54acce24f098f5f96d64ba4b2b6272106f76d",
+   "sha256_publiczny": "aaef79c3c8b371c88c3b7e4a7dea02632cb4c59e14f44bd7decc11a9e9bc297c",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k21450__wsc273__acc__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k21450",
+   "test": "T14",
+   "surowy": "slayer1b-1.10-k21450__T14.json",
+   "sha256_pierwotny": "4c4fc2daca0cb01f38de3d989859b3b1f29af9738d492cea810efc1fcfa44637",
+   "sha256_publiczny": "520d3df957d2d91b9a2dfdd18fa85b7fa829556a4038b0a0b529d8bdedf43eac",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k2859__arc-easy__acc__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k2859",
+   "test": "T51",
+   "surowy": "slayer1b-1.10-k2859__T51.json",
+   "sha256_pierwotny": "d04d655971272ae1de37d967dc274c644422084c7ffce0f64998f4222bbdd91c",
+   "sha256_publiczny": "a1436991a63d38c866a3327c8e6bd808d646cfc22382d5086278a350dd0b8f67",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k2859__blimp__acc__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k2859",
+   "test": "T01",
+   "surowy": "slayer1b-1.10-k2859__T01.json",
+   "sha256_pierwotny": "f750a967dc69f8a2c7fd3502f9b5c1464510f7ed7d7211ce9f141c5edc7ee64d",
+   "sha256_publiczny": "70c1d124163fb849978719bb1450e16c775045d6368f659f6b32e25feecc7538",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k2859__lambada__acc__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k2859",
+   "test": "T17",
+   "surowy": "slayer1b-1.10-k2859__T17.json",
+   "sha256_pierwotny": "96f1c5819de4f95590ce8cf7987e3aa8e5720e909fb8df3f5d30ad196b6b8289",
+   "sha256_publiczny": "7f8eeafa9c7d90c577b8caef4a0b04960d6b6a611ad95fcd17a833a9318aed8d",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k2859__mathqa__acc_norm__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k2859",
+   "test": "T19",
+   "surowy": "slayer1b-1.10-k2859__T19.json",
+   "sha256_pierwotny": "520775c3195fcb8c0843e650f38ae2959edb85d510800ba2731932a404e0b5d2",
+   "sha256_publiczny": "b5c6d157241aa0464ee24ae2e9fdc633edece82328859f7d33744775776207aa",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k2859__medmcqa__acc__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k2859",
+   "test": "T45",
+   "surowy": "slayer1b-1.10-k2859__T45.json",
+   "sha256_pierwotny": "f40998a1c4c0a51f8f027d1ee8e8517ca7a29aacdbd5136213314d1016429f8d",
+   "sha256_publiczny": "de3133f41ada1a1c28e54bdb666c805b3df8073b9b4ae48585760d47f9c0d738",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k2859__multiblimp-pl__accuracy__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k2859",
+   "test": "T04",
+   "surowy": "slayer1b-1.10-k2859__T04.json",
+   "sha256_pierwotny": "a719d1314f0c74716febe0cfe9bebc80cac4d761796ad8bc5089b42c060a51b8",
+   "sha256_publiczny": "138f2811bd410b95f8c75f1c4e24a89193ee9f7ae37e21c139593c1691d4b1ad",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k2859__pubmedqa__acc__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k2859",
+   "test": "T44",
+   "surowy": "slayer1b-1.10-k2859__T44.json",
+   "sha256_pierwotny": "dcaed869aca31b13597ba4fbbb40a39aa9ed6dcf2a6c462f3f452c2e52310249",
+   "sha256_publiczny": "dad79a70807d1abdc5f40baeea40b7db0df4aa399a8b588e3239691c0e80cd40",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k2859__social-iqa__acc__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k2859",
+   "test": "T46",
+   "surowy": "slayer1b-1.10-k2859__T46.json",
+   "sha256_pierwotny": "eeec927235d0df30a679922441de779ab041e3e1ca7c016b0c68f6c2576ede4e",
+   "sha256_publiczny": "f0e28892626ddc3e62f5fe1c9bd48f8950f5cb0ac73806707335a950363ece83",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k2859__wikitext-2__byte_perplexity__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k2859",
+   "test": "T03",
+   "surowy": "slayer1b-1.10-k2859__T03.json",
+   "sha256_pierwotny": "9e57a3734f8d1404f1338cc6534c6fe7c6d66346a8c169b21118d0778563ca0a",
+   "sha256_publiczny": "e0c65a90ab10d6552a2e427e408edeed8d01d8672d0e09b7620d67ecc19265b0",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k2859__winogrande__acc__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k2859",
+   "test": "T07",
+   "surowy": "slayer1b-1.10-k2859__T07.json",
+   "sha256_pierwotny": "fbd9e8081e9f6f8da45572773e9aaa98ddf5394ad25f6d1259453ca3a1c51e00",
+   "sha256_publiczny": "fd7a6b9433d93bae57f75463a4796502a6776b9b32abb92056f34e9fe8ffe5e2",
+   "zmieniony": true
+  },
+  {
+   "wynik": "slayer1b-1.10-k2859__wsc273__acc__float32_one_BOS.json",
+   "model": "slayer1b-1.10-k2859",
+   "test": "T14",
+   "surowy": "slayer1b-1.10-k2859__T14.json",
+   "sha256_pierwotny": "e646d14d91851681396a1af4e186c728a129c451f6ee1ce2315dae8fd810eff3",
+   "sha256_publiczny": "f7b7259c51db0dccc0bf755ac888b0f9792a7862988ae21c1a36bce4dd08261f",
+   "zmieniony": true
+  }
+ ]
+}
