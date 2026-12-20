@@ -34,11 +34,11 @@
     "variant": "float32, one BOS"
   },
   "source": {
-    "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
-    "path": "kaggle leaderboard-kaggle-braki: slayer1b-1.10-k21450__T04.json",
-    "repo": "slayerlabs/benchmarks-fabryka-ai",
-    "sha256": "90e3a275963e8bd75ce7b70b911e7030e4e5d6fedae0366a5633016326cd4e5b",
-    "url_missing_reason": "Wynik własny z 20.12.2026, bieg na Kaggle; skrypt ewaluuj.py z repozytorium Bench w podanym commicie. Surowe pliki wyników nie są publiczne."
+    "commit": "7ce2122b5ffbd9333c6399b9c6f263f8cf9ce2f9",
+    "path": "zrodla/kaggle-2026-12/slayer1b-1.10-k21450__T04.json",
+    "repo": "adgr3/leaderboard-pl",
+    "sha256": "e703d91a747096698a277ae3289428cc5eb14e66ba008dd1ee2bc5ae8e4d21d5",
+    "url": "https://github.com/adgr3/leaderboard-pl/blob/7ce2122b5ffbd9333c6399b9c6f263f8cf9ce2f9/zrodla/kaggle-2026-12/slayer1b-1.10-k21450__T04.json"
   },
   "status": "measured",
   "stderr": 0.19446455980388144,

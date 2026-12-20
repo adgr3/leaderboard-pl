@@ -72,6 +72,7 @@ English summary: benchmark results for Polish and open language models. Every ro
 ## Sources
 
 - `SlayerLab/Slayer1B`
+- `adgr3/leaderboard-pl`
 - `adgr3/tokenizatorex`
 - `huggingface:LiquidAI/LFM3-1.7B`
 - `local:bielik-if-pl`

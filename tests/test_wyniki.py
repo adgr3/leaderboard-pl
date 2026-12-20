@@ -1,3 +1,4 @@
+import copy
 import sys
 import json
 import subprocess
@@ -28,6 +29,22 @@ def load_all():
 def test_all_records_valid():
     for f, data in load_all():
         jsonschema.validate(data, SCHEMA)
+
+
+@pytest.mark.parametrize("zla", [
+    "kaggle leaderboard-kaggle-braki: slayer1b-1.10-k2859__T51.json",
+    "wyniki/bez-rozszerzenia",
+    "/tmp/wynik.json",
+    "a//b.json",
+    "../wynik.json",
+    "zrodla/kaggle-2026-12/",
+])
+def test_zla_sciezka_zrodla_nie_przechodzi_walidacji(zla):
+    _, data = load_all()[0]
+    d = copy.deepcopy(data)
+    d["source"]["path"] = zla
+    with pytest.raises(jsonschema.ValidationError):
+        jsonschema.validate(d, SCHEMA)
 
 
 def test_powtorzenie_przez_inna_osobe():
