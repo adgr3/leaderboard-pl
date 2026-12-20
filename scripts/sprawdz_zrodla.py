@@ -24,7 +24,8 @@ WYNIKI = ROOT / "wyniki"
 KATALOG = ROOT / "zrodla" / "kaggle-2026-12"
 INDEKS = KATALOG / "INDEKS.json"
 REPO = "adgr3/leaderboard-pl"
-WZORZEC = re.compile(r"^[A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)*\.[A-Za-z0-9]{1,8}$")
+WZORZEC = re.compile(r"^(?!/)(?!.*//)(?!\.\.?/)(?!.*/\.\.?(/|$))"
+                     r"[A-Za-z0-9._-]+(?:/[A-Za-z0-9._-]+)*\.[A-Za-z0-9]{1,8}$")
 
 
 def sha256(p):
