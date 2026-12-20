@@ -30,9 +30,9 @@ Wyniki testów polskich i otwartych modeli językowych w jednej tabeli. Każdy w
 
 | | |
 |---|---:|
-| Wiersze / rows | 425 |
-| Zmierzone / measured | 414 |
-| Jawne braki z powodem / explicit nulls with a reason | 11 |
+| Wiersze / rows | 433 |
+| Zmierzone / measured | 421 |
+| Jawne braki z powodem / explicit nulls with a reason | 12 |
 | Benchmarki / benchmarks | 46 |
 | Modele, warianty i tokenizery / models, variants and tokenizers | 58 |
 
@@ -75,6 +75,7 @@ English summary: benchmark results for Polish and open language models. Every ro
 - `adgr3/tokenizatorex`
 - `huggingface:LiquidAI/LFM3-1.7B`
 - `local:bielik-if-pl`
+- `local:redteam-wrobel`
 - `slayerlabs/benchmarks-fabryka-ai`
 
 ## Notes
