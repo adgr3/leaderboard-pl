@@ -4,7 +4,7 @@
 > **EN:** Public, generated leaderboard of model benchmark results.
 
 Modele: **58** · Benchmarki: **46** · Rekordy: **425** (measured: 414, null: 11) · Wyniki liczbowe: **414**  
-Najnowszy rekord: **2026-12-20** · Dane SHA-256: `b64479c5689b633ad531e3deed76b2dbbd2fed8fbd0b90c421547cc7e0465881`
+Najnowszy rekord: **2026-12-20** · Dane SHA-256: `069885324e1b83d358940b3d177e16ce88658d0334082c9fbedaf18b952330e5`
 
 Linki: [Hugging Face Space](https://huggingface.co/spaces/SlayerLab/leaderboard-pl) · [Hugging Face Dataset](https://huggingface.co/datasets/adegier/leaderboard-pl-results) · [Metodologia](METODOLOGIA.md) · [Pełne rekordy](docs/wszystkie_rekordy.md)
 
@@ -1464,7 +1464,7 @@ Najprościej: [wypełnij formularz](https://github.com/adgr3/leaderboard-pl/issu
 ## Stopka
 
 - Najnowszy rekord: 2026-12-20
-- SHA-256 danych (`wyniki/*.json`): `b64479c5689b633ad531e3deed76b2dbbd2fed8fbd0b90c421547cc7e0465881`
+- SHA-256 danych (`wyniki/*.json`): `069885324e1b83d358940b3d177e16ce88658d0334082c9fbedaf18b952330e5`
 - Rekordy per measured_by: {'adgr3': 64, 'bench-team': 360, 'model-card': 1} (adgr3: 64)
 - Modele w rankingu g??wnym (komplet 15/15): 16 / 19
 - Licencja: kod MIT. Nasze pomiary (`measured_by=adgr3`): CC-BY-4.0. Wyniki zespołu Bench (`measured_by=bench-team`): własność ich autorów w `slayerlabs/benchmarks-fabryka-ai` (repo bez pliku licencji), przytoczone z linkami do źródła; nie są objęte licencją tego zbioru. Wartości z kart modeli: według kart. Wyniki zespołu Bench pochodzą z otwartego repo slayerlabs/benchmarks-fabryka-ai; zachęcamy do zajrzenia do źródeł.

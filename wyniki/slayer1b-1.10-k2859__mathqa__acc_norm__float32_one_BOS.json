@@ -18,7 +18,7 @@
   "measured_by": "adgr3",
   "metric": "acc_norm",
   "model": "slayer1b-1.10-k2859",
-  "model_revision": "28e59c35cac990158660c0c16e8d818e906076f4",
+  "model_revision": "0d58660fa0e0e3498ad1f615f7a60f632cdd3698",
   "n": 2985,
   "n_empty": null,
   "n_overflow": null,
