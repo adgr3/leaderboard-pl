@@ -4,7 +4,7 @@
 > **EN:** Public, generated leaderboard of model benchmark results.
 
 Modele: **58** · Benchmarki: **46** · Rekordy: **425** (measured: 414, null: 11) · Wyniki liczbowe: **414**  
-Najnowszy rekord: **2026-12-20** · Dane SHA-256: `82876d00a45b2c48baca9936b8767a96f03139d9fe7462e5cfc1fcb7f33ef717`
+Najnowszy rekord: **2026-12-20** · Dane SHA-256: `b64479c5689b633ad531e3deed76b2dbbd2fed8fbd0b90c421547cc7e0465881`
 
 Linki: [Hugging Face Space](https://huggingface.co/spaces/SlayerLab/leaderboard-pl) · [Hugging Face Dataset](https://huggingface.co/datasets/adegier/leaderboard-pl-results) · [Metodologia](METODOLOGIA.md) · [Pełne rekordy](docs/wszystkie_rekordy.md)
 
@@ -1054,7 +1054,7 @@ Język: en · Metryka: `byte_perplexity` (↓ niżej lepiej) · n=62
 | lfm3-1.7b-base | byte_perplexity | 1.6157 ± 0.0142 | 62 |  | float32, BOS not applicable (empty context or rolling windows) | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/lfm3-1.7b-base/results.json) | — |
 | bielik-1.5b-v3 | byte_perplexity | 1.6736 ± 0.0109 | 62 |  | float32, BOS not applicable (empty context or rolling windows) | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/bielik-1.5b-v3/results.json) | — |
 | pythia-1b-v0 | byte_perplexity | 1.6877 ± 0.0139 | 62 |  | float32, BOS not applicable (empty context or rolling windows) | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/pythia-1b-v0/results.json) | — |
-| slayer1b-1.10-k2859 | byte_perplexity | 1.6916 | 62 | ★ | float32, one BOS | kaggle leaderboard-kaggle-braki: slayer1b-1.10-k2859__T03.json | — |
+| slayer1b-1.10-k2859 | byte_perplexity | 1.6916 | 62 | ★ | float32, BOS not applicable (empty context or rolling windows) | kaggle leaderboard-kaggle-braki: slayer1b-1.10-k2859__T03.json | — |
 | slayer1b-1.09-k40000 | byte_perplexity | 1.7023 ± 0.0156 | 62 |  | float32, BOS not applicable (empty context or rolling windows) | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/slayer1b-1.09-k40000/results.json) | — |
 | slayer1b-1.09-k70000 | byte_perplexity | 1.7141 ± 0.0147 | 62 |  | float32, BOS not applicable (empty context or rolling windows) | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/slayer1b-1.09-k70000/results.json) | — |
 | qwen3.5-0.8b-base | byte_perplexity | 1.7174 ± 0.013 | 62 |  | float32, BOS not applicable (empty context or rolling windows) | [results.json](https://github.com/slayerlabs/benchmarks-fabryka-ai/blob/a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf/research/results/full-run-2026-11/wikitext-2/qwen3.5-0.8b-base/results.json) | — |
@@ -1464,7 +1464,7 @@ Najprościej: [wypełnij formularz](https://github.com/adgr3/leaderboard-pl/issu
 ## Stopka
 
 - Najnowszy rekord: 2026-12-20
-- SHA-256 danych (`wyniki/*.json`): `82876d00a45b2c48baca9936b8767a96f03139d9fe7462e5cfc1fcb7f33ef717`
+- SHA-256 danych (`wyniki/*.json`): `b64479c5689b633ad531e3deed76b2dbbd2fed8fbd0b90c421547cc7e0465881`
 - Rekordy per measured_by: {'adgr3': 64, 'bench-team': 360, 'model-card': 1} (adgr3: 64)
 - Modele w rankingu g??wnym (komplet 15/15): 16 / 19
 - Licencja: kod MIT. Nasze pomiary (`measured_by=adgr3`): CC-BY-4.0. Wyniki zespołu Bench (`measured_by=bench-team`): własność ich autorów w `slayerlabs/benchmarks-fabryka-ai` (repo bez pliku licencji), przytoczone z linkami do źródła; nie są objęte licencją tego zbioru. Wartości z kart modeli: według kart. Wyniki zespołu Bench pochodzą z otwartego repo slayerlabs/benchmarks-fabryka-ai; zachęcamy do zajrzenia do źródeł.

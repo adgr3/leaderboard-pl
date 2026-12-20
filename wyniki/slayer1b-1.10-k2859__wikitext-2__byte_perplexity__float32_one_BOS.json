@@ -38,7 +38,7 @@
     "repo": "SlayerLab/Slayer1B-1.10",
     "step": 2859,
     "unit": "byte_ppl",
-    "variant": "float32, one BOS"
+    "variant": "float32, BOS not applicable (empty context or rolling windows)"
   },
   "source": {
     "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
