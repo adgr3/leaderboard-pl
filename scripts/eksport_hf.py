@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 from buduj import is_percent
+from common import normalize_benchmark
 ROOT = Path(__file__).resolve().parents[1]
 WYNIKI = ROOT / "wyniki"
 OPISY = ROOT / "opisy" / "benchmarki.yaml"
@@ -22,6 +23,7 @@ def load_records():
     recs = []
     for p in sorted(WYNIKI.glob("*.json"), key=lambda p: p.name):
         d = json.loads(p.read_text(encoding="utf-8"))
+        d["benchmark"] = normalize_benchmark(d.get("benchmark"))
         d["_file"] = p.name
         recs.append(d)
     recs.sort(key=lambda r: (r.get("benchmark",""), r.get("model",""), r.get("metric",""), r.get("measured_by",""), r.get("_file","")))
@@ -51,6 +53,8 @@ def flatten(records, opisy):
         o = opisy.get(b, {})
         src = r.get("source") or {}
         comp = r.get("comparable_to_reference") or {}
+        st = r.get("settings") or {}
+        mgt = st.get("max_gen_toks")
         rows.append({
             "model": r.get("model"),
             "family": r.get("family"),
@@ -69,7 +73,10 @@ def flatten(records, opisy):
             "measured_by": r.get("measured_by"),
             "submitted_by": (r.get("submission") or {}).get("login", ""),
             "verification": (r.get("submission") or {}).get("verification", ""),
+            "relation_to_model": (r.get("submission") or {}).get("relation_to_model", ""),
             "date": r.get("date"),
+            "max_gen_toks": mgt if isinstance(mgt, int) else None,
+            "rerun_subset": bool(st.get("rerun_subset")),
             "deviations": "; ".join(r.get("deviations", [])) if r.get("deviations") else "",
             "comparable": bool(comp.get("comparable")) if isinstance(comp, dict) else None,
             "comparable_reason": comp.get("reason") if isinstance(comp, dict) else None,
@@ -79,6 +86,7 @@ def flatten(records, opisy):
             "source_sha256": src.get("sha256"),
             "source_url": src.get("url"),
             "source_pr": src.get("pr"),
+            "source_pr_status": src.get("pr_status"),
             "file": r.get("_file"),
         })
     return rows
@@ -181,11 +189,11 @@ English summary: benchmark results for Polish and open language models. Every ro
 ## Schema (results)
 
 - `model`, `family`, `benchmark`, `benchmark_display_pl`, `benchmark_family`
-- `metric`, `direction`, `score`, `score_display`, `stderr`, `n`
+- `metric`, `direction`, `score`, `score_display`, `stderr`, `n`, `max_gen_toks`, `rerun_subset`
 - `status`, `null_reason`, `measured_by`, `date`
-- `submitted_by`, `verification` — only for community submissions (`unverified` or `reproduced`)
+- `submitted_by`, `verification`, `relation_to_model` — only for community submissions (`unverified` or `reproduced`)
 - `deviations`, `comparable`, `comparable_reason`
-- `source_repo`, `source_path`, `source_commit`, `source_sha256`, `source_url`, `file`
+- `source_repo`, `source_path`, `source_commit`, `source_sha256`, `source_url`, `source_pr`, `source_pr_status`, `file`
 
 ## Sources
 

@@ -1,0 +1,46 @@
+{
+  "benchmark": "lambada",
+  "benchmark_version": "T17",
+  "ci95": null,
+  "comparable_to_reference": {
+    "comparable": true,
+    "reason": "measured by this project (adgr3)"
+  },
+  "data_revision": null,
+  "date": "2026-12-20",
+  "deviations": [],
+  "family": "Slayer",
+  "harness": {
+    "commit": null,
+    "name": "lm-eval 0.4.9.1"
+  },
+  "judge": null,
+  "measured_by": "adgr3",
+  "metric": "acc",
+  "model": "slayer1b-1.10-k2859",
+  "model_revision": "0d58660fa0e0e3498ad1f615f7a60f632cdd3698",
+  "n": 5153,
+  "n_empty": null,
+  "n_overflow": null,
+  "null_reason": null,
+  "score": 0.4746749466330293,
+  "settings": {
+    "checkpoint": "SlayerLab/Slayer1B-1.10-checkpoints @ 0d58660fa0e0e3498ad1f615f7a60f632cdd3698 / step-02859",
+    "harness": "lm-eval 0.4.9.1",
+    "protocol": "kaggle 2026-12 (kernel leaderboard-kaggle-braki)",
+    "repo": "SlayerLab/Slayer1B-1.10",
+    "step": 2859,
+    "unit": "score",
+    "variant": "float32, one BOS"
+  },
+  "source": {
+    "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
+    "path": "kaggle leaderboard-kaggle-braki: slayer1b-1.10-k2859__T17.json",
+    "repo": "slayerlabs/benchmarks-fabryka-ai",
+    "sha256": "96f1c5819de4f95590ce8cf7987e3aa8e5720e909fb8df3f5d30ad196b6b8289",
+    "url_missing_reason": "Wynik własny z 20.12.2026, bieg na Kaggle; skrypt ewaluuj.py z repozytorium Bench w podanym commicie. Surowe pliki wyników nie są publiczne."
+  },
+  "status": "measured",
+  "stderr": 0.006956361463521731,
+  "subset": "test split"
+}

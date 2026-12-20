@@ -30,6 +30,16 @@ def test_all_records_valid():
         jsonschema.validate(data, SCHEMA)
 
 
+def test_powtorzenie_przez_inna_osobe():
+    for f, data in load_all():
+        sub = data.get("submission") or {}
+        if sub.get("verification") != "reproduced":
+            continue
+        assert sub.get("reproduced_by"), f
+        assert sub["reproduced_by"] != sub["login"], f"powtorzenie przez zglaszajacego: {f.name}"
+        assert str(sub.get("reproduced_url", "")).startswith("https://"), f
+
+
 def test_measured_by_enum_and_source():
     for f, data in load_all():
         assert data["measured_by"] in {"adgr3", "bench-team", "model-card", "community"}

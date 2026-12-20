@@ -1,0 +1,53 @@
+{
+  "benchmark": "wikitext-2",
+  "benchmark_version": "T03",
+  "ci95": {
+    "level": 0.95,
+    "lower": 1.6643075085235888,
+    "method": "document_bootstrap",
+    "replicates": 10000,
+    "seed": 20261220,
+    "upper": 1.7204446235021271
+  },
+  "comparable_to_reference": {
+    "comparable": true,
+    "reason": "measured by this project (adgr3)"
+  },
+  "data_revision": null,
+  "date": "2026-12-20",
+  "deviations": [],
+  "family": "Slayer",
+  "harness": {
+    "commit": null,
+    "name": "lm-eval 0.4.9.1"
+  },
+  "judge": null,
+  "measured_by": "adgr3",
+  "metric": "byte_perplexity",
+  "model": "slayer1b-1.10-k2859",
+  "model_revision": "0d58660fa0e0e3498ad1f615f7a60f632cdd3698",
+  "n": 62,
+  "n_empty": null,
+  "n_overflow": null,
+  "null_reason": null,
+  "score": 1.691577641154619,
+  "settings": {
+    "checkpoint": "SlayerLab/Slayer1B-1.10-checkpoints @ 0d58660fa0e0e3498ad1f615f7a60f632cdd3698 / step-02859",
+    "harness": "lm-eval 0.4.9.1",
+    "protocol": "kaggle 2026-12 (kernel leaderboard-kaggle-braki)",
+    "repo": "SlayerLab/Slayer1B-1.10",
+    "step": 2859,
+    "unit": "byte_ppl",
+    "variant": "float32, BOS not applicable (empty context or rolling windows)"
+  },
+  "source": {
+    "commit": "a46eabf41b22e9ad80f9bf48a1961dc1c32e4faf",
+    "path": "kaggle leaderboard-kaggle-braki: slayer1b-1.10-k2859__T03.json",
+    "repo": "slayerlabs/benchmarks-fabryka-ai",
+    "sha256": "9e57a3734f8d1404f1338cc6534c6fe7c6d66346a8c169b21118d0778563ca0a",
+    "url_missing_reason": "Wynik własny z 20.12.2026, bieg na Kaggle; skrypt ewaluuj.py z repozytorium Bench w podanym commicie. Surowe pliki wyników nie są publiczne."
+  },
+  "status": "measured",
+  "stderr": null,
+  "subset": "test split"
+}

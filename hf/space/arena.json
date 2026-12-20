@@ -1,0 +1,684 @@
+{
+  "source": {
+    "url": "https://huggingface.co/spaces/SlayerLab/post-training-arena",
+    "path": "data.json",
+    "downloaded": "2026-12-19",
+    "sha256": "026cb810ab2333ecbe605e50c16c7c61728c1976ffcb00d700e3181a7fbe01a3"
+  },
+  "models": [
+    {
+      "id": "wrobel-rl-02",
+      "family": "Wrobel-1.7B",
+      "stage_order": 4,
+      "color": "#ea580c",
+      "name": "Wrobel-1.7B-RL-02",
+      "hf_repo": "SlayerLab/Wrobel-1.7B-SFT",
+      "author": "Aleksander Ogrodzki",
+      "stage": "RL",
+      "params_b": 1.73,
+      "is_base_only": false,
+      "is_reference": false,
+      "metrics": {
+        "ifeval": 65.99,
+        "gpqa_diamond": 31.82,
+        "agent_panel": 58.3,
+        "multiblimp_pl": 94.22,
+        "arc_challenge": 51.28
+      },
+      "sampler": {
+        "temperature": 0.3,
+        "top_p": 0.9,
+        "repetition_penalty": 1.05,
+        "enable_thinking": false,
+        "add_special_tokens": false
+      },
+      "goals": [
+        "Podnieść wieloetapową agenturę bez widocznego reasoning mode",
+        "Utrzymać CodeSOTA i GPQA bez degradacji"
+      ],
+      "pros": [
+        "Panel agentowy: 17/48 -> 28/48 (+22.9 pp)",
+        "GPQA Diamond: 30.30% -> 31.82% (+1.52 pp)",
+        "Zero degradacji MultiBLiMP-PL (94.22%) i ARC-Challenge (51.28%)",
+        "vLLM 0.35.0: 7 158 tok/s"
+      ],
+      "cons": [
+        "IFEval lekko -0.55 pp (66.54% -> 65.99%)",
+        "Zatrzymany przez limit KL na kroku 93 — baza pod RL-03"
+      ],
+      "know_how": {
+        "code_links": [
+          {
+            "label": "Baza: SlayerLab/Wrobel-1.7B-SFT",
+            "url": "https://huggingface.co/SlayerLab/Wrobel-1.7B-SFT"
+          }
+        ],
+        "data_links": [
+          {
+            "label": "SlayerLab/polish-dynaword",
+            "url": "https://huggingface.co/datasets/SlayerLab/polish-dynaword"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1. Architektura RL bez reasoning mode",
+            "body": "RLOO (group_size=8) + Process Rewards + demonstracje ratunkowe przy enable_thinking=False.",
+            "code": "# vLLM 0.35.0 live weight sync fix:\nparams = [(k.replace('.self_attn.g_proj.', '.self_attn.gate_proj.'), v) for k, v in model.named_parameters()]\nm.load_weights(params)"
+          }
+        ]
+      },
+      "inference_code": "# Experimental RL-02 checkpoint (~/wrobel_rl/general02/run01/ckpt_final)",
+      "sample_output": "Wieloetapowy agent: sprawdza stan -> ponawia przy błędzie -> weryfikuje uprawnienia -> zwraca wynik."
+    },
+    {
+      "id": "wrobel-sft",
+      "family": "Wrobel-1.7B",
+      "stage_order": 3,
+      "color": "#ea580c",
+      "name": "Wrobel-1.7B-SFT",
+      "hf_repo": "SlayerLab/Wrobel-1.7B-SFT",
+      "author": "Aleksander Ogrodzki",
+      "stage": "SFT",
+      "params_b": 1.73,
+      "is_base_only": false,
+      "is_reference": false,
+      "metrics": {
+        "ifeval": 66.54,
+        "gpqa_diamond": 30.3,
+        "agent_panel": 35.4,
+        "multiblimp_pl": 94.35,
+        "arc_easy": 78.41,
+        "arc_challenge": 51.45,
+        "mathqa": 41.27,
+        "hellaswag": 58.45,
+        "piqa": 73.07,
+        "winogrande": 60.38,
+        "social_iqa": 44.37,
+        "wsc273": 74.36,
+        "ewok": 63.55,
+        "medmcqa": 40.64,
+        "pubmedqa": 63.3,
+        "lambada_openai": 53.35,
+        "wikitext": 1.64,
+        "blimp": 81.69
+      },
+      "sampler": {
+        "temperature": 0.3,
+        "top_p": 0.9,
+        "repetition_penalty": 1.08,
+        "enable_thinking": false,
+        "add_special_tokens": false
+      },
+      "goals": [
+        "Czysty cold-start SFT pod RL",
+        "Przebić Bielik-11B na IFEval bez regresji na 15/15 CodeSOTA"
+      ],
+      "pros": [
+        "IFEval 66.54% Strict / 70.24% Loose (+11.24 pp nad Bielik-11B)",
+        "Pełne 15/15 CodeSOTA bez regresji (ARC-C 51.45%, PIQA 73.07%, MultiBLiMP-PL 94.35%)",
+        "100% czysty XML tool-calling + oficjalny <think></think>"
+      ],
+      "cons": [
+        "Mało codziennego polskiego lifestyle'u/przepisów",
+        "Brak danych safety/refusal"
+      ],
+      "know_how": {
+        "code_links": [
+          {
+            "label": "HF scripts/ (prep + train)",
+            "url": "https://huggingface.co/SlayerLab/Wrobel-1.7B-SFT/tree/main/scripts"
+          },
+          {
+            "label": "Fabryka-AI PR #107",
+            "url": "https://github.com/Fabryka-AI/fabryka-experiments/tree/main/projects/lfm3/wrobel-1.7b-sft-pl-en"
+          }
+        ],
+        "data_links": [
+          {
+            "label": "SlayerLab/slayer1b-sft-mix-v3",
+            "url": "https://huggingface.co/datasets/SlayerLab/slayer1b-sft-mix-v3"
+          },
+          {
+            "label": "Aleksander22/slayer-teacher-qwen3-pl-en",
+            "url": "https://huggingface.co/datasets/Aleksander22/slayer-teacher-qwen3-pl-en"
+          }
+        ],
+        "sections": [
+          {
+            "title": "1. Audyt SFT-v1 -> SFT-v2",
+            "body": "Usunięto 100% konfliktu Hermes JSON vs XML, dodano <think></think> z oficjalnego szablonu, wyzerowano 42% przecieku Tulu/Nemotron i zamaskowano trainable=false w e5-data.",
+            "code": "encoded = tok.apply_chat_template(messages, tools=tools, tokenize=True, enable_thinking=False, return_dict=True, return_assistant_tokens_mask=True)"
+          },
+          {
+            "title": "2. Inferencja bez pułapek",
+            "body": "W transformers >= 5.23 nie podawaj trust_remote_code=True; zawsze add_special_tokens=False i repetition_penalty=1.08.",
+            "code": "enc = tok(prompt, return_tensors='pt', add_special_tokens=False).to('cuda')\nout = model.generate(**enc, max_new_tokens=512, do_sample=True, temperature=0.3, top_p=0.9, repetition_penalty=1.08)"
+          }
+        ]
+      },
+      "inference_code": "import torch\nfrom transformers import AutoModelForCausalLM, AutoTokenizer\n\ntok = AutoTokenizer.from_pretrained('SlayerLab/Wrobel-1.7B-SFT')\nmodel = AutoModelForCausalLM.from_pretrained('SlayerLab/Wrobel-1.7B-SFT', dtype=torch.bfloat16).cuda().eval()",
+      "sample_output": "1. SFT: model trenowany na etykietowanych danych.\n2. RL: model uczy się przez interakcję z otoczeniem i nagrody."
+    },
+    {
+      "id": "wrobel-cpt",
+      "family": "Wrobel-1.7B",
+      "stage_order": 2,
+      "color": "#ea580c",
+      "name": "Wrobel-1.7B-Preview (CPT)",
+      "hf_repo": "SlayerLab/Wrobel-1.7B-Preview",
+      "author": "Aleksander Ogrodzki",
+      "stage": "CPT",
+      "params_b": 1.73,
+      "is_base_only": true,
+      "is_reference": false,
+      "metrics": {
+        "multiblimp_pl": 94.41,
+        "arc_easy": 78.58,
+        "arc_challenge": 50.77,
+        "mathqa": 40.74,
+        "hellaswag": 58.46,
+        "piqa": 71.87,
+        "social_iqa": 44.01,
+        "medmcqa": 41.79,
+        "pubmedqa": 65.4,
+        "wikitext": 1.615,
+        "blimp": 80.51
+      },
+      "sampler": null,
+      "goals": [
+        "Podnieść polski na LFM3-1.7B-Base bez zapominania EN (1.00B tok)"
+      ],
+      "pros": [
+        "MultiBLiMP-PL +5.26 pp (89.15% -> 94.41%)",
+        "8/11 CodeSOTA w górę po WSD cooldown"
+      ],
+      "cons": [
+        "Model bazowy (wymaga SFT)"
+      ],
+      "know_how": {
+        "code_links": [
+          {
+            "label": "Fabryka-AI PR #105",
+            "url": "https://github.com/Fabryka-AI/fabryka-experiments/tree/main/projects/lfm3/lfm3-1.7b-cpt-pl-en"
+          }
+        ],
+        "data_links": [],
+        "sections": []
+      },
+      "inference_code": "",
+      "sample_output": ""
+    },
+    {
+      "id": "wrobel-base",
+      "family": "Wrobel-1.7B",
+      "stage_order": 1,
+      "color": "#cbd5e1",
+      "name": "LFM3-1.7B-Base",
+      "hf_repo": "LiquidAI/LFM3-1.7B-Base",
+      "author": "Liquid AI",
+      "stage": "BASE",
+      "params_b": 1.73,
+      "is_base_only": true,
+      "is_reference": true,
+      "metrics": {
+        "multiblimp_pl": 89.2,
+        "arc_easy": 71.7,
+        "arc_challenge": 42.9,
+        "mathqa": 39.1,
+        "hellaswag": 58.9,
+        "piqa": 68.6,
+        "winogrande": 58.6,
+        "social_iqa": 45.4,
+        "wsc273": 71.4,
+        "ewok": 66.0,
+        "medmcqa": 37.8,
+        "pubmedqa": 59.4,
+        "lambada_openai": 50.7,
+        "wikitext": 1.616,
+        "blimp": 79.3
+      },
+      "sampler": null,
+      "goals": [
+        "Model bazowy Step 0"
+      ],
+      "pros": [
+        "Mocna architektura tri-hybrid 1.73B"
+      ],
+      "cons": [
+        "Słabszy polski przed CPT"
+      ],
+      "know_how": {
+        "code_links": [],
+        "data_links": [],
+        "sections": []
+      },
+      "inference_code": "",
+      "sample_output": ""
+    },
+    {
+      "id": "ref-lfm3-instruct",
+      "family": "LFM3-1.7B (Ref)",
+      "stage_order": 2,
+      "color": "#cbd5e1",
+      "name": "LFM3-1.7B Instruct",
+      "hf_repo": "LiquidAI/LFM3-1.7B",
+      "author": "Liquid AI",
+      "stage": "RL",
+      "params_b": 1.73,
+      "is_base_only": false,
+      "is_reference": true,
+      "metrics": {
+        "ifeval": 94.6,
+        "ifbench": 72.3,
+        "ifstruct": 93.8,
+        "multi_if": 89.1,
+        "gpqa_diamond": 53.5,
+        "livecodebench_v6": 72.0,
+        "scicode": 32.6,
+        "ruler_128k": 71.7,
+        "bfcl_v4": 71.4,
+        "toolsandbox": 80.4,
+        "terminal_bench_2_1": 10.6
+      },
+      "sampler": null,
+      "goals": [
+        "Oficjalny post-trained LFM3-1.7B (SFT + 4-stage RL z thinking)"
+      ],
+      "pros": [
+        "IFEval 94.6%, IFStruct 93.8%, LiveCodeBench v6 72.0%"
+      ],
+      "cons": [
+        "Słabszy polski (89.2% na bazie)"
+      ],
+      "know_how": {
+        "code_links": [],
+        "data_links": [],
+        "sections": []
+      },
+      "inference_code": "",
+      "sample_output": ""
+    },
+    {
+      "id": "ref-bielik-11b",
+      "family": "Bielik-11B (Ref)",
+      "stage_order": 2,
+      "color": "#cbd5e1",
+      "name": "Bielik-11B-v3.1 Instruct",
+      "hf_repo": "speakleash/Bielik-11B-v3.1-Instruct",
+      "author": "SpeakLeash",
+      "stage": "RL",
+      "params_b": 11.0,
+      "is_base_only": false,
+      "is_reference": true,
+      "metrics": {
+        "ifeval": 55.3,
+        "ifbench": 18.0,
+        "ifstruct": 32.1,
+        "multi_if": 48.6,
+        "gpqa_diamond": 37.9,
+        "hle": 5.4,
+        "livecodebench_v6": 16.7,
+        "scicode": 2.4,
+        "toolsandbox": 45.2,
+        "automationbench": 0.0,
+        "multiblimp_pl": 99.6,
+        "arc_easy": 81.9,
+        "arc_challenge": 58.1,
+        "mathqa": 48.5,
+        "hellaswag": 79.4,
+        "piqa": 78.9,
+        "winogrande": 73.0,
+        "social_iqa": 51.1,
+        "wsc273": 82.4,
+        "medmcqa": 53.6,
+        "pubmedqa": 73.0,
+        "lambada_openai": 71.4,
+        "wikitext": 1.566,
+        "blimp": 83.2
+      },
+      "sampler": null,
+      "goals": [
+        "Polski punkt odniesienia 11B Instruct/RL"
+      ],
+      "pros": [
+        "Lider CodeSOTA (MultiBLiMP-PL 99.6%, ARC-C 58.1%, HellaSwag 79.4%)"
+      ],
+      "cons": [
+        "6.4x większy od Wróbla, niższy IFEval (55.3% vs 66.54%)"
+      ],
+      "know_how": {
+        "code_links": [],
+        "data_links": [],
+        "sections": []
+      },
+      "inference_code": "",
+      "sample_output": ""
+    },
+    {
+      "id": "ref-bielik-1.5b",
+      "family": "Bielik-1.5B (Ref)",
+      "stage_order": 2,
+      "color": "#cbd5e1",
+      "name": "Bielik-1.5B-v3.0 Instruct",
+      "hf_repo": "speakleash/Bielik-1.5B-v3.0-Instruct",
+      "author": "SpeakLeash",
+      "stage": "SFT",
+      "params_b": 1.5,
+      "is_base_only": false,
+      "is_reference": true,
+      "metrics": {
+        "ifeval": 49.17,
+        "multiblimp_pl": 94.5,
+        "arc_easy": 54.6,
+        "arc_challenge": 36.1,
+        "mathqa": 32.4,
+        "hellaswag": 63.7,
+        "piqa": 71.9,
+        "winogrande": 62.4,
+        "social_iqa": 43.6,
+        "wsc273": 76.6,
+        "ewok": 69.5,
+        "medmcqa": 39.1,
+        "pubmedqa": 62.4,
+        "lambada_openai": 61.1,
+        "wikitext": 1.674,
+        "blimp": 81.9
+      },
+      "sampler": null,
+      "goals": [
+        "Polski punkt odniesienia 1.5B Instruct"
+      ],
+      "pros": [
+        "Mocny polski (94.5%) i EWoK (69.5%)"
+      ],
+      "cons": [
+        "Niższy IFEval (49.17%) i ARC-Easy/Challenge"
+      ],
+      "know_how": {
+        "code_links": [],
+        "data_links": [],
+        "sections": []
+      },
+      "inference_code": "",
+      "sample_output": ""
+    },
+    {
+      "id": "slayer1b-30-11",
+      "family": "Slayer1B-1.10",
+      "stage_order": 3,
+      "color": "#111827",
+      "name": "Slayer1B-30.11 (SFT)",
+      "hf_repo": "SlayerLab/Slayer1B-1.10-Instruct-30.11",
+      "author": "Aleksander Ogrodzki",
+      "stage": "SFT",
+      "params_b": 1.07,
+      "is_base_only": false,
+      "is_reference": false,
+      "metrics": {
+        "ifeval": 32.72,
+        "multiblimp_pl": 96.4,
+        "arc_challenge": 35.4
+      },
+      "sampler": {
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "repetition_penalty": 1.12
+      },
+      "goals": [
+        "Najmocniejszy Instruct na architekturze Slayer 1B"
+      ],
+      "pros": [
+        "IFEval 32.72%, MultiBLiMP-PL 96.40%"
+      ],
+      "cons": [
+        "Limit pojemności 1.07B"
+      ],
+      "know_how": {
+        "code_links": [
+          {
+            "label": "HF Model Card",
+            "url": "https://huggingface.co/SlayerLab/Slayer1B-1.10-Instruct-30.11"
+          }
+        ],
+        "data_links": [],
+        "sections": []
+      },
+      "inference_code": "# Custom Slayer loader (model_io.py + chatfmt.py)",
+      "sample_output": "Szybki asystent PL/EN w ~2.2 GB VRAM."
+    },
+    {
+      "id": "slayer1b-mix-v3",
+      "family": "Slayer1B-1.10",
+      "stage_order": 2,
+      "color": "#0284c7",
+      "name": "Slayer1B-SFT-mix-v3",
+      "hf_repo": "SlayerLab/Slayer1B-1.10-Instruct-SFT-mix-v3",
+      "author": "Jakub Lewandowski",
+      "stage": "SFT",
+      "params_b": 1.07,
+      "is_base_only": false,
+      "is_reference": false,
+      "metrics": {
+        "ifeval": 28.4,
+        "multiblimp_pl": 95.8,
+        "arc_challenge": 34.9
+      },
+      "sampler": {
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "repetition_penalty": 1.12
+      },
+      "goals": [
+        "Zbalansowana mieszanka SFT-mix-v3"
+      ],
+      "pros": [
+        "Bezpośrednia inspiracja pod Wrobel-1.7B-SFT"
+      ],
+      "cons": [
+        "Do weryfikacji na wspólnym harnessie"
+      ],
+      "know_how": {
+        "code_links": [
+          {
+            "label": "HF Model Card",
+            "url": "https://huggingface.co/SlayerLab/Slayer1B-1.10-Instruct-SFT-mix-v3"
+          }
+        ],
+        "data_links": [
+          {
+            "label": "SlayerLab/slayer1b-sft-mix-v3",
+            "url": "https://huggingface.co/datasets/SlayerLab/slayer1b-sft-mix-v3"
+          }
+        ],
+        "sections": []
+      },
+      "inference_code": "# Slayer1B ChatML",
+      "sample_output": "Placeholder."
+    },
+    {
+      "id": "slayer1b-08-12",
+      "family": "Slayer1B-1.10",
+      "stage_order": 1,
+      "color": "#111827",
+      "name": "Slayer1B-08.12 (SFT)",
+      "hf_repo": "SlayerLab/Slayer1B-1.10-Instruct-08.12",
+      "author": "Aleksander Ogrodzki",
+      "stage": "SFT",
+      "params_b": 1.07,
+      "is_base_only": false,
+      "is_reference": false,
+      "metrics": {
+        "ifeval": 20.7,
+        "multiblimp_pl": 95.1,
+        "arc_challenge": 34.2
+      },
+      "sampler": {
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "repetition_penalty": 1.12
+      },
+      "goals": [
+        "16k kontekst MHA + lokalny tool-use"
+      ],
+      "pros": [
+        "Natywne run_python, NBP API, web_search w 2.2 GB VRAM"
+      ],
+      "cons": [
+        "Niski IFEval (20.70%)"
+      ],
+      "know_how": {
+        "code_links": [
+          {
+            "label": "HF Repo",
+            "url": "https://huggingface.co/SlayerLab/Slayer1B-1.10-Instruct-08.12"
+          }
+        ],
+        "data_links": [],
+        "sections": []
+      },
+      "inference_code": "# load_slayer.py + slayer_agent_env.py",
+      "sample_output": ""
+    },
+    {
+      "id": "slayer1b-109-base",
+      "family": "Slayer1B-1.09",
+      "stage_order": 1,
+      "color": "#cbd5e1",
+      "name": "Slayer 1B 1.09 (Base)",
+      "hf_repo": "SlayerLab/Slayer1B-1.09",
+      "author": "SlayerLab",
+      "stage": "BASE",
+      "params_b": 1.07,
+      "is_base_only": true,
+      "is_reference": true,
+      "metrics": {
+        "ifeval": 18.1,
+        "ifbench": 8.3,
+        "ifstruct": 0.0,
+        "multiblimp_pl": 98.2,
+        "arc_easy": 66.2,
+        "arc_challenge": 35.4,
+        "mathqa": 22.0,
+        "hellaswag": 55.3,
+        "piqa": 72.7,
+        "winogrande": 57.4,
+        "social_iqa": 41.8,
+        "wsc273": 63.7,
+        "ewok": 63.9,
+        "medmcqa": 27.9,
+        "pubmedqa": 55.2,
+        "lambada_openai": 45.8,
+        "wikitext": 1.714,
+        "blimp": 81.5
+      },
+      "sampler": null,
+      "goals": [
+        "Bazowy checkpoint Slayer 1B 1.09 (step 70k)"
+      ],
+      "pros": [
+        "MultiBLiMP-PL 98.2%, PIQA 72.7%"
+      ],
+      "cons": [
+        "Model bazowy"
+      ],
+      "know_how": {
+        "code_links": [],
+        "data_links": [],
+        "sections": []
+      },
+      "inference_code": "",
+      "sample_output": ""
+    },
+    {
+      "id": "slayerq-sr1",
+      "family": "SlayerQ-1B",
+      "stage_order": 1,
+      "color": "#7c3aed",
+      "name": "SlayerQ-1B-SR1 (RL)",
+      "hf_repo": "SlayerLab/SlayerQ-1B-SR1",
+      "author": "Aleksander Ogrodzki",
+      "stage": "RL",
+      "params_b": 1.07,
+      "is_base_only": false,
+      "is_reference": false,
+      "metrics": {
+        "ifeval": 15.34,
+        "multiblimp_pl": 88.9,
+        "arc_challenge": 31.2
+      },
+      "sampler": {
+        "temperature": 0.2,
+        "top_p": 0.9,
+        "repetition_penalty": 1.12
+      },
+      "goals": [
+        "Transplantacja Qwen 3.5 + KD + SFT + RL"
+      ],
+      "pros": [
+        "Pełny audyt PR #102"
+      ],
+      "cons": [
+        "Słaba progresja (IFEval 15.34%)"
+      ],
+      "know_how": {
+        "code_links": [
+          {
+            "label": "Fabryka-AI PR #102",
+            "url": "https://github.com/Fabryka-AI/fabryka-experiments/tree/main/projects/slayerq-1b/slayerq-1b-transplant-kd"
+          }
+        ],
+        "data_links": [],
+        "sections": []
+      },
+      "inference_code": "",
+      "sample_output": ""
+    },
+    {
+      "id": "ref-qwen35-0.8b",
+      "family": "Qwen3.5-0.8B (Ref)",
+      "stage_order": 1,
+      "color": "#cbd5e1",
+      "name": "Qwen3.5-0.8B Base",
+      "hf_repo": "Qwen/Qwen3.5-0.8B",
+      "author": "Qwen",
+      "stage": "BASE",
+      "params_b": 0.8,
+      "is_base_only": true,
+      "is_reference": true,
+      "metrics": {
+        "multiblimp_pl": 84.5,
+        "arc_easy": 70.5,
+        "arc_challenge": 40.4,
+        "mathqa": 33.4,
+        "hellaswag": 54.8,
+        "piqa": 71.3,
+        "winogrande": 60.1,
+        "social_iqa": 41.9,
+        "wsc273": 71.4,
+        "ewok": 67.6,
+        "medmcqa": 40.3,
+        "pubmedqa": 67.6,
+        "lambada_openai": 51.2,
+        "wikitext": 1.717,
+        "blimp": 79.9
+      },
+      "sampler": null,
+      "goals": [
+        "Bazowy punkt odniesienia 0.8B"
+      ],
+      "pros": [
+        "Mocne ARC-Easy 70.5% i PubMedQA 67.6%"
+      ],
+      "cons": [
+        "Słabszy polski (84.5%)"
+      ],
+      "know_how": {
+        "code_links": [],
+        "data_links": [],
+        "sections": []
+      },
+      "inference_code": "",
+      "sample_output": ""
+    }
+  ]
+}

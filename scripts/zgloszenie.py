@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parents[1]
 REPO = "adgr3/leaderboard-pl"
 LIMIT = 50 * 1024 * 1024
 SKALE = {"procent (0-100)": "percent", "ułamek (0-1)": "fraction", "inna liczba": "raw"}
+LIMITY = {"percent": 100, "fraction": 1, "raw": 10**6}
 ZNACZNIK = "### Link do pełnych wyników"
 
 
@@ -33,6 +34,7 @@ def pola(body):
     czesci = re.split(r"^### (.+?)[ \t]*$", (body or "").replace("\r\n", "\n"), flags=re.M)
     for nazwa, tekst in zip(czesci[1::2], czesci[2::2]):
         tekst, nazwa = tekst.strip(), nazwa.strip()
+        nazwa = nazwa.split(" / ")[0]  # etykiety formularza są dwujęzyczne: "Wynik / Score"
         if nazwa in out:  # ktoś wpisał nagłówek pola w treść innego pola
             raise Blad(f"Pole „{nazwa}” występuje więcej niż raz. Usuń z odpowiedzi wiersze zaczynające się od ###.")
         out[nazwa] = "" if tekst == "_No response_" else tekst
@@ -150,6 +152,8 @@ def zbuduj(body, login, numer, dzis=None, pobierz=pobierz):
     wez("Link do modelu", lambda t: warunek(re.fullmatch(r"https://[^\s<>\"'|]{4,300}", t),
         "Link do modelu musi zaczynać się od https://.", t))
     wez("Benchmark", lambda t: warunek(t in znane, "Wybierz benchmark z listy w formularzu.", t))
+    wez("Metryka", lambda t: warunek(re.fullmatch(r"[\w][\w .%()/+-]{0,119}", t),
+        "Metryka może mieć do 120 znaków: litery, cyfry, spacje oraz . + - _ / ( ) %.", t), False)
     wez("Wynik", lambda t: liczba(t, "Wynik"))
     wez("Skala wyniku", lambda t: warunek(t in SKALE, "Wybierz skalę wyniku z listy.", SKALE.get(t)))
     wez("Liczba pytań", lambda t: int(warunek(re.fullmatch(r"[1-9]\d{0,9}", t.replace(" ", "")),
@@ -161,11 +165,16 @@ def zbuduj(body, login, numer, dzis=None, pobierz=pobierz):
     wez("Odstępstwa od standardowego pomiaru", czysty, False)
     wez("Związek z modelem", lambda t: czysty(t, 120))
     if "Wynik" in w and "Skala wyniku" in w:
-        gora = {"percent": 100, "fraction": 1}.get(w["Skala wyniku"])
-        if gora and not 0 <= w["Wynik"] <= gora:
-            bledy.append(f"Wynik nie mieści się w wybranej skali (od 0 do {gora}).")
-    if w.get("Błąd standardowy", 0) < 0:
-        bledy.append("Błąd standardowy nie może być ujemny.")
+        limit = LIMITY[w["Skala wyniku"]]
+        if w["Skala wyniku"] == "raw" and abs(w["Wynik"]) > limit:
+            bledy.append(f"Wynik spoza sensownego zakresu (od -{limit} do {limit}).")
+        elif w["Skala wyniku"] != "raw" and not 0 <= w["Wynik"] <= limit:
+            bledy.append(f"Wynik nie mieści się w wybranej skali (od 0 do {limit}).")
+    if "Błąd standardowy" in w:
+        if w["Błąd standardowy"] < 0:
+            bledy.append("Błąd standardowy nie może być ujemny.")
+        elif "Skala wyniku" in w and w["Błąd standardowy"] > LIMITY[w["Skala wyniku"]]:
+            bledy.append("Błąd standardowy nie pasuje do wybranej skali wyniku.")
     zgody = p.get("Zgody", "")
     if len(re.findall(r"^- \[[xX]\]", zgody, flags=re.M)) < 2 or re.search(r"^- \[ \]", zgody, flags=re.M):
         bledy.append("Zaznacz obie zgody na końcu formularza.")
@@ -183,7 +192,7 @@ def zbuduj(body, login, numer, dzis=None, pobierz=pobierz):
     return {
         "model": model, "model_revision": None, "family": rodzina,
         "benchmark": w["Benchmark"], "benchmark_version": None, "data_revision": None, "subset": None,
-        "metric": znane[w["Benchmark"]], "scale": w["Skala wyniku"], "score": w["Wynik"],
+        "metric": w.get("Metryka") or znane[w["Benchmark"]], "scale": w["Skala wyniku"], "score": w["Wynik"],
         "stderr": w.get("Błąd standardowy"), "ci95": None, "n": w["Liczba pytań"],
         "n_empty": None, "n_overflow": None,
         "settings": {"model_url": w["Link do modelu"], "opis": w["Ustawienia"]},

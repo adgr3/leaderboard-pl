@@ -5,6 +5,8 @@ import math
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from common import normalize_benchmark
+
 ROOT = Path(__file__).resolve().parents[1]
 WYNIKI = ROOT / "wyniki"
 OUT = ROOT / "leaderboard.md"
@@ -15,7 +17,6 @@ SLAYER_SVG = WYKRESY / "slayer_checkpointy.svg"
 HEATMAP_SVG = WYKRESY / "ranking_heatmapa.svg"
 AVG_SVG = WYKRESY / "ranking_srednia.svg"
 TOKEN_SVG = WYKRESY / "tokenizery_fertility.svg"
-ALIASES = ROOT / "schema" / "aliasy.json"
 OPISY = ROOT / "opisy" / "benchmarki.yaml"
 
 LM_EVAL_15 = [
@@ -46,14 +47,6 @@ FAMILY_TITLES = {
 }
 
 
-def load_aliases():
-    if ALIASES.exists():
-        return json.loads(ALIASES.read_text(encoding="utf-8")).get("aliases", {})
-    return {}
-
-ALIASES_MAP = load_aliases()
-
-
 def load_opisy():
     import yaml  # required: a missing PyYAML must fail loudly, not drop all descriptions
     if not OPISY.exists():
@@ -66,7 +59,7 @@ OPISY_MAP = load_opisy()
 
 
 def norm_bench(name):
-    return ALIASES_MAP.get(name, name)
+    return normalize_benchmark(name)
 
 
 def data_sha():
@@ -336,6 +329,8 @@ def is_comparable(r):
     if r.get("status") != "measured":
         return False
     if r.get("deviations"):
+        return False
+    if (r.get("submission") or {}).get("verification") == "unverified":
         return False
     comp = r.get("comparable_to_reference")
     if isinstance(comp, dict) and comp.get("comparable") is False:

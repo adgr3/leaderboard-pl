@@ -36,6 +36,29 @@ def test_stderr_review_cases():
         assert buduj.fmt_score(load_record(name)) == expected, name
 
 
+def test_zwiazek_z_modelem_w_eksporcie():
+    import eksport_hf
+    rec = {"model": "M", "benchmark": "piqa", "metric": "acc", "score": 1, "status": "measured",
+           "submission": {"login": "ktos", "relation_to_model": "Współtworzę ten model", "verification": "unverified"}}
+    assert eksport_hf.flatten([rec], {})[0]["relation_to_model"] == "Współtworzę ten model"
+
+
+def test_aliasy_normalizowane_tak_samo_w_eksporcie(tmp_path, monkeypatch):
+    import eksport_hf
+    rec = {"model": "M", "benchmark": "ifeval", "metric": "acc", "score": 1, "status": "measured"}
+    (tmp_path / "x.json").write_text(json.dumps(rec), encoding="utf-8")
+    monkeypatch.setattr(eksport_hf, "WYNIKI", tmp_path)
+    assert eksport_hf.load_records()[0]["benchmark"] == buduj.norm_bench("ifeval") == "IFEval"
+
+
+def test_unverified_nie_jest_porownywalny():
+    r = {"model": "M", "benchmark": "piqa", "metric": "acc_norm", "status": "measured", "deviations": [],
+         "comparable_to_reference": {"comparable": True}, "submission": {"verification": "unverified"}}
+    assert not buduj.is_comparable(r)
+    r["submission"]["verification"] = "reproduced"
+    assert buduj.is_comparable(r)
+
+
 def test_displayed_stderr_below_score():
     for p in sorted(WYNIKI.glob("*.json")):
         r = load_record(p.name)

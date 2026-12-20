@@ -30,13 +30,13 @@ Wyniki testów polskich i otwartych modeli językowych w jednej tabeli. Każdy w
 
 | | |
 |---|---:|
-| Wiersze / rows | 401 |
-| Zmierzone / measured | 390 |
-| Jawne braki z powodem / explicit nulls with a reason | 11 |
+| Wiersze / rows | 433 |
+| Zmierzone / measured | 421 |
+| Jawne braki z powodem / explicit nulls with a reason | 12 |
 | Benchmarki / benchmarks | 46 |
-| Modele, warianty i tokenizery / models, variants and tokenizers | 57 |
+| Modele, warianty i tokenizery / models, variants and tokenizers | 58 |
 
-Najnowszy wynik / latest result: 2026-11-29.
+Najnowszy wynik / latest result: 2026-12-20.
 
 ## Jak użyć / usage
 
@@ -63,11 +63,11 @@ English summary: benchmark results for Polish and open language models. Every ro
 ## Schema (results)
 
 - `model`, `family`, `benchmark`, `benchmark_display_pl`, `benchmark_family`
-- `metric`, `direction`, `score`, `score_display`, `stderr`, `n`
+- `metric`, `direction`, `score`, `score_display`, `stderr`, `n`, `max_gen_toks`, `rerun_subset`
 - `status`, `null_reason`, `measured_by`, `date`
-- `submitted_by`, `verification` — only for community submissions (`unverified` or `reproduced`)
+- `submitted_by`, `verification`, `relation_to_model` — only for community submissions (`unverified` or `reproduced`)
 - `deviations`, `comparable`, `comparable_reason`
-- `source_repo`, `source_path`, `source_commit`, `source_sha256`, `source_url`, `file`
+- `source_repo`, `source_path`, `source_commit`, `source_sha256`, `source_url`, `source_pr`, `source_pr_status`, `file`
 
 ## Sources
 
@@ -75,6 +75,7 @@ English summary: benchmark results for Polish and open language models. Every ro
 - `adgr3/tokenizatorex`
 - `huggingface:LiquidAI/LFM3-1.7B`
 - `local:bielik-if-pl`
+- `local:redteam-wrobel`
 - `slayerlabs/benchmarks-fabryka-ai`
 
 ## Notes

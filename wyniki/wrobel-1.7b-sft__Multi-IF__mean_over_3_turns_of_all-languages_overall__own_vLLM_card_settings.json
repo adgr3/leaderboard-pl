@@ -1,0 +1,72 @@
+{
+  "model": "wrobel-1.7b-sft",
+  "model_revision": "8ad9e71",
+  "family": "Slayer",
+  "benchmark_version": "multiIF_20241018.csv",
+  "data_revision": "https://huggingface.co/datasets/facebook/Multi-IF @ 0ab97ce0b45c7f57772e8ba2ac1616f4b00bd3aa",
+  "subset": null,
+  "scale": "percent",
+  "stderr": 0.42,
+  "ci95": null,
+  "n": 13447,
+  "n_empty": 0,
+  "n_overflow": null,
+  "judge": null,
+  "deviations": [
+    "our own run of the Bench Team harness (research/benchmarks/multi-if) on one T4; not reviewed by the Bench Team",
+    "stderr computed by this project from the three turn overalls (propagated binomial); the Bench harness uses a conversation-level bootstrap, so this stderr may be too small"
+  ],
+  "comparable_to_reference": {
+    "comparable": true,
+    "reason": "same harness commit and data revision as the Bench Team Multi-IF records; model-card settings (greedy, repetition penalty 1.05)"
+  },
+  "source": {
+    "repo": "local:redteam-wrobel",
+    "path": "wyniki_gpu/multi_if_calosc/eval_result_consolidated.csv",
+    "commit": null,
+    "sha256": "97f1754a53a3e27c2f88a78cc13e7afc68960bb12e303e1a8e1f2d498d6c6471",
+    "url": "local://redteam-wrobel/wyniki_gpu/multi_if_calosc/eval_result_consolidated.csv",
+    "pr": null,
+    "pr_status": null
+  },
+  "measured_by": "adgr3",
+  "date": "2026-12-20",
+  "status": "measured",
+  "null_reason": null,
+  "benchmark": "Multi-IF",
+  "metric": "mean over 3 turns of all-languages overall",
+  "score": 53.79,
+  "settings": {
+    "category": "Instruction following",
+    "protocol": "api-benchmarks",
+    "language": "multi",
+    "unit": "percent",
+    "variant": "own vLLM, card settings",
+    "temperature": 0,
+    "top_p": 1,
+    "seed": 20261119,
+    "max_tokens_per_turn": 4096,
+    "max_turns": 3,
+    "trials": 1,
+    "enable_thinking": false,
+    "repetition_penalty": 1.05,
+    "turns_overall": {
+      "1": 68.61,
+      "2": 52.37,
+      "3": 40.38
+    },
+    "stderr_method": "propagated binomial SE of the mean of the three turn overalls: sqrt(sum_t p_t(1-p_t)/n_t)/3; turns treated as independent"
+  },
+  "harness": "https://github.com/facebookresearch/Multi-IF @ 1cdb53ed18499ad729e0766e5d3099dd5344406f; api_client.py @ 1cdb53ed18499ad729e0766e5d3099dd5344406f patched by patch_api_client.py",
+  "provenance_extra": {
+    "metric_files": {
+      "eval_result_step_1_metric.csv": "84204e6f347325c1f7c0e3ff9364f3baccdb08c9a3155f1fca98813e86fb0a72",
+      "eval_result_step_2_metric.csv": "7c43f3a1a58f38ed53fddf131f3d37554c3ab024e0d1c5a03848e3f10d06e4b9",
+      "eval_result_step_3_metric.csv": "077140a4c12807204a1e98215162055b9a69d26682145906823a3ab7d0ec37f1"
+    },
+    "wyrok": {
+      "path": "WYROK.md",
+      "sha256": "031ef0a5a0dd23cfb43f0d5761f275b554f2ad8445c0ac15371320fb35455cea"
+    }
+  }
+}

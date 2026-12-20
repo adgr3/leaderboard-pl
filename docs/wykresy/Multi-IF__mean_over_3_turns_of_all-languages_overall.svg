@@ -1,29 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="186" viewBox="0 0 920 186" font-family="Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="210" viewBox="0 0 920 210" font-family="Arial, sans-serif">
 <rect width="100%" height="100%" fill="white"/>
 <text x="20" y="28" font-size="16" font-weight="bold" fill="#111">Multi-IF - mean over 3 turns of all-languages overall</text>
 <text x="20" y="46" font-size="11" fill="#444">↑ wyżej lepiej; wąsy = SE gdy dostępne; ★=adgr3, †=odstępstwo</text>
-<line x1="170" y1="54" x2="170" y2="151" stroke="#555"/>
-<line x1="170.0" y1="54" x2="170.0" y2="151" stroke="#ddd"/>
-<text x="170.0" y="168" font-size="10" text-anchor="middle" fill="#444">0.0%</text>
-<line x1="306.9" y1="54" x2="306.9" y2="151" stroke="#ddd"/>
-<text x="306.9" y="168" font-size="10" text-anchor="middle" fill="#444">20.0%</text>
-<line x1="443.8" y1="54" x2="443.8" y2="151" stroke="#ddd"/>
-<text x="443.8" y="168" font-size="10" text-anchor="middle" fill="#444">40.0%</text>
-<line x1="580.8" y1="54" x2="580.8" y2="151" stroke="#ddd"/>
-<text x="580.8" y="168" font-size="10" text-anchor="middle" fill="#444">60.0%</text>
-<line x1="717.7" y1="54" x2="717.7" y2="151" stroke="#ddd"/>
-<text x="717.7" y="168" font-size="10" text-anchor="middle" fill="#444">80.0%</text>
-<line x1="854.6" y1="54" x2="854.6" y2="151" stroke="#ddd"/>
-<text x="854.6" y="168" font-size="10" text-anchor="middle" fill="#444">100.0%</text>
-<text x="475.0" y="182" font-size="11" text-anchor="middle" fill="#444">%</text>
+<line x1="170" y1="54" x2="170" y2="175" stroke="#555"/>
+<line x1="170.0" y1="54" x2="170.0" y2="175" stroke="#ddd"/>
+<text x="170.0" y="192" font-size="10" text-anchor="middle" fill="#444">0.0%</text>
+<line x1="306.9" y1="54" x2="306.9" y2="175" stroke="#ddd"/>
+<text x="306.9" y="192" font-size="10" text-anchor="middle" fill="#444">20.0%</text>
+<line x1="443.8" y1="54" x2="443.8" y2="175" stroke="#ddd"/>
+<text x="443.8" y="192" font-size="10" text-anchor="middle" fill="#444">40.0%</text>
+<line x1="580.8" y1="54" x2="580.8" y2="175" stroke="#ddd"/>
+<text x="580.8" y="192" font-size="10" text-anchor="middle" fill="#444">60.0%</text>
+<line x1="717.7" y1="54" x2="717.7" y2="175" stroke="#ddd"/>
+<text x="717.7" y="192" font-size="10" text-anchor="middle" fill="#444">80.0%</text>
+<line x1="854.6" y1="54" x2="854.6" y2="175" stroke="#ddd"/>
+<text x="854.6" y="192" font-size="10" text-anchor="middle" fill="#444">100.0%</text>
+<text x="475.0" y="206" font-size="11" text-anchor="middle" fill="#444">%</text>
 <text x="16" y="79" font-size="11" fill="#111">lfm3-1.7b</text>
 <rect x="170" y="67" width="610.00" height="14" fill="#72b7b2" opacity="0.85"/>
-<text x="16" y="103" font-size="11" fill="#111">bielik-11b-v3.1-vllm</text>
-<rect x="170" y="91" width="333.14" height="14" fill="#72b7b2" opacity="0.85"/>
-<text x="16" y="127" font-size="11" fill="#111">bielik-11b-v3.1-vllm-t0.3</text>
-<rect x="170" y="115" width="332.59" height="14" fill="#72b7b2" opacity="0.85"/>
-<line x1="208.20" y1="122" x2="796.98" y2="122" stroke="#222"/>
-<line x1="208.20" y1="118" x2="208.20" y2="126" stroke="#222"/>
-<line x1="796.98" y1="118" x2="796.98" y2="126" stroke="#222"/>
-<text x="508.59" y="127" font-size="10" fill="#111">48.6%</text>
+<text x="16" y="103" font-size="11" fill="#111">wrobel-1.7b-sft</text>
+<rect x="170" y="91" width="368.26" height="14" fill="#4c78a8" opacity="0.85"/>
+<text x="16" y="127" font-size="11" fill="#111">bielik-11b-v3.1-vllm</text>
+<rect x="170" y="115" width="333.14" height="14" fill="#72b7b2" opacity="0.85"/>
+<text x="16" y="151" font-size="11" fill="#111">bielik-11b-v3.1-vllm-t0.3</text>
+<rect x="170" y="139" width="332.59" height="14" fill="#72b7b2" opacity="0.85"/>
+<line x1="208.20" y1="146" x2="796.98" y2="146" stroke="#222"/>
+<line x1="208.20" y1="142" x2="208.20" y2="150" stroke="#222"/>
+<line x1="796.98" y1="142" x2="796.98" y2="150" stroke="#222"/>
+<text x="508.59" y="151" font-size="10" fill="#111">48.6%</text>
 </svg>
